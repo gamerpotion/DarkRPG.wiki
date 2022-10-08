@@ -24,6 +24,8 @@ https://www.curseforge.com/minecraft/mc-mods/ventur-origin
 
 https://www.curseforge.com/minecraft/mc-mods/sculkling-origin
 
+https://www.curseforge.com/minecraft/mc-mods/origins-classes
+
 *This list may change in future releases*
 
 ***
