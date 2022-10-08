@@ -34,7 +34,7 @@ Some steps you can ensure to reduce lag are:-
 - change the LimitedSpawn mod config and lower the count if users are using too many mob farms
 - pre-generate your server before letting your frends join. The pack comes with a mod called Chunky that helps with pre-generating the world. Go to https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator to see how to configure this. This method can take a long time so it is recommended to run this overnight making sure server auto-restarts are switched off.
 
-Finally, you may wish to use my settings for ServerCore to further improve your server's performance. Note: these settings are heavily geared on improving performance
+Finally, you may wish to use my settings for ServerCore to further improve your server's performance. Note: these settings are heavily geared on improving performance.
 Close down your server if it's running.
 Open your config folder in your server's directory, then look for 'servercore.toml'
 Delete everything inside that file and copy/paste the following:-
