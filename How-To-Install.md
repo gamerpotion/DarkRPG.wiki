@@ -5,8 +5,16 @@ Head over to - https://download.curseforge.com/
 Download and install the app.
 
 Then once you have set everything up and input your account details, under the Minecraft section, click on "search modpacks"
-search for "darkrpg" and download the modpack by clicking on install.
+search for "darkrpg" and download the modpack by clicking on install. The installation time will depend on your internet connection.
 
-You can view your modpack section. The installation will depend on your internet connection.
+Once installation is complete it will show the modpack logo in the 'My Modpacks' section and have a 'Play' button.
 
-After installation is complete, click on the Play button. This will launch a vanilla Minecraft window, then click on Play to load into the game.
+After installation is complete, click on the Play button. This will launch a vanilla Minecraft window, then click on Play in the vanilla minecraft window to load into the game.
+
+***
+
+Support for custom launchers is not given but if you do want to use a custom launcher, I would recommend PolyMC which allows you to install the modpack by searching for it from the 'CurseForge' section.  Alternatively, you can also download the modpack zip file (approx 2mb) and import it into your custom launchers.
+
+***
+
+Note: This is a modpack (collection of mods) and will not function as a regular mod if you place the file in the mods folder.
