@@ -13,7 +13,7 @@ After installation is complete, click on the Play button. This will launch a van
 
 ***
 
-Support for custom launchers is not given but if you do want to use a custom launcher, PolyMC can also be used, which allows you to install the modpack by searching for it from the 'CurseForge' section.  Alternatively, you can also download the modpack zip file (approx 2mb) and import it into your custom launchers.
+Support for custom launchers is not given but if you do want to use a custom launcher, MultiMC can also be used, which allows you to install the modpack by importing the zip file. This method can also be used on other custom launchers.
 
 ***
 
