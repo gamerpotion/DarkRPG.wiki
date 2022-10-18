@@ -13,7 +13,7 @@ After installation is complete, click on the Play button. This will launch a van
 
 ***
 
-Support for custom launchers is not given but if you do want to use a custom launcher, MultiMC can also be used, which allows you to install the modpack by importing the zip file. This method can also be used on other custom launchers.
+Support for custom launchers is not given but if you do want to use a custom launcher, GDLauncher can also be used, which allows you to install the modpack by importing the zip file. This method can also be used on other custom launchers.
 
 ***
 
