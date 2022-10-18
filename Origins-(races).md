@@ -18,7 +18,7 @@ https://www.curseforge.com/minecraft/mc-mods/icarus
 
 https://www.curseforge.com/minecraft/mc-mods/werewolf-mythical-origins
 
-https://www.curseforge.com/minecraft/mc-mods/ventur-origin
+https://www.curseforge.com/minecraft/mc-mods/rpg-origins
 
 https://www.curseforge.com/minecraft/mc-mods/vampiric-origin
 
