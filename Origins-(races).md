@@ -14,10 +14,6 @@ https://www.curseforge.com/minecraft/mc-mods/extra-origins
 
 https://www.curseforge.com/minecraft/mc-mods/end-origins
 
-https://www.curseforge.com/minecraft/mc-mods/icarus
-
-https://www.curseforge.com/minecraft/mc-mods/werewolf-mythical-origins
-
 https://www.curseforge.com/minecraft/mc-mods/rpg-origins
 
 https://www.curseforge.com/minecraft/mc-mods/vampiric-origin
