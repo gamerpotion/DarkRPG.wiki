@@ -8,6 +8,6 @@ Depending on your playstyle you may wish to do the following:-
 - Explore Biomes
 - Hunt bosses for better loot.
 - You can also check out the online MMO section and play on the official DarkRPG server with your friends.
-- Technical aspects - aim to get Mythic Metals items, Amethyst Imbuement and Arcanus items
+- Technical aspects - aim to get Mythic Metals items, Amethyst Imbuement and magic items
 
 Check out the additional pages on this wiki for more information such as commands, joining a server and other useful things you can do in the game.
