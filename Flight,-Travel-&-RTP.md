@@ -18,3 +18,9 @@ Waystones - Use waystones to travel from one location to another. If playing onl
 Random Teleport - Use the command /trigger darkrtp or press the "=" key to teleport randomly - https://www.curseforge.com/minecraft/mc-mods/darkrtp-rtp-random-teleport
 
 Darkspawn - This only applies on the official server. Use the command #darkspawn to teleport to spawn location.
+
+***
+
+You can use the vanilla Elytra to fly around the world accompanied by the Propel spell from Archon to boost - https://www.curseforge.com/minecraft/mc-mods/archon
+
+You can also select the Elytran Origin to start your game with an Elytra
