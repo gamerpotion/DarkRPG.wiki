@@ -2,4 +2,10 @@ Welcome to the DarkRPG wiki!
 
 This wiki will server as a mini guide for using the DarkRPG modpack and how to play it.
 
-Use the menu on the right hand side to navigate through the different pages.
+Use the menu on the right hand side to navigate through the different pages
+
+Download - https://www.curseforge.com/minecraft/modpacks/darkrpg
+
+Changelog - https://www.gamerpotion.net/2022/03/update-darkrpg-modpack-version-21.html
+
+Server Land page - https://www.gamerpotion.net/p/darkrpg.html
