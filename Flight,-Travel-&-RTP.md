@@ -1,0 +1,20 @@
+There are various ways to travel around the world
+
+***
+
+**Mounts**
+
+Broom - You can use Majo's Broom to fly around the map - https://www.curseforge.com/minecraft/mc-mods/majos-broom
+
+Jetpack - Equip a Diamond Shovel in offhand and use the command /trigger flight to start levitating. Once slow falling effect has run out, you can repeat the command - https://www.curseforge.com/minecraft/mc-mods/darkflight-simple-jetpack
+
+
+***
+
+**Fast Travel**
+
+Waystones - Use waystones to travel from one location to another. If playing online, you can use waystones to teleport to your friends (similar to tpa) - https://www.curseforge.com/minecraft/mc-mods/fabric-waystones
+
+Random Teleport - Use the command /trigger darkrtp or press the "=" key to teleport randomly - https://www.curseforge.com/minecraft/mc-mods/darkrtp-rtp-random-teleport
+
+Darkspawn - This only applies on the official server. Use the command #darkspawn to teleport to spawn location.
