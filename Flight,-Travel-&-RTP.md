@@ -23,4 +23,4 @@ Darkspawn - This only applies on the official server. Use the command #darkspawn
 
 You can use the vanilla Elytra to fly around the world accompanied by the Propel spell from Archon to boost - https://www.curseforge.com/minecraft/mc-mods/archon
 
-You can also select the Elytran Origin to start your game with an Elytra
+You can also select the Elytran Origin to start your game with an Elytra - https://www.curseforge.com/minecraft/mc-mods/origins
