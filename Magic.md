@@ -2,7 +2,7 @@ There are 2 primary magic mods included in DarkRPG
 
 ***
 
-Arcanus - https://www.curseforge.com/minecraft/mc-mods/arcanus
+Archon - https://www.curseforge.com/minecraft/mc-mods/archon
 
 ***
 
@@ -14,3 +14,5 @@ Amethyst Imbuement - https://www.curseforge.com/minecraft/mc-mods/amethyst-imbue
 Additional mods
 
 Magic Combat Wands - https://www.curseforge.com/minecraft/mc-mods/magic-combat-wands
+
+Extra Alchemy - https://www.curseforge.com/minecraft/mc-mods/extra-alchemy
