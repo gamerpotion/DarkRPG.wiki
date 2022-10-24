@@ -9,3 +9,5 @@ Download - https://www.curseforge.com/minecraft/modpacks/darkrpg
 Changelog - https://www.gamerpotion.net/2022/03/update-darkrpg-modpack-version-21.html
 
 Server Land page - https://www.gamerpotion.net/p/darkrpg.html
+
+Discord - https://discord.gg/uCPfPBvsRJ
