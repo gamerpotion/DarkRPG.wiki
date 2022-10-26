@@ -6,7 +6,7 @@ There are various ways to travel around the world
 
 Broom - You can use Majo's Broom to fly around the map - https://www.curseforge.com/minecraft/mc-mods/majos-broom
 
-Jetpack - Equip a Diamond Shovel in offhand and use the command `/trigger flight` to start levitating. Once slow falling effect has run out, you can repeat the command - https://www.curseforge.com/minecraft/mc-mods/darkflight-simple-jetpack
+Jetpack - Equip a Diamond Shovel in offhand and use the command `/trigger flight` or press the `-` key to start levitating. Once slow falling effect has run out, you can repeat the command - https://www.curseforge.com/minecraft/mc-mods/darkflight-simple-jetpack
 
 
 ***
