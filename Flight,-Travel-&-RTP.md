@@ -2,7 +2,7 @@ There are various ways to travel around the world
 
 ***
 
-**Mounts**
+**Flight**
 
 Broom - You can use Majo's Broom to fly around the map - https://www.curseforge.com/minecraft/mc-mods/majos-broom
 
