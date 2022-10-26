@@ -6,6 +6,8 @@ First of all make sure you have the modpack installed. Then grab the serverpack 
 
 The first method involves setting up a localhost server
 
+(Note: Make sure your Java is up to date. It is recommended to get Adoptium OpenJDK - https://adoptium.net/temurin/releases/?version=17)
+
 Extract the serverpack to your desktop or a known location. Then run the 'setup.bat' file.  Wait until you see the 'Done!' message in the console at the bottom, which will indicate the server is now running.
 
 Run the modpack via the CurseForge client, then click the 'MMO' button from main menu.  The serverpack (localhost) server should show up as active with 0/20 players online. You can now connect to this. 
