@@ -12,8 +12,6 @@ https://www.curseforge.com/minecraft/mc-mods/origins
 
 https://www.curseforge.com/minecraft/mc-mods/extra-origins
 
-https://www.curseforge.com/minecraft/mc-mods/end-origins
-
 https://www.curseforge.com/minecraft/mc-mods/rpg-origins
 
 https://www.curseforge.com/minecraft/mc-mods/vampiric-origin
@@ -21,6 +19,8 @@ https://www.curseforge.com/minecraft/mc-mods/vampiric-origin
 https://www.curseforge.com/minecraft/mc-mods/sculkling-origin
 
 https://www.curseforge.com/minecraft/mc-mods/kitsune-origin
+
+https://www.curseforge.com/minecraft/mc-mods/origincollection
 
 https://www.curseforge.com/minecraft/mc-mods/origins-classes
 
