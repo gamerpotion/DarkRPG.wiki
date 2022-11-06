@@ -4,6 +4,8 @@ First of all make sure you have the modpack installed. Then grab the serverpack 
 
 ***
 
+#1 Localhost Method
+
 The first method involves setting up a localhost server
 
 (Note: Make sure your Java is up to date. It is recommended to get Adoptium OpenJDK - https://adoptium.net/temurin/releases/?version=17)
@@ -16,13 +18,15 @@ Other users on the same network can also connect using this method. You can also
 
 ***
 
+#2 Server Hosting
+
 The second method involves using a Minecraft Server Hosting service. It is recommended you use a reliable service such as BisectHosting as it will include one-click pre-installed versions of DarkRPG.
 
 Go to https://www.bisecthosting.com/gamerpotion and use the code 'gamerpotion' to get your 25% off deal.  It is recommended to set up a server that has at least 6gb or more ram if you are planning on playing with more than 10 people.  You can test and see how the 4gb ram option works but it may be limited to 1-3 players.
 
-If you are using Bisect Hosting, then simply go to the Modpack menu and install the latest version of DarkRPG Fabric under the CurseForge section. Then open the modpack on your system and go to the 'MMO' section and add a server to the list giving it your new server's ip address.
+If you are using Bisect Hosting, then simply go to the Modpack menu and install the latest version of DarkRPG Fabric under the CurseForge section. Then open the modpack on your system and go to the 'MMO' section and add a server to the list giving it your new server's IP address.
 
-If using another host, or if you want to upload your own files, make sure you use a FTP client to upload all the files properly. The serverpack is more than 200mb so make sure each file is uploaded as this may lead to problems if there are missing files.  You will need to check which file the hosting company is using to launch the server and it may need to be renamed, for example - fabric-server-launch.jar may need to be called something else depending on the server hosting requirements.
+If using another host, or if you want to upload your own files, make sure you use a FTP client to upload all the files properly. The serverpack is more than 200mb so make sure each file is uploaded as this may lead to problems if there are missing files.  You will need to check which file the hosting company is using to launch the server and it may need to be renamed, for example - fabric-server-launch.jar may need to be called something else depending on the server hosting requirements. After you have manually uploaded all the files/folders from the serverpack to your host, run the server making sure you see a 'done' or 'started' message in the console. Then launch the modpack and add the server IP address in the MMO section.
 
 ***
 
@@ -51,14 +55,6 @@ Delete everything inside that file and copy/paste the following:-
 	fast_xp_merging = true
 	# (Default = false) Prevents lagspikes caused by players moving into unloaded chunks.
 	prevent_moving_into_unloaded_chunks = true
-	# (Default = 128) The radius at which the game will look for other portals. Lower values can reduce lagspikes.
-	# Does not work if lithium is installed.
-	portal_search_radius = 128
-	# (Default = 16) The radius at which the game will try to create new portals.
-	# It is recommended to make this smaller than the search radius.
-	portal_create_radius = 16
-	# (Default = true) Whether the custom portal radius will use the vanilla dimension scale.
-	portal_search_vanilla_scaling = true
 	# (Default = false) Makes villagers tick less often if they are stuck in a 1x1 space.
 	lobotomize_villagers = true
 	# (Default = 20) Decides the interval in between villager ticks when lobotomized.
@@ -102,12 +98,12 @@ Delete everything inside that file and copy/paste the following:-
 	setting_order = ["chunk_tick_distance", "mobcap_multiplier", "simulation_distance", "view_distance"]
 
 # Stops animals / villagers from breeding if there are too many of the same type nearby.
-[entity_limits]
+[breeding_cap]
 	# (Default = false) Enables this feature.
 	enabled = true
 	# (Default = [Villager: 24, Animals: 32]) Maximum count before stopping entities of the same type from breeding.
-	villager_count = 24
-	animal_count = 32
+	villager_count = 20
+	animal_count = 20
 	# (Default = [Villager: 64, Animals: 64]) The range it will check for entities of the same type.
 	villager_range = 64
 	animal_range = 64
@@ -118,6 +114,10 @@ Delete everything inside that file and copy/paste the following:-
 	# (Default = true) Prevents many different lagspikes caused by loading chunks synchronously.
 	# This for example causes maps to only update loaded chunks, which depending on the viewdistance can be a smaller radius than vanilla.
 	reduce_sync_loads = true
+	# (Default = true) Can significantly reduce the time spent on chunk iteration by caching ticking chunks every second.
+	# This is especially useful for servers with a high playercount and / or viewdistance.
+	# Note: The list of ticking chunks is only updated every second, rather than every tick (but that is very unlikely to matter).
+	cache_ticking_chunks = true
 	# (Default = false) Can significantly reduce time spent on mobspawning, but isn't as accurate as vanilla on biome borders.
 	# This may cause mobs from another biome to spawn a few blocks across a biome border (this does not affect structure spawning!).
 	fast_biome_lookups = true
@@ -205,6 +205,7 @@ Delete everything inside that file and copy/paste the following:-
 	# Activation range settings for miscellaneous entities.
 	misc_activation_range = 16
 	misc_tick_inactive = true
+
 ```
 
 Save and close the file.  Then restart your server.
