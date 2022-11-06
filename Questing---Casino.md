@@ -1,6 +1,6 @@
 The casino is a great way for you to get rare item rewards and increase your item collection.
 
-Simply press the L key, click on the Recover Compass icon, then click into the Casino line to view the different games you can play:-
+Simply press the L key, click on the Scroll icon, then click into the Casino line to view the different games you can play:-
 
 (Note: make sure your inventory is fully empty as the item rewards can quickly fill up your inventory space. It is recommended to have chests/shulker boxes nearby to deposit items)
 
