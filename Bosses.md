@@ -14,8 +14,3 @@ https://www.curseforge.com/minecraft/mc-mods/mariums-soulslike-weaponry
 
 
 ***
-
-
-Extras
-
-https://www.curseforge.com/minecraft/mc-mods/savage-ender-dragon
