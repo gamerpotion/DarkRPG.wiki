@@ -18,9 +18,7 @@ https://www.curseforge.com/minecraft/mc-mods/vampiric-origin
 
 https://www.curseforge.com/minecraft/mc-mods/sculkling-origin
 
-https://www.curseforge.com/minecraft/mc-mods/kitsune-origin
-
-https://www.curseforge.com/minecraft/mc-mods/origincollection
+https://www.curseforge.com/minecraft/mc-mods/mob-origins
 
 https://www.curseforge.com/minecraft/mc-mods/origins-classes
 
