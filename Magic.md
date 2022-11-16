@@ -16,6 +16,8 @@ Amethyst Imbuement - https://www.curseforge.com/minecraft/mc-mods/amethyst-imbue
 
 Additional mods
 
+Gobber - https://www.curseforge.com/minecraft/mc-mods/gobber-fabric
+
 Magic Combat Wands - https://www.curseforge.com/minecraft/mc-mods/magic-combat-wands
 
 Extra Alchemy - https://www.curseforge.com/minecraft/mc-mods/extra-alchemy
