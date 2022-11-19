@@ -12,7 +12,7 @@ Xaero's World Map - https://www.curseforge.com/minecraft/mc-mods/xaeros-world-ma
 ***
 
 
-To make a claim simple press `M` to open the world map and Right-Click on the map, then click on `Claim Selected`. You can also drag while right-clicking to select multiple squares (chunks). Once claimed it will show up on your minimap and world map.  You can also claim using the `'` key to open the OPAC menu screen.
+To make a claim simply press `M` to open the world map and Right-Click on the map, then click on `Claim Selected`. You can also drag while right-clicking to select multiple squares (chunks). Once claimed it will show up on your minimap and world map.  You can also claim using the `'` key to open the OPAC menu screen.
 
 To un-claim, just reverse the process. Open your world map, right click on your claimed square and click on `Unclaim Selected`.
 
@@ -30,7 +30,7 @@ You can also use Commands to claim, unclaim, form a party and enter admin-mode. 
 
 `/openpac-claims unclaim` = unclaim chunk
 
-`/openpac-claims admin-mode` = enter adminmode to override claims or edit server claims
+`/openpac-claims admin-mode` = enter admin mode to override claims or edit server claims
 
 `/openpac` = use to see other config options
 
