@@ -22,9 +22,9 @@ To un-claim, just reverse the process. Open your world map, right click on your 
 
 You can also use Commands to claim, unclaim, form a party and enter admin-mode. Below are some useful commands, however most are viewable by just using the commands `/openpac-claims` and `/openpac-parties`
 
-`/openpac-claims` = start using claims commands
+`/openpac-claims` = start using claims commands (about, admin-mode, claim, forceload, non-ally-mode, server, server-claim-mode, sub-claim, unclaim, unforceload)
 
-`/openpac-parties` = start using party commands
+`/openpac-parties` = start using party commands (about, create, join)
 
 `/openpac-claims claim` = claim chunk
 
@@ -32,9 +32,9 @@ You can also use Commands to claim, unclaim, form a party and enter admin-mode. 
 
 `/openpac-claims admin-mode` = enter admin mode to override claims or edit server claims
 
-`/openpac` = use to see other config options
+`/openpac` = use to see other config options (expires-claims-config, player-config, server-claims-config, wilderness-config)
 
-`/opm` - shortcut for party chat
+`/opm` - shortcut for party chat (type message after using this command to chat in the party)
 
 
 ***
