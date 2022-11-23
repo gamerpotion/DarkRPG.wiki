@@ -45,6 +45,7 @@ Remember you can also use the `'` key to open up the config screen to edit your 
 
 ***
 Server Users:  Config files and location
+
 Server users can edit the config file which is stored inside the world folder
 
 `Root > world > serverconfig`
