@@ -40,7 +40,7 @@ You can also use Commands to claim, unclaim, form a party and enter admin-mode. 
 ***
 
 
-Remember you can also use the `'` key to open up the config screen to edit your config options for claims
+Remember you can also use the `'` key to open up the config screen to edit your config options for parties & claims
 
 
 ***
@@ -56,7 +56,7 @@ Inside the serverconfig folder you will find the following files:-
 
 `openpartiesandclaims-expired-claim-config.toml`
 
-`openpartiesandclaims-server.toml` = Edit this file to enable/disable various options for your claims
+`openpartiesandclaims-server.toml` = Edit this file to enable/disable various options for your parties & claims
 
 `openpartiesandclaims-server-claim-config.toml`
 
