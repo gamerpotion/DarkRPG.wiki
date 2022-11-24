@@ -67,6 +67,7 @@ An example of the `openpartiesandclaims-server.toml` which is used on the Offici
 (refer to https://github.com/gamerpotion/DarkRPG/wiki/A-Good-Text-Editor before editing this file)
 
 ```
+
 [serverConfig]
 	#The default language used for server-side localization for players that don't have the mod installed.
 	defaultLanguage = "en_us"
@@ -159,7 +160,7 @@ An example of the `openpartiesandclaims-server.toml` which is used on the Offici
 			#Supports patterns with special characters *, (, ) and |, where * matches anything, ( ) are used for grouping and | means OR.
 			#For example ["*:villager", "minecraft:m(ule|ooshroom)", "#minecraft:axolotl_hunt_targets"].
 			#By default the list is empty with the type set to ALL_BUT, which means that all friendly entities are included.
-			friendlyChunkProtectedEntityList = ["minecraft:boat"]
+			friendlyChunkProtectedEntityList = ["minecraft:boat", "minecraft:chest_boat", "majobroom:majo_broom"]
 			#The type of the list defined in "hostileChunkProtectedEntityList". ONLY - include only the listed entities. ALL_BUT - include all but the listed entities.
 			#Allowed Values: ONLY, ALL_BUT
 			hostileChunkProtectedEntityListType = "ONLY"
@@ -300,7 +301,7 @@ An example of the `openpartiesandclaims-server.toml` which is used on the Offici
 			#By default, most item right-click uses are disabled in protected chunks. To make an exception for a specific item, add it to this list. This option has a higher priority than "additionalBannedItemsList".
 			#This list applies to both using an item at air and using it at a block/entity. Supports item tags. Supports patterns with special characters *, (, ) and |, where * matches anything, ( ) are used for grouping and | means OR.
 			#For example ["minecraft:fishing_rod", "minecraft:ender_pearl", "minecraft:(red|green)_bed", "#minecraft:beds"]
-			itemUseProtectionExceptionList = ["origins:orb_of_origin", "minecraft:firework_rocket", "fwaystones:*", "*backpack", "*guide*", "things:things_almanac", "archon:grimoire", "*book*", "a*tome"]
+			itemUseProtectionExceptionList = ["origins:orb_of_origin", "minecraft:firework_rocket", "fwaystones:*", "*backpack", "*guide*", "things:things_almanac", "archon:grimoire", "*book*", "a*tome", "archon:sky_wand"]
 			#Custom groups of items that a player/claim config should be able to make protection exceptions for. Each group can consist of multiple items and item tags.
 			#Each group creates a player config option for the right-click use of the group items. The format for an item group is <group ID>{<items/tags/wildcards separated by ,>}.
 			#The group ID should consist of at most 32 characters that are letters A-Z, numbers 0-9 or the - and _ characters, e.g. "ePiC-stuff98{minecraft:(writable|written)_book, minecraft:*_book, #minecraft:compasses}".
@@ -322,5 +323,7 @@ An example of the `openpartiesandclaims-server.toml` which is used on the Offici
 			completelyDisabledEntityInteractions = []
 			#Whether to completely disable frost walking on the server. Use this if the regular frost walking protection doesn't work, since there is no game rule for it.
 			completelyDisableFrostWalking = false
+
+
 
 ```
