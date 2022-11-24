@@ -64,6 +64,8 @@ Inside the serverconfig folder you will find the following files:-
 
 An example of the `openpartiesandclaims-server.toml` which is used on the Official DarkRPG server is shown below
 
+(refer to https://github.com/gamerpotion/DarkRPG/wiki/A-Good-Text-Editor before editing this file)
+
 ```
 [serverConfig]
 	#The default language used for server-side localization for players that don't have the mod installed.
