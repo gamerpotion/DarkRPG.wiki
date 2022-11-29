@@ -2,7 +2,7 @@ If you are using a hosting service such as [BisectHosting](https://www.bisecthos
 
 Always make sure to update your modpack to the version of the server you are running. Use these steps to update your modpack - https://github.com/gamerpotion/DarkRPG/wiki/How-To-Update-The-Modpack
 
-Note: If your server hosting service has update your server files automatically and you want to carry on playing an older version of the pack, simply raise a ticket with your server host's customer service team to downgrade your files.
+Note: If your server hosting service has updated your server files automatically and you want to carry on playing an older version of the pack, simply raise a ticket with your server host's customer service team to downgrade your files. Always check with your server hosts first.
 
 ***
 
