@@ -1,6 +1,6 @@
 If you are using a hosting service such as [BisectHosting](https://www.bisecthosting.com/gamerpotion) then chances are that your server will be automatically updated. It is recommended to use BisectHosting as your main server solution. If you havent already done so, go to - https://www.bisecthosting.com/gamerpotion and then select your plan, making sure to use the code 'gamerpotion' to get 25% off.
 
-Always make sure to update your modpack to the version of the server you are running. Use these steps to do update - https://github.com/gamerpotion/DarkRPG/wiki/How-To-Update-The-Modpack
+Always make sure to update your modpack to the version of the server you are running. Use these steps to update your modpack - https://github.com/gamerpotion/DarkRPG/wiki/How-To-Update-The-Modpack
 
 Note: If your server hosting service has update your server files automatically and you want to carry on playing an older version of the pack, simply raise a ticket with your server host's customer service team to downgrade your files.
 
