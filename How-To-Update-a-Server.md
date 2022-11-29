@@ -10,7 +10,7 @@ If you are uploading your own files to a server or hosting yourself or running a
 
 Obtain the latest server pack from - https://www.curseforge.com/minecraft/modpacks/darkrpg/files (this will be a 200+ mb file)
 
-First delete the following folders from the existing server, then Copy/Replace the following folders from the serverpack into your existing server folder:-
+First `Delete` the following folders from the existing server, then `Copy` the following folders from the serverpack into your existing server folder:-
 
 `config`
 
