@@ -22,6 +22,8 @@ https://www.curseforge.com/minecraft/mc-mods/kitsune-origin
 
 https://www.curseforge.com/minecraft/mc-mods/grounded-origins-fabric
 
+https://www.curseforge.com/minecraft/mc-mods/jjps-fantasy-origins
+
 https://www.curseforge.com/minecraft/mc-mods/origins-classes
 
 Sculk Magpie (bonus origin)
