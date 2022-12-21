@@ -11,3 +11,17 @@ Depending on your playstyle you may wish to do the following:-
 - Technical aspects - aim to get Mythic Metals items, Amethyst Imbuement and magic items
 
 Check out the additional pages on this wiki for more information such as commands, joining a server and other useful things you can do in the game.
+
+
+***
+The difficulty options when creating a new game are as follows:-
+
+Peaceful = Fairy Cakes
+
+Easy = Novice
+
+Normal = Heroic
+
+Hard = Legendary
+
+Hardcore = Insanity
