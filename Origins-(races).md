@@ -26,7 +26,9 @@ https://www.curseforge.com/minecraft/mc-mods/jjps-fantasy-origins
 
 https://www.curseforge.com/minecraft/mc-mods/origins-classes
 
-Sculk Magpie (bonus origin)
+Sculked Magpie (bonus origin by LunaNight134 found in Origins Discord Datapack section)
+
+Paladin (bonus origin by Blorpal found in Origins Discord Datapack section)
 
 *This list may change in future releases*
 
