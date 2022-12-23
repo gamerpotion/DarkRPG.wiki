@@ -12,5 +12,7 @@ https://www.curseforge.com/minecraft/mc-mods/archon
 
 https://www.curseforge.com/minecraft/mc-mods/mariums-soulslike-weaponry
 
+https://www.curseforge.com/minecraft/mc-mods/epic-paladins
+
 
 ***
