@@ -14,9 +14,9 @@ To access these files/folders, in your CurseForge client, Right Click on the Dar
 
 Simply copy the files/folders to a safe place.
 
-You can now update the pack by right clicking on the modpack logo and selecting 'Delete Profile' 
+You can now update the pack by right clicking on the modpack logo and selecting `Delete Profile`
 
-It is recommended to also tick the box that says 'Delete Profile Backups' 
+It is recommended to also tick the box that says `Delete Profile Backups`
 
 The logo will then disappear to confirm the deletion.
 
