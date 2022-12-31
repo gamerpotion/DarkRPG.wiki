@@ -10,6 +10,8 @@ To update, it is recommended to first backup the following files/folders from yo
 
 `options.txt` File
 
+`config` Folder _(only if you want to backup specific mod changes you made for example Inventory HUD settings. Do not backup files you dont need as some may need to be overwritten)_
+
 To access these files/folders, in your CurseForge client, Right Click on the DarkRPG logo, then select 'Open Folder' - this will take you to the modpack's directory.
 
 Simply copy the files/folders to a safe place.
