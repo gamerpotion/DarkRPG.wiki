@@ -16,19 +16,17 @@ https://www.curseforge.com/minecraft/mc-mods/rpg-origins
 
 https://www.curseforge.com/minecraft/mc-mods/vampiric-origin
 
-https://www.curseforge.com/minecraft/mc-mods/mob-origins
-
 https://www.curseforge.com/minecraft/mc-mods/kitsune-origin
-
-https://www.curseforge.com/minecraft/mc-mods/grounded-origins-fabric
 
 https://www.curseforge.com/minecraft/mc-mods/jjps-fantasy-origins
 
 https://www.curseforge.com/minecraft/mc-mods/origins-classes
 
-Sculked Magpie (bonus origin by LunaNight134 found in Origins Discord Datapack section)
+Sculked Magpie (bonus origin by LunaNight134 found in [Origins Discord Datapack](https://discord.gg/VdGgwXwWNa) section)
 
-Paladin (bonus origin by Blorpal found in Origins Discord Datapack section)
+Paladin (bonus origin by Blorpal found in [Origins Discord Datapack](https://discord.gg/VdGgwXwWNa) section)
+
+Noglin (bonus origin by NotPog found in [Origin Oasis Discord](https://discord.gg/3spdY5TXyF) section)
 
 *This list may change in future releases*
 
