@@ -12,8 +12,6 @@ The modpack comes with several origins for you to enjoy. Simply click on the lin
 
 * https://www.curseforge.com/minecraft/mc-mods/extra-origins
 
-* https://www.curseforge.com/minecraft/mc-mods/mob-origins
-
 * https://www.curseforge.com/minecraft/mc-mods/rpg-origins
 
 * https://www.curseforge.com/minecraft/mc-mods/vampiric-origin
