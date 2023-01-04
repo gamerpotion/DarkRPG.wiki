@@ -12,6 +12,8 @@ https://www.curseforge.com/minecraft/mc-mods/origins
 
 https://www.curseforge.com/minecraft/mc-mods/extra-origins
 
+https://www.curseforge.com/minecraft/mc-mods/mob-origins
+
 https://www.curseforge.com/minecraft/mc-mods/rpg-origins
 
 https://www.curseforge.com/minecraft/mc-mods/vampiric-origin
