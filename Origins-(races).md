@@ -6,7 +6,7 @@ You can then use an Orb of Origin (craftable) to change your origins during your
 
 ***
 
-The modpack comes with several origins for you to enjoy. Simply click on the links below to read more information on the installed Origins:-
+Main Origins Mods:
 
 * https://www.curseforge.com/minecraft/mc-mods/origins
 
@@ -20,17 +20,31 @@ The modpack comes with several origins for you to enjoy. Simply click on the lin
 
 * https://www.curseforge.com/minecraft/mc-mods/origins-classes
 
-* Sculked Magpie (bonus origin by LunaNight134 found in [Origins Discord Datapack](https://discord.gg/VdGgwXwWNa) section)
+***
 
-* Paladin (bonus origin by Blorpal found in [Origins Discord Datapack](https://discord.gg/VdGgwXwWNa) section)
+Bonus Origins (these are all obtained in the datapacks section from the Origins & [Origins Oasisv](https://discord.gg/3spdY5TXyF) Discord channels
 
-* Noglin (bonus origin by NotPog found in [Origin Oasis Discord](https://discord.gg/3spdY5TXyF) section)
+* Cloud Skipper
 
-* Raven (bonus origin by Lava#2009)
+* Guardian Angel
 
-* Solarborne (bonus origin by Lava#2009)
+* Mantis Shrimp
 
-* Mantis Shrimp (bonus origin by Arber_Gamer_15 in [Origins Discord Datapack](https://discord.gg/VdGgwXwWNa) section)
+* Noglin
+
+* Paladin
+
+* Raven
+
+* Sculked Magpie
+
+* Shadow Assassin
+
+* Solarborne
+
+* Warden Hunter
+
+* Wooly
 
 *This list may change in future releases*
 
