@@ -20,7 +20,7 @@ Main Origins Mods:
 
 ***
 
-Bonus Origins (these are all obtained in the datapacks section from the Origins & [Origins Oasis](https://discord.gg/3spdY5TXyF) Discord channels
+Bonus Origins (these are all obtained in the datapacks section from the [Origins](https://discord.gg/VdGgwXwWNa) & [Origins Oasis](https://discord.gg/3spdY5TXyF) Discord channels
 
 * Cloud Skipper
 
