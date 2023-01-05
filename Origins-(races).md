@@ -12,8 +12,6 @@ Main Origins Mods:
 
 * https://www.curseforge.com/minecraft/mc-mods/extra-origins
 
-* https://www.curseforge.com/minecraft/mc-mods/rpg-origins
-
 * https://www.curseforge.com/minecraft/mc-mods/vampiric-origin
 
 * https://www.curseforge.com/minecraft/mc-mods/kitsune-origin
@@ -22,7 +20,7 @@ Main Origins Mods:
 
 ***
 
-Bonus Origins (these are all obtained in the datapacks section from the Origins & [Origins Oasisv](https://discord.gg/3spdY5TXyF) Discord channels
+Bonus Origins (these are all obtained in the datapacks section from the Origins & [Origins Oasis](https://discord.gg/3spdY5TXyF) Discord channels
 
 * Cloud Skipper
 
