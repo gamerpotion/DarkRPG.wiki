@@ -4,8 +4,6 @@ C - Zoom
 
 = - RTP (random teleport)
 
-I - Stats
-
 M - World Map
 
 O - View Origin info
