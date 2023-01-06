@@ -16,7 +16,7 @@ You can teleport to your spawn location using the command `/trigger darkspawn` o
 
 The spawn teleport location has been set to `10 100 10`. You can change this to any value by editing the `darkspawntick.mcfunction` file found in the `config/paxi/datapacks/darkspawn/data/darkspawn/functions/` folder
 
-Check out https://github.com/gamerpotion/DarkRPG/wiki/A-Good-Text-Editor for more information on editing files
+Check out https://github.com/gamerpotion/DarkRPG/wiki/(Z)-A-Good-Text-Editor for more information on editing files
 
 ***
 
