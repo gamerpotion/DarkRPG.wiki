@@ -12,7 +12,7 @@ Random Teleport - Use the command `/trigger darkrtp` or press the `=` key to tel
 
 **Spawn**
 
-You can teleport to your spawn location using the command `/trigger darkspawn` or press the `SHIFT and =` key
+You can teleport to your spawn location using the command `/trigger darkspawn` or press the `Left SHIFT and =` key
 
 The spawn teleport location has been set to `10 100 10`. You can change this to any value by editing the `darkspawntick.mcfunction` file found in the `config/paxi/datapacks/darkspawn/data/darkspawn/functions/` folder
 
