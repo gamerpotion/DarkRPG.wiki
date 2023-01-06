@@ -1,6 +1,6 @@
 You may need to edit config files for certain mods and basic notepad just wont cut it. So you will need a good text editor to help you when changing certain configs.
 
-Inside your config folder and sub-folders you may come across `*.json`, `*.json5`, `*.toml`, `*.cfg`, `*.txt`, `*.properties`, `*.conf` files
+Inside your config folder and sub-folders you may come across `*.json`, `*.json5`, `*.toml`, `*.cfg`, `*.txt`, `*.properties`, `*.conf`, `*.mcfunction`, `*.mcmeta` files
 
 Below are recommendations of free applications that I would suggest you get when editing the config files.
 
