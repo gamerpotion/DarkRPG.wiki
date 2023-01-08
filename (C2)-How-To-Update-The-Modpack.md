@@ -20,7 +20,7 @@ You can now update the pack by right clicking on the modpack logo and selecting 
 
 It is recommended to also tick the box that says `Delete Profile Backups`
 
-The logo will then disappear to confirm the deletion.
+The logo will then disappear to confirm the deletion.  Close down the CurseForge client and open it again.
 
 You can now re-install the modpack by searching for 'darkrpg' from the search box.
 
