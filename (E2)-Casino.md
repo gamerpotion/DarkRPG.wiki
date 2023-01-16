@@ -8,5 +8,4 @@ Simply press the L key, click on the Scroll icon, then click into the Casino lin
 
 - Creeper Casino. Stand on a Diamond Block, then alternate diamonds from your main hand to offhand (press F) to get the items into your inventory. Cost is 5 Diamonds a turn. For a full list of rare items check out the DarkQuesting mod page - https://www.curseforge.com/minecraft/mc-mods/darkquesting-a-quest-mod
 
-- Mythic Metals Slot Machine. Stand on a Gold Block and alternate diamonds from your main hand to offhand (press F) to get Mythic Metal items to craft new recipes. Cost is 10 Diamonds a turn.
-*This may not be present in future versions if the mod gets removed*
+- XP Casino - Stand on a Diamond block, then alternate a diamond sword from main hand to offhand (press F) to spend 5 XP Levels to spin the XP Wheel. For a full list of items check out the XPCasino mod page - https://www.curseforge.com/minecraft/mc-mods/xpcasino
