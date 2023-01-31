@@ -26,6 +26,8 @@ Broom - You can use Majo's Broom to fly around the map - https://www.curseforge.
 
 Jetpack - Equip a Diamond Shovel in offhand and use the command `/trigger flight` or press the `-` key to start levitating. Once slow falling effect has run out, you can repeat the command - https://www.curseforge.com/minecraft/mc-mods/darkflight-simple-jetpack
 
+Aircraft - You can now craft various aircrafts and fly them to your locations - https://www.curseforge.com/minecraft/mc-mods/immersive-aircraft
+
 ***
 
 You can use the vanilla Elytra to fly around the world accompanied by the Propel spell from Archon to boost - https://www.curseforge.com/minecraft/mc-mods/archon
