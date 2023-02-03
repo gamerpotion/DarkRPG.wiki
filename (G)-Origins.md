@@ -14,15 +14,15 @@ Main Origins Mods:
 
 * https://www.curseforge.com/minecraft/mc-mods/vampiric-origin
 
-* https://www.curseforge.com/minecraft/mc-mods/kitsune-origin
+* https://www.curseforge.com/minecraft/mc-mods/ventur-origin
+
+* https://www.curseforge.com/minecraft/mc-mods/mob-origins
 
 * https://www.curseforge.com/minecraft/mc-mods/origins-classes
 
 ***
 
 Bonus Origins (these are all obtained in the datapacks section from the [Origins](https://discord.gg/VdGgwXwWNa) & [Origins Oasis](https://discord.gg/3spdY5TXyF) Discord channels
-
-* Cloud Skipper
 
 * Guardian Angel
 
