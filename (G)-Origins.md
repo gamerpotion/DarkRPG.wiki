@@ -6,27 +6,21 @@ You can then use an Orb of Origin (craftable) to change your origins during your
 
 ***
 
-Main Origins Mods:
+Origins Mods:
 
 * https://www.curseforge.com/minecraft/mc-mods/origins
 
-* https://www.curseforge.com/minecraft/mc-mods/extra-origins
+* https://www.curseforge.com/minecraft/mc-mods/gecko-origin
 
-* https://www.curseforge.com/minecraft/mc-mods/vampiric-origin
+* https://www.curseforge.com/minecraft/mc-mods/infernite
 
-* https://www.curseforge.com/minecraft/mc-mods/ventur-origin
-
-* https://www.curseforge.com/minecraft/mc-mods/mob-origins
-
-* https://www.curseforge.com/minecraft/mc-mods/origins-classes
+* https://www.curseforge.com/minecraft/mc-mods/turtle-tortoise-origin 
 
 ***
 
-Bonus Origins (these are all obtained in the datapacks section from the [Origins](https://discord.gg/VdGgwXwWNa) & [Origins Oasis](https://discord.gg/3spdY5TXyF) Discord channels
+Origins Datapacks (these are all obtained in the datapacks section from the [Origins](https://discord.gg/VdGgwXwWNa) & [Origins Oasis](https://discord.gg/3spdY5TXyF) Discord channels
 
 * Guardian Angel
-
-* Mantis Shrimp
 
 * Noglin
 
@@ -38,8 +32,6 @@ Bonus Origins (these are all obtained in the datapacks section from the [Origins
 
 * Shadow Assassin
 
-* Solarborne
-
 * Warden Hunter
 
 * Wooly
@@ -49,7 +41,5 @@ Bonus Origins (these are all obtained in the datapacks section from the [Origins
 ***
 
 These additional mods are also installed to help you on your Origin journey:-
-
-https://www.curseforge.com/minecraft/mc-mods/origins-umbrellas
 
 https://www.curseforge.com/minecraft/mc-mods/darktides-breathe-underwater
