@@ -1,3 +1,9 @@
+### NOTE: Below mod was used in 1.19.2 and as of 1.19.3 the claims mod has now changed. Please refer to the following mod page on how to configure that mod - https://www.curseforge.com/minecraft/mc-mods/get-off-my-lawn-reserved
+
+
+***
+
+
 DarkRPG uses the Open Parties and Claims (OPAC) mod for claiming land which can be useful on servers to protect your area from other players.
 
 Mod page- https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims
