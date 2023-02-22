@@ -1,4 +1,4 @@
-### NOTE: Below mod was used in 1.19.2 and as of 1.19.3 the claims mod has now changed. Please refer to the following mod page on how to configure that mod - https://www.curseforge.com/minecraft/mc-mods/get-off-my-lawn-reserved
+### NOTE: Below mod was used in 1.19.2 and as of 1.19.3 the claims mod has now changed. Please refer to the following mod page on how to configure that mod - https://www.curseforge.com/minecraft/mc-mods/get-off-my-lawn-reserved   &   https://www.curseforge.com/minecraft/mc-mods/castleblocks
 
 
 ***
