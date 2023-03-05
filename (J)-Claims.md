@@ -1,15 +1,18 @@
-### NOTE: Below mod was used in 1.19.2 and as of 1.19.3 the claims mod has now changed. Please refer to the following mod page on how to configure that mod:-
-https://www.curseforge.com/minecraft/mc-mods/get-off-my-lawn-reserved (primary)
+### NEW CLAIMS METHOD 1.19.3+:-
 
-&
+As of 1.19.3, DarkRPG Fabric uses a combination of claims mod to give the players more control.  The mods used are as follows:-
 
-https://www.curseforge.com/minecraft/mc-mods/castleblocks (optional)
+https://www.curseforge.com/minecraft/mc-mods/get-off-my-lawn-reserved (primary claims mod) - Craft claims anchors to place and claim your bases. Use the special goggles to see other player's claims. You do not need to equip the goggles and holding them in the hotbar will also show the claims.
 
+https://www.curseforge.com/minecraft/mc-mods/castleblocks (optional claims mod) - Use the special blocks to build your base/castle which will stop any unwanted players
+
+https://www.curseforge.com/minecraft/mc-mods/no-hostiles-around-campfire - Use campfires to keep mobs away from your claims and bases
 
 ***
 
+### OLD CLAIMS METHOD 1.19.2 only:-
 
-DarkRPG uses the Open Parties and Claims (OPAC) mod for claiming land which can be useful on servers to protect your area from other players.
+DarkRPG used the Open Parties and Claims (OPAC) mod for claiming land in version 1.19.2 which can be useful on servers to protect your area from other players.
 
 Mod page- https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims
 
@@ -19,17 +22,9 @@ Xaero's Minimap - https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap
 
 Xaero's World Map - https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map
 
-
-***
-
-
 To make a claim simply press `M` to open the world map and Right-Click on the map, then click on `Claim Selected`. You can also drag while right-clicking to select multiple squares (chunks). Once claimed it will show up on your minimap and world map.  You can also claim using the `'` key to open the OPAC menu screen.
 
 To un-claim, just reverse the process. Open your world map, right click on your claimed square and click on `Unclaim Selected`.
-
-
-***
-
 
 You can also use Commands to claim, unclaim, form a party and enter admin-mode. Below are some useful commands, however most are viewable by just using the commands `/openpac-claims` and `/openpac-parties`
 
@@ -47,14 +42,8 @@ You can also use Commands to claim, unclaim, form a party and enter admin-mode. 
 
 `/opm` - shortcut for party chat (_type message after using this command to chat in the party_)
 
-
-***
-
-
 Remember you can also use the `'` key to open up the config screen to edit your config options for parties & claims
 
-
-***
 Server Users:  Config files and location
 
 Server users can edit the config file which is stored inside the world folder
