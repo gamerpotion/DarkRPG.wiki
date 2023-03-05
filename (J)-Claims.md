@@ -2,7 +2,7 @@
 
 As of 1.19.3, DarkRPG Fabric uses a combination of claims mod to give the players more control.  The mods used are as follows:-
 
-https://www.curseforge.com/minecraft/mc-mods/get-off-my-lawn-reserved (primary claims mod) - Craft claims anchors to place and claim your bases. Use the special goggles to see other player's claims. You do not need to equip the goggles and holding them in the hotbar will also show the claims.
+https://www.curseforge.com/minecraft/mc-mods/get-off-my-lawn-reserved (primary claims mod) - Craft claims anchors to place and claim your bases. Use the special goggles to see other player's claims. You do not need to equip the goggles and holding them in the hotbar will also show the claims. You can also craft special augments that each give different effects within your claims.
 
 https://www.curseforge.com/minecraft/mc-mods/castleblocks (optional claims mod) - Use the special blocks to build your base/castle which will stop any unwanted players
 
