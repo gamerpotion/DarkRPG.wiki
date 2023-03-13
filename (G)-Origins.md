@@ -10,31 +10,19 @@ Origins Mods:
 
 * https://www.curseforge.com/minecraft/mc-mods/origins
 
-* https://www.curseforge.com/minecraft/mc-mods/gecko-origin
+* https://www.curseforge.com/minecraft/mc-mods/extra-origins
 
-* https://www.curseforge.com/minecraft/mc-mods/infernite
+* https://www.curseforge.com/minecraft/mc-mods/origins-classes
 
-* https://www.curseforge.com/minecraft/mc-mods/turtle-tortoise-origin 
+* https://www.curseforge.com/minecraft/mc-mods/air-chidori-origin
 
 ***
 
 Origins Datapacks (these are all obtained in the datapacks section from the [Origins](https://discord.gg/VdGgwXwWNa) & [Origins Oasis](https://discord.gg/3spdY5TXyF) Discord channels
 
-* Guardian Angel
-
 * Noglin
 
-* Paladin
-
-* Raven
-
 * Sculked Magpie
-
-* Shadow Assassin
-
-* Warden Hunter
-
-* Wooly
 
 *This list may change in future releases*
 
