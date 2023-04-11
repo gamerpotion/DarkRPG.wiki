@@ -2,7 +2,7 @@ There are 3 primary magic mods included in DarkRPG
 
 ***
 
-Archon - https://www.curseforge.com/minecraft/mc-mods/archon (available in 1.19.2 version of the modpack, coming soon in 1.19.3)
+Archon - https://www.curseforge.com/minecraft/mc-mods/archon
 
 ***
 
