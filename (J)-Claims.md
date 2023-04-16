@@ -1,4 +1,4 @@
-### NEW CLAIMS METHOD 1.19.3+:-
+### CLAIMS METHOD 1.19.3+:-
 
 As of 1.19.3, DarkRPG Fabric uses a combination of claims mod to give the players more control.  The mods used are as follows:-
 
@@ -10,7 +10,7 @@ https://www.curseforge.com/minecraft/mc-mods/no-hostiles-around-campfire - Use c
 
 ***
 
-### OLD CLAIMS METHOD 1.19.2 only:-
+### CLAIMS METHOD 1.19.2 only:-
 
 DarkRPG used the Open Parties and Claims (OPAC) mod for claiming land in version 1.19.2 which can be useful on servers to protect your area from other players.
 
