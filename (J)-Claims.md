@@ -1,18 +1,4 @@
-### CLAIMS METHOD 1.19.3+:-
-
-As of 1.19.3, DarkRPG Fabric uses a combination of claims mod to give the players more control.  The mods used are as follows:-
-
-https://www.curseforge.com/minecraft/mc-mods/get-off-my-lawn-reserved (primary claims mod) - Craft claims anchors to place and claim your bases. Use the special goggles to see other player's claims. You do not need to equip the goggles and holding them in the hotbar will also show the claims. You can also craft special augments that each give different effects within your claims.
-
-https://www.curseforge.com/minecraft/mc-mods/castleblocks (optional claims mod) - Use the special blocks to build your base/castle which will stop any unwanted players
-
-https://www.curseforge.com/minecraft/mc-mods/no-hostiles-around-campfire - Use campfires to keep mobs away from your claims and bases
-
-***
-
-### CLAIMS METHOD 1.19.2 only:-
-
-DarkRPG used the Open Parties and Claims (OPAC) mod for claiming land in version 1.19.2 which can be useful on servers to protect your area from other players.
+DarkRPG uses the Open Parties and Claims (OPAC) mod for claiming land in versions 1.19.2+ which can be useful on servers to protect your area from other players.
 
 Mod page- https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims
 
