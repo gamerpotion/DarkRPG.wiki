@@ -22,7 +22,9 @@ You can also use Commands to claim, unclaim, form a party and enter admin-mode. 
 
 `/openpac-claims unclaim` = unclaim chunk
 
-`/openpac-claims admin-mode` = enter admin mode to override claims or edit server claims
+`/openpac-claims admin-mode` = enter admin mode to override claims
+
+`/openpac-claims server-claim-mode` = enter server claim mode (make sure spawn protection is turned to 0 in your server's settings file)
 
 `/openpac` = use to see other config options (_expires-claims-config, player-config, server-claims-config, wilderness-config_)
 
@@ -32,17 +34,19 @@ Remember you can also use the `'` key to open up the config screen to edit your 
 
 Server Users:  Config files and location
 
-Server users can edit the config file which is stored inside the world folder
-
+Server users can edit the config file which are stored inside the config and world folder
+`Root > config`
 `Root > world > serverconfig`
+
+Inside the config folder you will find:-
+
+`openpartiesandclaims-server.toml` = Edit this file to enable/disable various options for your parties & claims
 
 Inside the serverconfig folder you will find the following files:-
 
 `openpartiesandclaims-default-player-config.toml`
 
 `openpartiesandclaims-expired-claim-config.toml`
-
-`openpartiesandclaims-server.toml` = Edit this file to enable/disable various options for your parties & claims
 
 `openpartiesandclaims-server-claim-config.toml`
 
@@ -53,6 +57,7 @@ An example of the `openpartiesandclaims-server.toml` which is used on the Offici
 (refer to https://github.com/gamerpotion/DarkRPG/wiki/(Z)-A-Good-Text-Editor before editing this file)
 
 ```
+
 [serverConfig]
 	#The default language used for server-side localization for players that don't have the mod installed.
 	defaultLanguage = "en_us"
@@ -127,7 +132,7 @@ An example of the `openpartiesandclaims-server.toml` which is used on the Offici
 		#Dimensions to include/exclude from being claimable, depending on the list type in "claimableDimensionsListType".
 		#For example ["minecraft:overworld", "minecraft:the_nether"].
 		#By default the list is empty and of type ALL_BUT, meaning that all dimensions are claimable.
-		claimableDimensionsList = ["minecraft:overworld", "minecraft:the_nether", "minecraft:the_end"]
+		claimableDimensionsList = ["minecraft:overworld", "minecraft:the_nether"]
 		#Whether to allow existing player claims to stay active in unclaimable dimensions which were previously claimable.
 		allowExistingClaimsInUnclaimableDimensions = false
 		#Whether to allow existing player forceloads to stay active in unclaimable dimensions which were previously claimable. Only relevant if existing claims are allowed.
@@ -145,7 +150,7 @@ An example of the `openpartiesandclaims-server.toml` which is used on the Offici
 			#Supports patterns with special characters *, (, ) and |, where * matches anything, ( ) are used for grouping and | means OR.
 			#For example ["*:villager", "minecraft:m(ule|ooshroom)", "#minecraft:axolotl_hunt_targets"].
 			#By default the list is empty with the type set to ALL_BUT, which means that all friendly entities are included.
-			friendlyChunkProtectedEntityList = ["minecraft:boat", "minecraft:chest_boat", "majobroom:majo_broom", "immersive_aircraft:*"]
+			friendlyChunkProtectedEntityList = ["minecraft:boat", "minecraft:chest_boat", "immersive_aircraft:*"]
 			#The type of the list defined in "hostileChunkProtectedEntityList". ONLY - include only the listed entities. ALL_BUT - include all but the listed entities.
 			#Allowed Values: ONLY, ALL_BUT
 			hostileChunkProtectedEntityListType = "ONLY"
@@ -171,7 +176,7 @@ An example of the `openpartiesandclaims-server.toml` which is used on the Offici
 			#Prefix "anything$" is the same as no prefix but allows interaction with any item held in the hand. Please make sure that no item does anything bad when used at a block with such an exception.
 			#Add the same block/tag multiple times to use multiple prefixes. Supports patterns with special characters *, (, ) and |, where * matches anything, ( ) are used for grouping and | means OR.
 			#For example ["minecraft:lever", "minecraft:*_button", "break$minecraft:*_button", "break$minecraft:(*_|)sand"]
-			forcedBlockProtectionExceptionList = ["minecraft:crafting_table", "*waystone", "#minecraft:signs", "anything$adorn:trading_station", "#c:workbenches", "lootr:*"]
+			forcedBlockProtectionExceptionList = ["minecraft:crafting_table", "waystones:*", "#minecraft:signs", "anything$adorn:trading_station", "#c:workbenches", "lootr:*", "#minecraft:doors"]
 			#Custom groups of blocks that a player/claim config should be able to make protection exceptions for. Each group can consist of multiple blocks and block tags.
 			#A group without a prefix creates a player config option for the right-click interaction with the group blocks. The format for a block group is <group ID>{<blocks/tags/wildcards separated by ,>}.
 			#The group ID should consist of at most 32 characters that are letters A-Z, numbers 0-9 or the - and _ characters, e.g. "ePiC-DIRT35{minecraft:dirt, minecraft:grass_block, minecraft:(oak|spruce)_*}".
@@ -278,6 +283,13 @@ An example of the `openpartiesandclaims-server.toml` which is used on the Offici
 			#Wondering where to get the UUIDs or usernames of specific fake players? You can check the source code of the mods that use them or politely ask the mod authors.
 			#For example ["41C82C87-7AfB-4024-BB57-13D2C99CAE77", "FakePlayerName"]
 			staticFakePlayers = ["[IntegratedTunnels]"]
+			#A list of Java classes of fake players that should be excluded from claim protection exceptions given to fake players with the "staticFakePlayers" option
+			#or built-in fake player support, like in the case of Create mod deployers.
+			#This option is meant for fake players similar to ComputerCraft's turtles, which take the UUID of the player that places them. It becomes a problem when a turtle takes
+			#the UUID of a fake player from "staticFakePlayers" or a deployer because the turtle then gets the same privileges without actually being stationary itself nor a deployer.
+			#Adding classes here should not break support of fake players that take the UUID of their owner. It simply takes away privileges which aren't meant for them.
+			#For example ["dan200.computercraft.shared.turtle.core.TurtlePlayer"]
+			staticFakePlayerClassExceptions = ["dan200.computercraft.shared.turtle.core.TurtlePlayer"]
 			#By default, right-click use of some items is allowed in protected chunks, e.g. swords, pickaxes, bows, shield, tridents, splash potions, to let the players protect themselves or interact with some blocks/entities.
 			#To remove such exceptions for specific items, add them to this list. This list applies to both using an item at air and using it at a block/entity. Supports item tags.
 			#Supports patterns with special characters *, (, ) and |, where * matches anything, ( ) are used for grouping and | means OR.
@@ -286,7 +298,7 @@ An example of the `openpartiesandclaims-server.toml` which is used on the Offici
 			#By default, most item right-click uses are disabled in protected chunks. To make an exception for a specific item, add it to this list. This option has a higher priority than "additionalBannedItemsList".
 			#This list applies to both using an item at air and using it at a block/entity. Supports item tags. Supports patterns with special characters *, (, ) and |, where * matches anything, ( ) are used for grouping and | means OR.
 			#For example ["minecraft:fishing_rod", "minecraft:ender_pearl", "minecraft:(red|green)_bed", "#minecraft:beds"]
-			itemUseProtectionExceptionList = ["*umbrella", "gobber2:gobber2_ring_enderchest", "minecraft:diamond", "majobroom:*", "origins:orb_of_origin", "minecraft:firework_rocket", "fwaystones:*", "*backpack", "*guide*", "things:things_almanac", "archon:grimoire", "*book*", "a*tome", "archon:sky_wand", "immersive_aircraft:*"]
+			itemUseProtectionExceptionList = ["minecraft:diamond", "minecraft:experience_bottle", "origins:orb_of_origin", "minecraft:firework_rocket", "waystones:*", "pack_it_up:*", "*guide*", "things:things_almanac", "*book*", "a*tome", "arcanus:*", "immersive_aircraft:*"]
 			#Custom groups of items that a player/claim config should be able to make protection exceptions for. Each group can consist of multiple items and item tags.
 			#Each group creates a player config option for the right-click use of the group items. The format for an item group is <group ID>{<items/tags/wildcards separated by ,>}.
 			#The group ID should consist of at most 32 characters that are letters A-Z, numbers 0-9 or the - and _ characters, e.g. "ePiC-stuff98{minecraft:(writable|written)_book, minecraft:*_book, #minecraft:compasses}".
@@ -308,5 +320,6 @@ An example of the `openpartiesandclaims-server.toml` which is used on the Offici
 			completelyDisabledEntityInteractions = []
 			#Whether to completely disable frost walking on the server. Use this if the regular frost walking protection doesn't work, since there is no game rule for it.
 			completelyDisableFrostWalking = false
+
 
 ```
