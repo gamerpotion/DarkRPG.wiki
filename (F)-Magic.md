@@ -2,7 +2,7 @@ There are 2 primary magic mods included in DarkRPG
 
 ***
 
-Arcanus - https://www.curseforge.com/minecraft/mc-mods/arcanus
+Arcanus - https://www.curseforge.com/minecraft/mc-mods/arcanus (coming soon in 1.20.1)
 
 ***
 
