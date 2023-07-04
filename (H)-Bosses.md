@@ -12,5 +12,7 @@ https://www.curseforge.com/minecraft/mc-mods/mariums-soulslike-weaponry (coming 
 
 https://www.curseforge.com/minecraft/mc-mods/the-graveyard-fabric
 
+https://www.curseforge.com/minecraft/mc-mods/pumpkillagers-quest
+
 
 ***
