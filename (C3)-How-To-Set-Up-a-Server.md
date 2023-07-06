@@ -1,6 +1,6 @@
 There are several ways you can play DarkRPG on a server
 
-First of all make sure you have the modpack installed. Then grab the serverpack file (200+mb) from here - https://www.curseforge.com/minecraft/modpacks/darkrpg/files (click into a modpack file name and serverpack will show up at the bottom section)
+First of all make sure you have the modpack installed. Then grab the serverpack file (200+mb) from here - https://www.curseforge.com/minecraft/modpacks/darkrpg/files
 
 ***
 
