@@ -6,7 +6,7 @@ First of all make sure you have the modpack installed. Then grab the serverpack 
 
 Method #1 Localhost Method
 
-The first method involves setting up a localhost server. Get the serverpack (200mb+) from https://www.curseforge.com/minecraft/modpacks/darkrpg/files
+The first method involves setting up a localhost server. Get the serverpack (200mb+) from https://www.curseforge.com/minecraft/modpacks/darkrpg/files (click into a modpack file name and serverpack will show up at the bottom section)
 
 (Note: Make sure your Java is up to date. It is recommended to get Adoptium OpenJDK - https://adoptium.net/temurin/releases/?version=17)
 
