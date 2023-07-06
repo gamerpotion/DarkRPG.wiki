@@ -4,7 +4,7 @@ First of all make sure you have the modpack installed. Then grab the serverpack 
 
 ***
 
-#1 Localhost Method
+Method #1 Localhost Method
 
 The first method involves setting up a localhost server
 
@@ -18,7 +18,7 @@ Other users on the same network can also connect using this method. You can also
 
 ***
 
-#2 Server Hosting
+Method #2 Server Hosting
 
 The second method involves using a Minecraft Server Hosting service. It is recommended you use a reliable service such as [BisectHosting](https://www.bisecthosting.com/gamerpotion) as it will include one-click pre-installed versions of DarkRPG.
 
