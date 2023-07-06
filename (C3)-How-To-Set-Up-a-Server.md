@@ -6,15 +6,13 @@ First of all make sure you have the modpack installed. Then grab the serverpack 
 
 Method #1 Localhost Method
 
-The first method involves setting up a localhost server
+The first method involves setting up a localhost server. Get the serverpack (200mb+) from https://www.curseforge.com/minecraft/modpacks/darkrpg/files
 
 (Note: Make sure your Java is up to date. It is recommended to get Adoptium OpenJDK - https://adoptium.net/temurin/releases/?version=17)
 
 Extract the serverpack to your desktop or a known location. Then run the 'setup.bat' file.  Wait until you see the 'Done!' message in the console at the bottom, which will indicate the server is now running.
 
-Run the modpack via the CurseForge client, then click the 'MMO' button from main menu.  The serverpack (localhost) server should show up as active with 0/20 players online. You can now connect to this. 
-
-Other users on the same network can also connect using this method. You can also use this method to test things on a local server.
+Run the modpack via the CurseForge client, then click the 'MMO' button from main menu.  The serverpack (localhost) server should show up as active with 0/20 players online. You can now connect to this. Other users on the same network can also connect using this method. You can also use this method to test things on a local server.
 
 ***
 
