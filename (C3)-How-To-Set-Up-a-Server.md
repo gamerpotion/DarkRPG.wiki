@@ -20,7 +20,7 @@ Method #2 Server Hosting
 
 The second method involves using a Minecraft Server Hosting service. It is recommended you use a reliable service such as [BisectHosting](https://www.bisecthosting.com/gamerpotion) as it will include one-click pre-installed versions of DarkRPG.
 
-Go to https://www.bisecthosting.com/gamerpotion and use the code 'gamerpotion' to get your 25% off deal.  It is recommended to set up a server that has at least 6gb or more ram if you are planning on playing with more than 10 people.  You can test and see how the 4gb ram option works but it may be limited to 1-4 players.
+Go to https://www.bisecthosting.com/gamerpotion and use the code 'gamerpotion' to get your 25% off deal.  It is recommended to set up a server that has at least 8gb or more ram if you are planning on playing with more than 10 people.  You can test and see how the 6gb ram option works but it may be limited to 1-4 players.
 
 If you are using Bisect Hosting, then simply go to the Modpack menu and install the latest version of DarkRPG Fabric under the CurseForge section. Then open the modpack on your system and go to the 'MMO' section and add a server to the list giving it your new server's IP address.
 
