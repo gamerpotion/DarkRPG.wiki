@@ -14,15 +14,29 @@ Origins Mods:
 
 * https://www.curseforge.com/minecraft/mc-mods/origins-classes
 
+* https://www.curseforge.com/minecraft/mc-mods/rpg-origins
+
+* https://www.curseforge.com/minecraft/mc-mods/digs-dnd-origins
+
 * https://www.curseforge.com/minecraft/mc-mods/air-chidori-origin
+
+* https://www.curseforge.com/minecraft/mc-mods/land-chidori-origin-origins-addon
+
+* https://www.curseforge.com/minecraft/mc-mods/aqua-chidori-origin-origins-addon
+
+* https://www.curseforge.com/minecraft/mc-mods/dark-chidori-origin-origins-addon
 
 ***
 
 Origins Datapacks (these are all obtained in the datapacks section from the [Origins](https://discord.gg/VdGgwXwWNa) & [Origins Oasis](https://discord.gg/3spdY5TXyF) Discord channels
 
-* Noglin
+* Dolphling
 
-* Sculked Magpie
+* Kitsune
+
+* Warden Hunter
+
+* Wooly
 
 *This list may change in future releases*
 
