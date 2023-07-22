@@ -4,7 +4,7 @@ First of all make sure you have the modpack installed - https://github.com/gamer
 
 The Serverpack can be obtained from - https://www.curseforge.com/minecraft/modpacks/darkrpg/files
 
-If the latest version is not showing, then check out the #files section from the official discord - https://discord.gg/uCPfPBvsRJ
+If the latest version is not showing, then check out the #files section from the official discord - https://discord.gg/suSQ3WmT5S
 
 ***
 
