@@ -10,7 +10,7 @@ Changelog - https://www.gamerpotion.net/2022/03/update-darkrpg-modpack-version-2
 
 Server Land page - https://www.gamerpotion.net/p/darkrpg.html
 
-Discord - https://discord.gg/suSQ3WmT5S
+Discord - https://discord.gg/uCPfPBvsRJ
 
 ![](https://cf.way2muchnoise.eu/full_515345_downloads.svg)
 
