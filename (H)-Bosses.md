@@ -12,7 +12,7 @@ https://www.curseforge.com/minecraft/mc-mods/mariums-soulslike-weaponry
 
 https://www.curseforge.com/minecraft/mc-mods/the-graveyard-fabric
 
-https://www.curseforge.com/minecraft/mc-mods/pumpkillagers-quest
+https://www.curseforge.com/minecraft/mc-mods/archon
 
 
 ***
