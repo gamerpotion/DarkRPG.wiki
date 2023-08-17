@@ -4,7 +4,7 @@ First of all make sure you have the modpack installed - https://github.com/gamer
 
 The Serverpack can be obtained from - https://www.curseforge.com/minecraft/modpacks/darkrpg/files
 
-If the latest version is not showing, then check out the #files section from the official discord - https://discord.gg/suSQ3WmT5S
+If the latest version is not showing, then check out the #files section from the official discord - https://discord.gg/uCPfPBvsRJ
 
 ***
 
@@ -16,7 +16,7 @@ The first method involves setting up a localhost server. Get the serverpack (200
 
 Extract the serverpack to your desktop or a known location.
 
-Serverpack formatting has now changed. Please refer to https://www.gamerpotion.net/2023/08/how-to-run-server-pack-files-for-darkrpg.html
+Serverpack formatting has now changed. For a detailed explanation on how to run the serverpack on your local machine, please refer to https://www.gamerpotion.net/2023/08/how-to-run-server-pack-files-for-darkrpg.html
 
 ***
 
