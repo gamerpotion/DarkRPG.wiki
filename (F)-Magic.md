@@ -1,4 +1,4 @@
-There are 2 primary magic mods included in DarkRPG
+These are the primary magic mods included in DarkRPG:-
 
 ***
 
