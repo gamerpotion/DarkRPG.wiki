@@ -14,5 +14,7 @@ https://www.curseforge.com/minecraft/mc-mods/the-graveyard-fabric
 
 https://www.curseforge.com/minecraft/mc-mods/archon
 
+https://www.curseforge.com/minecraft/mc-mods/spellblade-next
+
 
 ***
