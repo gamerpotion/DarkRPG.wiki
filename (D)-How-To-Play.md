@@ -2,7 +2,7 @@ There are many ways to play the DarkRPG modpack.
 
 Depending on your playstyle you may wish to do the following:-
 
-- Questing - ideal for new players (press L and click on the scroll icon) (build a vanilla crafting table to start your first quest)
+- Questing - ideal for new players (press L and click on the book icon) (build a vanilla crafting table to start your first quest)
 - Casino (press L and click on the scroll icon to see how to play the casino games)
 - Build
 - Explore Biomes
