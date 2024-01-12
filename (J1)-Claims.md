@@ -1,4 +1,4 @@
-DarkRPG uses the Open Parties and Claims (OPAC) mod for claiming land in versions 1.19.2+ which can be useful on servers to protect your area from other players.
+DarkRPG uses the Open Parties and Claims (OPAC) mod for claiming land in versions 1.19.2+ which can be useful on servers to protect your area from other players. For the newly added party and guild system check out this page - https://github.com/gamerpotion/DarkRPG/wiki/(J2)-Party-and-Guild-System
 
 Mod page- https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims
 
