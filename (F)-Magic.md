@@ -6,7 +6,7 @@ Amethyst Imbuement - https://www.curseforge.com/minecraft/mc-mods/amethyst-imbue
 
 ***
 
-Archon - https://www.curseforge.com/minecraft/mc-mods/archon
+Archon - https://www.curseforge.com/minecraft/mc-mods/archon  (currently unavailable)
 
 ***
 
