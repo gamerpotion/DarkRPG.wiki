@@ -11,173 +11,318 @@ Some steps you can ensure to reduce lag are:-
 
 Finally, you may wish to use my settings for ServerCore to further improve your server's performance. Note: these settings are heavily geared on improving performance.
 Close down your server if it's running.
-Open your config folder in your server's directory, then look for `servercore.toml`,
+Open your config folder in your server's directory, then go inside the `servercore` folder, then look for `config.yml`,
 Delete everything inside that file and copy/paste the following:-
 
 ```
 
-# Lets you enable / disable certain features and modify them.
-[features]
-	# (Default = true) Fixes MC-162253, preventing long freezes on the client when crossing chunkborders.
-	# Performing this workaround does require a tiny bit more CPU on the server than it would without it.
-	fix_client_lag_on_chunkborders = true
-	# (Default = false) Stops the server from loading spawn chunks.
-	disable_spawn_chunks = true
-	# (Default = false) Prevents lagspikes caused by players moving into unloaded chunks.
-	prevent_moving_into_unloaded_chunks = true
-	# (Default = false) Makes villagers tick less often if they are stuck in a 1x1 space.
-	lobotomize_villagers = true
-	# (Default = 20) Decides the interval in between villager ticks when lobotomized.
-	lobotomized_tick_interval = 20
-	# (Default = 6000) The amount of ticks between auto-saves when /save-on is active.
-	autosave_interval = 12000
-	# (Default = 40) Decides the chance of XP orbs being able to merge together (1 in X).
-	xp_merge_chance = 40
-	# (Default = 0.5) Decides the radius in blocks that items / xp will merge at.
-	item_merge_radius = 0.5
-	xp_merge_radius = 0.5
+# The main configuration file for ServerCore.
+# Most of these settings can be reloaded without restarting using /servercore reload.
 
-# Modifies mobcaps, no-chunk-tick, simulation and view-distance depending on the MSPT.
-[dynamic]
-	# (Default = false) Enables this feature.
-	enabled = true
-	# (Default = 35) The average MSPT to target.
-	target_mspt = 35
-	# (Default = 15) The amount of seconds between dynamic performance updates.
-	update_rate = 15
-	# (Default = 150) The amount of seconds between dynamic viewdistance updates.
-	# This value is separate from the other checks because it makes all clients reload their chunks.
-	view_distance_update_rate = 150
-	# (Default = [Max: 10, Min: 2, Increment: 1]) Distance in which random ticks and mobspawning can happen.
-	max_chunk_tick_distance = 10
-	min_chunk_tick_distance = 2
-	chunk_tick_distance_increment = 1
-	# (Default = [Max: 10, Min: 2, Increment: 1]) Distance in which the world will tick, similar to no-tick-vd.
-	max_simulation_distance = 10
-	min_simulation_distance = 2
-	simulation_distance_increment = 1
-	# (Default = [Max: 10, Min: 2, Increment: 1]) Distance in which the world will render.
-	max_view_distance = 10
-	min_view_distance = 4
-	view_distance_increment = 1
-	# (Default = [Max: 1.0, Min: 0.3, Increment: 0.1]) Global multiplier that decides the percentage of the mobcap to be used.
-	max_mobcap = 1.0
-	min_mobcap = 0.3
-	mobcap_increment = 0.1
-	# (Default = ["chunk_tick_distance", "mobcap_multiplier", "simulation_distance", "view_distance"])
-	# The order in which the settings will be decreased when the server is overloaded.
-	# Removing a setting from the list will disable it.
-	setting_order = ["chunk_tick_distance", "mobcap_multiplier", "simulation_distance", "view_distance"]
+# Most miscellaneous feature toggles.
+features:
+  # Stops the server from loading spawn chunks.
+  disable-spawn-chunks: true
+  # Prevents lagspikes caused by players moving into unloaded chunks.
+  prevent-moving-into-unloaded-chunks: true
+  # The amount of ticks between auto-saves when /save-on is active.
+  autosave-interval: 12000
+  # The fraction that decides the chance of experience orbs being able to merge with each other. (1 = 100%, 40 = 2.5%)
+  # Note that just like in vanilla, experience orbs will still need to be of the same size to actually merge.
+  xp-merge-fraction: 40
+  # The radius in blocks that experience orbs will merge at.
+  xp-merge-radius: 0.5
+  # The radius in blocks that items will merge at.
+  item-merge-radius: 0.5
+  lobotomize-villagers:
+    # Makes villagers tick less often if they are stuck in a 1x1 space.
+    enabled: true
+    # Decides the interval in between villager ticks when lobotomized.
+    tick-interval: 20
 
-# Stops animals / villagers from breeding if there are too many of the same type nearby.
-[breeding_cap]
-	# (Default = false) Enables this feature.
-	enabled = true
-	# (Default = [Villager: 24, Animals: 32]) Maximum count before stopping entities of the same type from breeding.
-	villager_count = 20
-	animal_count = 20
-	# (Default = [Villager: 64, Animals: 64]) The range it will check for entities of the same type.
-	villager_range = 64
-	animal_range = 64
 
-# Allows you to toggle specific optimizations that don't have full vanilla parity.
+# Automatically modifies dynamic settings based on the server performance.
+dynamic:
+  # Enables dynamic performance checks.
+  enabled: true
+  # The average MSPT to target.
+  target-mspt: 35
+  # The settings that will be decreased when the server is overloaded, in the specified order.
+  # Removing a setting from the list will disable it.
+  # ► max = The maximum value the server will increase the setting to.
+  # ► min = The minimum value the server will decrease the setting to.
+  # ► increment = The amount the setting will be increased or decreased by.
+  # ► interval = The amount of seconds between each check to increase or decrease.
+  dynamic-settings:
+    - setting: 'CHUNK_TICK_DISTANCE'
+      max: 10
+      min: 2
+      increment: 1
+      interval: 15
+
+    - setting: 'MOBCAP_PERCENTAGE'
+      max: 100
+      min: 30
+      increment: 10
+      interval: 15
+
+    - setting: 'SIMULATION_DISTANCE'
+      max: 10
+      min: 2
+      increment: 1
+      interval: 15
+
+    - setting: 'VIEW_DISTANCE'
+      max: 10
+      min: 4
+      increment: 1
+      interval: 150
+
+
+# A special mobcap that only affects the breeding of animals and villagers.
+breeding-cap:
+  # Enables breeding caps.
+  enabled: true
+  # The breeding cap for villagers.
+  # ► limit = The limit of mobs of the same type within range. Setting this to negative will disable the breeding cap.
+  # ► range = The range it will check for entities of the same type.
+  villagers:
+    limit: 20
+    range: 64
+
+  # The breeding cap for animals.
+  # Note that this cap only checks for animals of the same type.
+  # If the limit is 32 you can still breed 32 cows and 32 pigs next to each other.
+  animals:
+    limit: 20
+    range: 64
+
+
+# Gives more control over mob spawning.
+mob-spawning:
+  # Mobcap settings for zombie reinforcements.
+  # ► enforce-mobcaps = Whether to enforce mobcaps for this type of mobspawning.
+  # ► additional-capacity = Additional capacity for this specific mobcap. Decides how much it can spawn over the regular mobcap.
+  # It is recommended to allow them to spawn a bit over the regular mobcap as they would otherwise never get a chance to spawn.
+  zombie-reinforcements:
+    enforce-mobcap: false
+    additional-capacity: 32
+
+  # Mobcap settings for zombified piglin spawning from nether portal random ticks.
+  nether-portal-randomticks:
+    enforce-mobcap: false
+    additional-capacity: 32
+
+  # Mobcap settings for mobs spawned from monster spawners.
+  monster-spawners:
+    enforce-mobcap: false
+    additional-capacity: 32
+
+  # A list of mob categories with their respective mobcap and spawn interval.
+  # ► category = The vanilla spawn category.
+  # ► mobcap = The maximum amount of entities in the same category that can spawn near a player.
+  # ► spawn-interval = The interval between spawn attempts in ticks. Higher values mean less frequent spawn attempts.
+  categories:
+    - category: 'MONSTER'
+      mobcap: 70
+      spawn-interval: 1
+
+    - category: 'CREATURE'
+      mobcap: 10
+      spawn-interval: 400
+
+    - category: 'AMBIENT'
+      mobcap: 15
+      spawn-interval: 1
+
+    - category: 'AXOLOTLS'
+      mobcap: 5
+      spawn-interval: 1
+
+    - category: 'UNDERGROUND_WATER_CREATURE'
+      mobcap: 5
+      spawn-interval: 1
+
+    - category: 'WATER_CREATURE'
+      mobcap: 5
+      spawn-interval: 1
+
+    - category: 'WATER_AMBIENT'
+      mobcap: 20
+      spawn-interval: 1
+
+
+# Settings for commands and their formatting.
+commands:
+  # Enables the /servercore status command.
+  status-enabled: false
+  # Enables the /mobcaps command.
+  mobcaps-enabled: false
+  colors:
+    # The colors used in command feedback. You can use hex codes or minecraft legacy color names.
+    # The primary color is the most used color in command feedback.
+    primary: 'dark_aqua'
+    # The secondary color is used for highlighting important information, like values.
+    secondary: 'green'
+    # The tertiary color is mostly used for text in titles.
+    tertiary: 'aqua'
+
+
+# Activation range can drastically reduce the amount of lag caused by ticking entities.
+# It does this by cleverly skipping certain entity ticks based on the distance to players and other factors, like immunity checks.
+# Immunity checks determine whether an entity should be ticked even when it's outside the activation range, like for example when it is falling or takes damage.
+# Note: while this is a very powerful feature, it can still slow down mobfarms and break very specific technical contraptions.
+activation-range:
+  # Enables activation range.
+  enabled: true
+  # Briefly ticks entities newly added to the world for 10 seconds (includes both spawning and loading).
+  # This gives them a chance to properly immunize when they are spawned if they should be. Can be helpful for mobfarms.
+  tick-new-entities: true
+  # Enables vertical range checks. By default, activation ranges only work horizontally.
+  # This can greatly improve performance on taller worlds, but might break a few very specific ai-based mobfarms.
+  use-vertical-range: true
+  # Skips 1/4th of entity ticks whilst not immune.
+  # This affects entities that are within the activation range, but not immune (for example by falling or being in water).
+  skip-non-immune: true
+  # Allows villagers to tick regardless of the activation range when panicking.
+  villager-tick-panic: false
+  # The time in seconds that a villager needs to be inactive for before obtaining work immunity (if it has work tasks).
+  villager-work-immunity-after: 20
+  # The amount of ticks an inactive villager will wake up for when it has work immunity.
+  villager-work-immunity-for: 20
+  # A list of entity types that should be excluded from activation range checks.
+  excluded-entity-types:
+    - 'minecraft:warden'
+    - 'minecraft:ghast'
+    - 'minecraft:hopper_minecart'
+  # The activation type that will get assigned to any entity that doesn't have a custom activation type.
+  # ► activation-range = The range an entity is required to be in from a player to be activated.
+  # ► tick-interval = The interval between 'active' ticks whilst the entity is inactive. Negative values will disable these active ticks.
+  # ► wakeup-interval = The interval between inactive entity wakeups in seconds.
+  # ► extra-height-up = Allows entities to be ticked when far above the player when vertical range is in use.
+  # ► extra-height-down = Allows entities to be ticked when far below the player when vertical range is in use.
+  default-activation-type:
+    activation-range: 16
+    tick-interval: 20
+    wakeup-interval: -1
+    extra-height-up: false
+    extra-height-down: false
+
+  # A list of custom activation types.
+  # ► name = The name of the activation type.
+  # ► entity-matcher = A list of conditions to filter entities. Only one of these conditions needs to be met for an entity to match.
+  # ► If an entity matches multiple activation types, the one highest in the list will be used. The conditions accept the following formats:
+  #   - Entity type matching    |   Uses the entity type's identifier.  |  'minecraft:zombie' matches zombies, but for example not husks or drowned.
+  #   - Typeof class matching   |   Uses the 'typeof:' prefix.          |  'typeof:monster' matches all monsters.
+  # ► Available typeof classes: mob, monster, raider, neutral, ambient, animal, water_animal, flying_animal, flying_monster, villager.
+  custom-activation-types:
+    - name: 'raider'
+      activation-range: 48
+      tick-interval: 20
+      wakeup-interval: 20
+      extra-height-up: true
+      extra-height-down: false
+      entity-matcher:
+        - 'typeof:raider'
+
+    - name: 'water'
+      activation-range: 16
+      tick-interval: 20
+      wakeup-interval: 60
+      extra-height-up: false
+      extra-height-down: false
+      entity-matcher:
+        - 'typeof:water_animal'
+
+    - name: 'villager'
+      activation-range: 16
+      tick-interval: 20
+      wakeup-interval: 30
+      extra-height-up: false
+      extra-height-down: false
+      entity-matcher:
+        - 'typeof:villager'
+
+    - name: 'zombie'
+      activation-range: 16
+      tick-interval: 20
+      wakeup-interval: 20
+      extra-height-up: true
+      extra-height-down: false
+      entity-matcher:
+        - 'minecraft:zombie'
+        - 'minecraft:husk'
+
+    - name: 'monster-below'
+      activation-range: 32
+      tick-interval: 20
+      wakeup-interval: 20
+      extra-height-up: true
+      extra-height-down: true
+      entity-matcher:
+        - 'minecraft:creeper'
+        - 'minecraft:slime'
+        - 'minecraft:magma_cube'
+        - 'minecraft:hoglin'
+
+    - name: 'flying-monster'
+      activation-range: 48
+      tick-interval: 20
+      wakeup-interval: 20
+      extra-height-up: true
+      extra-height-down: false
+      entity-matcher:
+        - 'minecraft:ghast'
+        - 'minecraft:phantom'
+
+    - name: 'monster'
+      activation-range: 32
+      tick-interval: 20
+      wakeup-interval: 20
+      extra-height-up: true
+      extra-height-down: false
+      entity-matcher:
+        - 'typeof:monster'
+
+    - name: 'animal'
+      activation-range: 16
+      tick-interval: 20
+      wakeup-interval: 60
+      extra-height-up: false
+      extra-height-down: false
+      entity-matcher:
+        - 'typeof:animal'
+        - 'typeof:ambient'
+
+    - name: 'creature'
+      activation-range: 24
+      tick-interval: 20
+      wakeup-interval: 30
+      extra-height-up: false
+      extra-height-down: false
+      entity-matcher:
+        - 'typeof:mob'
+
+```
+
+Open the `optimizations.yml` file and copy/paste/save the following:
+
+```# Allows you to toggle specific optimizations that don't have full vanilla parity.
 # These settings will only take effect after server restarts.
-[optimizations]
-	# (Default = true) Prevents many different lagspikes caused by loading chunks synchronously.
-	# This for example causes maps to only update loaded chunks, which depending on the viewdistance can be a smaller radius than vanilla.
-	reduce_sync_loads = true
-	# (Default = true) Can significantly reduce the time spent on chunk iteration by caching ticking chunks every second.
-	# This is especially useful for servers with a high playercount and / or viewdistance.
-	# Note: The list of ticking chunks is only updated every second, rather than every tick (but that is very unlikely to matter).
-	cache_ticking_chunks = true
-	# (Default = false) Can significantly reduce time spent on mobspawning, but isn't as accurate as vanilla on biome borders.
-	# This may cause mobs from another biome to spawn a few blocks across a biome border (this does not affect structure spawning!).
-	fast_biome_lookups = true
 
-# Allows you to disable specific commands and modify the way some of them are formatted.
-[commands]
-	# Enables / disables the /servercore status command.
-	command_status = false
-	# Enables / disables the /mobcaps command.
-	command_mobcaps = false
-	# The title for the /mobcaps command.
-	mobcap_title = "<dark_aqua>${line} <aqua>Mobcaps</aqua> (<aqua>${mobcap_percentage}</aqua>) ${line}</dark_aqua>"
-	# The content for the /mobcaps command. This is displayed for every existing spawngroup.
-	mobcap_content = "<dark_gray>» <dark_aqua>${name}:</dark_aqua> <green>${current}</green> / <green>${capacity}</green></dark_gray>"
-	# The title for the /servercore status command.
-	status_title = "<dark_aqua>${line} <aqua>ServerCore</aqua> ${line}</dark_aqua>"
-	# The content for the /servercore status command.
-	status_content = "<dark_gray>» <dark_aqua>Version:</dark_aqua> <green>${version}</green>\n» <dark_aqua>Mobcap Percentage:</dark_aqua> <green>${mobcap_percentage}</green>\n» <dark_aqua>Chunk-Tick Distance:</dark_aqua> <green>${chunk_tick_distance}</green>\n» <dark_aqua>Simulation Distance:</dark_aqua> <green>${simulation_distance}</green>\n» <dark_aqua>View Distance:</dark_aqua> <green>${view_distance}</green></dark_gray>"
-	# The title for the /statistics command.
-	stats_title = "<dark_aqua>${line} <aqua>Statistics</aqua> ${line}</dark_aqua>"
-	# The content for the /statistics command.
-	stats_content = "<dark_gray>» <dark_aqua>TPS:</dark_aqua> <green>${tps}</green> - <dark_aqua>MSPT:</dark_aqua> <green>${mspt}</green>\n» <dark_aqua>Total chunk count:</dark_aqua> <green>${chunk_count}</green>\n» <dark_aqua>Total entity count:</dark_aqua> <green>${entity_count}</green>\n» <dark_aqua>Total block entity count:</dark_aqua> <green>${block_entity_count}</green></dark_gray>"
-	# The title for the /statistics (block) entities command.
-	stats_page_title = "<dark_aqua>${line} <aqua>${title}</aqua> by <aqua>${type}</aqua> ${line}</dark_aqua>"
-	stats_page_title_player = "<dark_aqua>${line} <aqua>${title}</aqua> for <aqua>${player}</aqua> ${line}</dark_aqua>"
-	# The content for the /statistics (block) entities command. This is displayed for every entry.
-	stats_page_content = "<green>${index}. <dark_aqua>${name}</dark_aqua> ${count}</green>"
-	# The footer for the /statistics (block) entities command.
-	stats_page_footer = "<dark_aqua>${line} <green>${prev_page}</green> Page <aqua>${page}</aqua> of <aqua>${page_count}</aqua> <green>${next_page}</green> ${line}"
-
-# Stops entities from ticking if they are too far away.
-[activation_range]
-	# (Default = false) Enables this feature.
-	enabled = true
-	# (Default = false) Enables vertical range checks. By default, activation ranges only work horizontally.
-	# This can greatly improve performance on taller worlds, but might break a few very specific ai-based mobfarms.
-	use_vertical_range = true
-	# (Default = false) Skips 1/4th of entity ticks whilst not immune.
-	# This affects entities that are within the activation range, but not immune (for example by falling or being in water).
-	skip_non_immune = true
-	# (Default = true) Allows villagers to tick regardless of the activation range when panicking.
-	villager_tick_panic = false
-	# (Default = false) Allows villagers to tick regardless of the activation range.
-	villager_tick_always = false
-	# (Default = 20) The time in seconds that a villager needs to be inactive for before obtaining work immunity (if it has work tasks).
-	villager_work_immunity_after = 20
-	# (Default = 20) The amount of ticks an inactive villager will wake up for when it has work immunity.
-	villager_work_immunity_for = 20
-	# Activation Range = The range an entity is required to be in from a player to tick.
-	# Tick Inactive = Whether an entity is allowed to tick once per second whilst inactive.
-	# Wakeup Max = The maximum amount of entities in the same group and world that are allowed to be awakened at the same time.
-	# Wakeup Interval = The interval between inactive entity wake ups in seconds.
-	# Activation range settings for villagers.
-	villager_activation_range = 16
-	villager_tick_inactive = true
-	villager_wakeup_max = 4
-	villager_wakeup_interval = 30
-	# Activation range settings for monsters.
-	monster_activation_range = 32
-	monster_tick_inactive = true
-	monster_wakeup_max = 8
-	monster_wakeup_interval = 20
-	# Activation range settings for animals.
-	animal_activation_range = 16
-	animal_tick_inactive = true
-	animal_wakeup_max = 4
-	animal_wakeup_interval = 60
-	# Activation range settings for flying mobs.
-	flying_activation_range = 48
-	flying_wakeup_max = 8
-	flying_wakeup_interval = 10
-	flying_tick_inactive = true
-	# Activation range settings for water mobs.
-	water_activation_range = 16
-	water_tick_inactive = true
-	# Activation range settings for neutral mobs.
-	neutral_activation_range = 24
-	neutral_tick_inactive = true
-	# Activation range settings for zombies.
-	zombie_activation_range = 16
-	zombie_tick_inactive = true
-	# Activation range settings for raider mobs.
-	raider_activation_range = 48
-	raider_tick_inactive = true
-	# Activation range settings for miscellaneous entities.
-	misc_activation_range = 16
-	misc_tick_inactive = true
-
+# Prevents many different lagspikes caused by loading chunks synchronously.
+# This for example causes maps to only update loaded chunks, which depending on the viewdistance can be a smaller radius than vanilla.
+reduce-sync-loads: true
+# Can significantly reduce the time spent on chunk iteration by caching ticking chunks every second.
+# This is especially useful for servers with a high playercount and / or viewdistance.
+# Note: The list of ticking chunks is only updated every second, rather than every tick (but that is very unlikely to matter).
+cache-ticking-chunks: true
+# Can significantly reduce time spent on mobspawning, but isn't as accurate as vanilla on biome borders.
+# This may cause mobs from another biome to spawn a few blocks across a biome border (this does not affect structure spawning!).
+fast-biome-lookups: true
+# Fluid random ticks, like lava spreading fire, are run twice each game tick.
+# Enabling this will cancel the 'duplicate' second fluid tick, but this may cause slight behavior changes.
+cancel-duplicate-fluid-ticks: false
 ```
 
 Save and close the file.  Then restart your server.
