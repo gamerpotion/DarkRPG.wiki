@@ -10,7 +10,7 @@ https://www.curseforge.com/minecraft/mc-mods/mariums-soulslike-weaponry
 
 https://www.curseforge.com/minecraft/mc-mods/the-graveyard-fabric
 
-https://www.curseforge.com/minecraft/mc-mods/archon (current unavailable)
+https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction
 
 https://www.curseforge.com/minecraft/mc-mods/spellblade-next
 
