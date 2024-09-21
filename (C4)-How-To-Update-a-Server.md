@@ -14,8 +14,6 @@ First `Delete` the following folders from the existing server, then `Copy` the f
 
 `config`
 
-`global_packs`
-
 `mods`
 
 (make sure to delete these folders from your previous server folder or old outdated mods will get left over)
