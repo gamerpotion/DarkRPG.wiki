@@ -10,13 +10,13 @@ If the latest version is not showing, then check out the #files section from the
 
 Method #1 Localhost Method
 
-The first method involves setting up a localhost server. Get the serverpack (200mb+) from https://www.curseforge.com/minecraft/modpacks/darkrpg/files (click into a modpack file name and serverpack will show up at the bottom section)
+The first method involves setting up a localhost server. Get the serverpack from https://www.curseforge.com/minecraft/modpacks/darkrpg/files (click into a modpack file name and serverpack will show up at the bottom section)
 
 (Note: Make sure your Java is up to date. It is recommended to get Adoptium OpenJDK - https://adoptium.net/temurin/releases/?version=17)
 
 Extract the serverpack to your desktop or a known location.
 
-Serverpack formatting has now changed. For a detailed explanation on how to run the serverpack on your local machine, please refer to https://www.gamerpotion.net/2023/08/how-to-run-server-pack-files-for-darkrpg.html
+Serverpack formatting has now changed. For a detailed explanation on how to run the serverpack on your local machine, please refer to https://www.gamerpotion.net/2025/08/how-to-install-minecraft-modpack-server.html
 
 ***
 
