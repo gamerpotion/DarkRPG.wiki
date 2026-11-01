@@ -1,3 +1,5 @@
+![DarkRPG Fabric Banner](https://raw.githubusercontent.com/wiki/gamerpotion/DarkRPG/images/darkrpg-banner.png)
+
 # DarkRPG — Player Wiki
 
 **Adventures, classes, magic, formidable bosses, treasure and quests.**
