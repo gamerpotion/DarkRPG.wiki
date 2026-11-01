@@ -4,7 +4,7 @@
 
 **Adventures, classes, magic, formidable bosses, treasure and quests.**
 
-Welcome to the updated DarkRPG Fabric wiki. This guide describes the **9.1.7** modpack, for **Minecraft Java Edition 1.20.1** on **Fabric**.
+Welcome to the updated DarkRPG Fabric wiki. This guide describes the **9.1.7** modpack, for **Minecraft Java Edition 1.20.1** on **Fabric**. This should also apply to versions higher than 9.1.7
 
 DarkRPG combines an RPG-style combat system with origins and classes, several magic schools, exploration, crafting, a large quest book and multiplayer systems. The version 9.1.7 export lists **510 CurseForge projects**, including gameplay mods, libraries, cosmetic packs and shader packs.
 
