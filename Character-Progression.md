@@ -29,4 +29,4 @@ A rare sword isn't necessarily the best choice for a character whose equipment b
 
 Follow your chosen quest chapter, gather its required materials, and try a more difficult dungeon or boss when you're ready. If you hit a wall, improving survivability or mobility can help as much as finding a weapon with higher damage.
 
-Next: [[Weapons & Combat|Weapons-and-Combat]] · [[Armour & Equipment|Armour-and-Equipment]] · [[Crafting & Upgrading|Crafting-and-Upgrading]]
+Next: [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat) · [Armour & Equipment](https://github.com/gamerpotion/DarkRPG/wiki/Armour-and-Equipment) · [Crafting & Upgrading](https://github.com/gamerpotion/DarkRPG/wiki/Crafting-and-Upgrading)

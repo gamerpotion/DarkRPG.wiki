@@ -30,4 +30,4 @@ Before upgrading an important item, check exactly what the recipe or workstation
 
 **Amethyst Imbuement** uses equipment such as the **Imbuing Table** and **Crystal Altar**. Its quest chapter explains the early items and leads you towards more powerful magical equipment.
 
-Next: [[Weapons & Combat|Weapons-and-Combat]] · [[Armour & Equipment|Armour-and-Equipment]] · [[Magic & Spellcasting|Magic-and-Spellcasting]]
+Next: [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat) · [Armour & Equipment](https://github.com/gamerpotion/DarkRPG/wiki/Armour-and-Equipment) · [Magic & Spellcasting](https://github.com/gamerpotion/DarkRPG/wiki/Magic-and-Spellcasting)

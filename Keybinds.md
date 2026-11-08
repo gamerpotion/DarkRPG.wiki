@@ -27,4 +27,4 @@ Some players prefer to keep origin abilities close to their movement keys and pl
 
 **Tip:** DarkRPG has included more than one zoom option. If you see overlapping zoom bindings, choose which one you want to use and assign its key accordingly.
 
-Next: [[Getting Started|Getting-Started]] · [[Origins & Classes|Origins-and-Classes]] · [[Magic & Spellcasting|Magic-and-Spellcasting]]
+Next: [Getting Started](https://github.com/gamerpotion/DarkRPG/wiki/Getting-Started) · [Origins & Classes](https://github.com/gamerpotion/DarkRPG/wiki/Origins-and-Classes) · [Magic & Spellcasting](https://github.com/gamerpotion/DarkRPG/wiki/Magic-and-Spellcasting)

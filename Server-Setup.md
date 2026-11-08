@@ -32,4 +32,4 @@ World generation and large dungeons can create extra load when players travel to
 
 For DarkRPG's public-server information, see the [server page](https://www.gamerpotion.net/p/darkrpg.html).
 
-Next: [[Multiplayer]] · [[Performance Guide|Performance-Guide]] · [[Troubleshooting]]
+Next: [Multiplayer](https://github.com/gamerpotion/DarkRPG/wiki/Multiplayer) · [Performance Guide](https://github.com/gamerpotion/DarkRPG/wiki/Performance-Guide) · [Troubleshooting](https://github.com/gamerpotion/DarkRPG/wiki/Troubleshooting)

@@ -26,4 +26,4 @@ The End is worth returning to after the main dragon fight. There is more to disc
 
 New biomes and structures usually generate when you travel into **unexplored chunks**. If you update an older world, you generally won't see new world-generation features inside areas you've already visited.
 
-Next: [[Dungeons & Structures|Dungeons-and-Structures]] · [[Bosses]] · [[Multiplayer]]
+Next: [Dungeons & Structures](https://github.com/gamerpotion/DarkRPG/wiki/Dungeons-and-Structures) · [Bosses](https://github.com/gamerpotion/DarkRPG/wiki/Bosses) · [Multiplayer](https://github.com/gamerpotion/DarkRPG/wiki/Multiplayer)

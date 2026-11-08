@@ -30,6 +30,6 @@ There is no need to rush into boss fights. DarkRPG has tougher enemies than vani
 
 ## Playing on a server
 
-You and the server should use the **same DarkRPG release**. If the server asks you to add or remove individual mods, confirm that you have the correct pack installed first. Server owners can find the setup process in [[Server Setup|Server-Setup]].
+You and the server should use the **same DarkRPG release**. If the server asks you to add or remove individual mods, confirm that you have the correct pack installed first. Server owners can find the setup process in [Server Setup](https://github.com/gamerpotion/DarkRPG/wiki/Server-Setup).
 
-Next: [[Beginner's Guide|Beginners-Guide]] · [[Keybinds]] · [[Questing]]
+Next: [Beginner's Guide](https://github.com/gamerpotion/DarkRPG/wiki/Beginners-Guide) · [Keybinds](https://github.com/gamerpotion/DarkRPG/wiki/Keybinds) · [Questing](https://github.com/gamerpotion/DarkRPG/wiki/Questing)

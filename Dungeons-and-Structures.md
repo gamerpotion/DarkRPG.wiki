@@ -26,4 +26,4 @@ Not every chest belongs to Lootr. Some modded structures can still use ordinary 
 
 Structures added in a newer pack version normally appear in newly generated chunks rather than replacing structures you've already explored.
 
-Next: [[Bosses]] · [[Dimensions]] · [[Storage & Inventory|Storage-and-Inventory]]
+Next: [Bosses](https://github.com/gamerpotion/DarkRPG/wiki/Bosses) · [Dimensions](https://github.com/gamerpotion/DarkRPG/wiki/Dimensions) · [Storage & Inventory](https://github.com/gamerpotion/DarkRPG/wiki/Storage-and-Inventory)

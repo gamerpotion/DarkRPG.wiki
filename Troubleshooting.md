@@ -32,7 +32,7 @@ DarkRPG uses **Lootr** in supported structures, but not every modded chest neces
 
 ## Shaders, resource packs or FPS problems
 
-Try loading the game **without shaders** first. Check that your selected resource packs are still enabled after an update, and use [[Performance Guide|Performance-Guide]] to work through graphics settings.
+Try loading the game **without shaders** first. Check that your selected resource packs are still enabled after an update, and use [Performance Guide](https://github.com/gamerpotion/DarkRPG/wiki/Performance-Guide) to work through graphics settings.
 
 ## How to report a problem
 

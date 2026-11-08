@@ -24,4 +24,4 @@ Some items are crafted, others come from exploring or defeating enemies. Look at
 
 If you aren't sure how an item is made, search for it in REI. Different equipment mods use different crafting and upgrading systems, so don't assume everything can be improved at the same workstation.
 
-Next: [[Character Progression|Character-Progression]] · [[Crafting & Upgrading|Crafting-and-Upgrading]] · [[Weapons & Combat|Weapons-and-Combat]]
+Next: [Character Progression](https://github.com/gamerpotion/DarkRPG/wiki/Character-Progression) · [Crafting & Upgrading](https://github.com/gamerpotion/DarkRPG/wiki/Crafting-and-Upgrading) · [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat)

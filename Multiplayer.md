@@ -28,4 +28,4 @@ Use the **same DarkRPG Fabric release** as the server you're joining. If you enc
 
 For public server details, visit the [DarkRPG server information page](https://www.gamerpotion.net/p/darkrpg.html).
 
-Next: [[Getting Started|Getting-Started]] · [[Storage & Inventory|Storage-and-Inventory]] · [[Server Setup|Server-Setup]]
+Next: [Getting Started](https://github.com/gamerpotion/DarkRPG/wiki/Getting-Started) · [Storage & Inventory](https://github.com/gamerpotion/DarkRPG/wiki/Storage-and-Inventory) · [Server Setup](https://github.com/gamerpotion/DarkRPG/wiki/Server-Setup)

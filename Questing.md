@@ -38,4 +38,4 @@ If a quest displays an item you haven't seen before, search for it in **REI**. T
 
 Treat the quest book as a collection of adventures. Start with something small, follow a chapter until you find a challenge, then use another part of the modpack to prepare for it. You'll discover far more of DarkRPG that way than by staying with one quest line forever.
 
-Next: [[Beginner's Guide|Beginners-Guide]] · [[Bosses]] · [[Crafting & Upgrading|Crafting-and-Upgrading]]
+Next: [Beginner's Guide](https://github.com/gamerpotion/DarkRPG/wiki/Beginners-Guide) · [Bosses](https://github.com/gamerpotion/DarkRPG/wiki/Bosses) · [Crafting & Upgrading](https://github.com/gamerpotion/DarkRPG/wiki/Crafting-and-Upgrading)

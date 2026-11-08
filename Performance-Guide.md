@@ -32,4 +32,4 @@ Low FPS and server lag are different problems. If your screen feels smooth but m
 
 Server owners can use **spark** to investigate where time is being spent rather than guessing which mod to remove. DarkRPG also includes performance-related mods such as **Lithium**, **FerriteCore** and **ModernFix**; removing them at random can make things worse.
 
-Next: [[Troubleshooting]] · [[Server Setup|Server-Setup]]
+Next: [Troubleshooting](https://github.com/gamerpotion/DarkRPG/wiki/Troubleshooting) · [Server Setup](https://github.com/gamerpotion/DarkRPG/wiki/Server-Setup)

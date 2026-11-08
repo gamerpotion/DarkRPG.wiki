@@ -23,4 +23,4 @@ You don't need a complicated kitchen on your first day. Start with a reliable so
 
 Check the **Farmer** quest chapter whenever you want an idea for what to cook or craft next. You can also combine farming with **Create** and the storage mods when your base gets larger.
 
-Next: [[Storage & Inventory|Storage-and-Inventory]] · [[Questing]]
+Next: [Storage & Inventory](https://github.com/gamerpotion/DarkRPG/wiki/Storage-and-Inventory) · [Questing](https://github.com/gamerpotion/DarkRPG/wiki/Questing)

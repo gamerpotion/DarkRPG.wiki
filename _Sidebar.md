@@ -1,24 +1,24 @@
 # DarkRPG Wiki
 
-- [[Home|Home]]
-- [[Getting Started|Getting-Started]]
-- [[Beginner's Guide|Beginners-Guide]]
-- [[Origins & Classes|Origins-and-Classes]]
-- [[Character Progression|Character-Progression]]
-- [[Magic & Spellcasting|Magic-and-Spellcasting]]
-- [[Weapons & Combat|Weapons-and-Combat]]
-- [[Armour & Equipment|Armour-and-Equipment]]
-- [[Bosses|Bosses]]
-- [[Dimensions|Dimensions]]
-- [[Dungeons & Structures|Dungeons-and-Structures]]
-- [[Questing|Questing]]
-- [[Crafting & Upgrading|Crafting-and-Upgrading]]
-- [[Farming & Cooking|Farming-and-Cooking]]
-- [[Storage & Inventory|Storage-and-Inventory]]
-- [[Multiplayer|Multiplayer]]
-- [[Keybinds|Keybinds]]
-- [[Performance Guide|Performance-Guide]]
-- [[Server Setup|Server-Setup]]
-- [[Troubleshooting|Troubleshooting]]
-- [[Installed Mods|Installed-Mods]]
-- [[Legacy Wiki|Legacy-Wiki]]
+- [Home](https://github.com/gamerpotion/DarkRPG/wiki/Home)
+- [Getting Started](https://github.com/gamerpotion/DarkRPG/wiki/Getting-Started)
+- [Beginner's Guide](https://github.com/gamerpotion/DarkRPG/wiki/Beginners-Guide)
+- [Origins & Classes](https://github.com/gamerpotion/DarkRPG/wiki/Origins-and-Classes)
+- [Character Progression](https://github.com/gamerpotion/DarkRPG/wiki/Character-Progression)
+- [Magic & Spellcasting](https://github.com/gamerpotion/DarkRPG/wiki/Magic-and-Spellcasting)
+- [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat)
+- [Armour & Equipment](https://github.com/gamerpotion/DarkRPG/wiki/Armour-and-Equipment)
+- [Bosses](https://github.com/gamerpotion/DarkRPG/wiki/Bosses)
+- [Dimensions](https://github.com/gamerpotion/DarkRPG/wiki/Dimensions)
+- [Dungeons & Structures](https://github.com/gamerpotion/DarkRPG/wiki/Dungeons-and-Structures)
+- [Questing](https://github.com/gamerpotion/DarkRPG/wiki/Questing)
+- [Crafting & Upgrading](https://github.com/gamerpotion/DarkRPG/wiki/Crafting-and-Upgrading)
+- [Farming & Cooking](https://github.com/gamerpotion/DarkRPG/wiki/Farming-and-Cooking)
+- [Storage & Inventory](https://github.com/gamerpotion/DarkRPG/wiki/Storage-and-Inventory)
+- [Multiplayer](https://github.com/gamerpotion/DarkRPG/wiki/Multiplayer)
+- [Keybinds](https://github.com/gamerpotion/DarkRPG/wiki/Keybinds)
+- [Performance Guide](https://github.com/gamerpotion/DarkRPG/wiki/Performance-Guide)
+- [Server Setup](https://github.com/gamerpotion/DarkRPG/wiki/Server-Setup)
+- [Troubleshooting](https://github.com/gamerpotion/DarkRPG/wiki/Troubleshooting)
+- [Installed Mods](https://github.com/gamerpotion/DarkRPG/wiki/Installed-Mods)
+- [Legacy Wiki](https://github.com/gamerpotion/DarkRPG/wiki/Legacy-Wiki)

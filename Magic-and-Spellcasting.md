@@ -30,4 +30,4 @@ The mod also has magical scepters and three spell disciplines: **Wit**, **Fury**
 
 Not every spell uses the same items or progression rules. Use the corresponding quest chapter and in-game descriptions when switching between magic mods.
 
-Next: [[Character Progression|Character-Progression]] · [[Armour & Equipment|Armour-and-Equipment]] · [[Bosses]]
+Next: [Character Progression](https://github.com/gamerpotion/DarkRPG/wiki/Character-Progression) · [Armour & Equipment](https://github.com/gamerpotion/DarkRPG/wiki/Armour-and-Equipment) · [Bosses](https://github.com/gamerpotion/DarkRPG/wiki/Bosses)

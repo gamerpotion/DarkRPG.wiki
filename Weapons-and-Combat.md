@@ -32,4 +32,4 @@ Use the chapter to see what comes next and REI to check the recipe for the sword
 
 Bring healing, learn when to dodge and keep an eye on your surroundings. Many modded bosses punish standing still or attacking continuously. If a fight feels impossible, you may need better defence, more mobility or a different damage type rather than another level of damage alone.
 
-Next: [[Bosses]] · [[Armour & Equipment|Armour-and-Equipment]] · [[Crafting & Upgrading|Crafting-and-Upgrading]]
+Next: [Bosses](https://github.com/gamerpotion/DarkRPG/wiki/Bosses) · [Armour & Equipment](https://github.com/gamerpotion/DarkRPG/wiki/Armour-and-Equipment) · [Crafting & Upgrading](https://github.com/gamerpotion/DarkRPG/wiki/Crafting-and-Upgrading)

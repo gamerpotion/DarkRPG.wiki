@@ -33,4 +33,4 @@ Food, spare blocks, a way to light your surroundings, your preferred weapon, and
 
 Don't feel you need to finish one quest chapter before opening another. The quest book is there to help you explore the pack, not force everyone into the same playstyle.
 
-Next: [[Origins & Classes|Origins-and-Classes]] · [[Weapons & Combat|Weapons-and-Combat]] · [[Magic & Spellcasting|Magic-and-Spellcasting]]
+Next: [Origins & Classes](https://github.com/gamerpotion/DarkRPG/wiki/Origins-and-Classes) · [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat) · [Magic & Spellcasting](https://github.com/gamerpotion/DarkRPG/wiki/Magic-and-Spellcasting)

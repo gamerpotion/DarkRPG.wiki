@@ -22,4 +22,4 @@ A useful approach is to keep separate storage for ores, ingredients, magic suppl
 
 **Lootr** supports personal loot in compatible chests. When playing with friends, this can let each player collect loot from the same supported chest. Ordinary or unsupported modded chests may still be shared, so check before relying on that behaviour.
 
-Next: [[Dungeons & Structures|Dungeons-and-Structures]] · [[Crafting & Upgrading|Crafting-and-Upgrading]]
+Next: [Dungeons & Structures](https://github.com/gamerpotion/DarkRPG/wiki/Dungeons-and-Structures) · [Crafting & Upgrading](https://github.com/gamerpotion/DarkRPG/wiki/Crafting-and-Upgrading)

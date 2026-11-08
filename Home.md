@@ -8,7 +8,7 @@ Welcome to **DarkRPG**, a Minecraft adventure modpack full of magic, new weapons
 
 ## New to DarkRPG?
 
-Start with [[Getting Started|Getting-Started]] to install the pack and set up your controls. Then read the [[Beginner's Guide|Beginners-Guide]] for a few things worth doing before your first dungeon.
+Start with [Getting Started](https://github.com/gamerpotion/DarkRPG/wiki/Getting-Started) to install the pack and set up your controls. Then read the [Beginner's Guide](https://github.com/gamerpotion/DarkRPG/wiki/Beginners-Guide) for a few things worth doing before your first dungeon.
 
 The in-game **FTB Quests** book is your companion throughout the game. It introduces the main mods, points you towards new equipment and gives you challenges to complete as you explore.
 
@@ -16,13 +16,13 @@ The in-game **FTB Quests** book is your companion throughout the game. It introd
 
 | Your adventure | Your character | Your world |
 | --- | --- | --- |
-| [[Getting Started|Getting-Started]] | [[Origins & Classes|Origins-and-Classes]] | [[Dimensions]] |
-| [[Beginner's Guide|Beginners-Guide]] | [[Character Progression|Character-Progression]] | [[Dungeons & Structures|Dungeons-and-Structures]] |
-| [[Questing]] | [[Magic & Spellcasting|Magic-and-Spellcasting]] | [[Bosses]] |
-| [[Crafting & Upgrading|Crafting-and-Upgrading]] | [[Weapons & Combat|Weapons-and-Combat]] | [[Multiplayer]] |
-| [[Storage & Inventory|Storage-and-Inventory]] | [[Armour & Equipment|Armour-and-Equipment]] | [[Farming & Cooking|Farming-and-Cooking]] |
+| [Getting Started](https://github.com/gamerpotion/DarkRPG/wiki/Getting-Started) | [Origins & Classes](https://github.com/gamerpotion/DarkRPG/wiki/Origins-and-Classes) | [Dimensions](https://github.com/gamerpotion/DarkRPG/wiki/Dimensions) |
+| [Beginner's Guide](https://github.com/gamerpotion/DarkRPG/wiki/Beginners-Guide) | [Character Progression](https://github.com/gamerpotion/DarkRPG/wiki/Character-Progression) | [Dungeons & Structures](https://github.com/gamerpotion/DarkRPG/wiki/Dungeons-and-Structures) |
+| [Questing](https://github.com/gamerpotion/DarkRPG/wiki/Questing) | [Magic & Spellcasting](https://github.com/gamerpotion/DarkRPG/wiki/Magic-and-Spellcasting) | [Bosses](https://github.com/gamerpotion/DarkRPG/wiki/Bosses) |
+| [Crafting & Upgrading](https://github.com/gamerpotion/DarkRPG/wiki/Crafting-and-Upgrading) | [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat) | [Multiplayer](https://github.com/gamerpotion/DarkRPG/wiki/Multiplayer) |
+| [Storage & Inventory](https://github.com/gamerpotion/DarkRPG/wiki/Storage-and-Inventory) | [Armour & Equipment](https://github.com/gamerpotion/DarkRPG/wiki/Armour-and-Equipment) | [Farming & Cooking](https://github.com/gamerpotion/DarkRPG/wiki/Farming-and-Cooking) |
 
-For controls and technical help, see [[Keybinds]], [[Performance Guide|Performance-Guide]], [[Troubleshooting]] and [[Server Setup|Server-Setup]]. You can also browse the [[Installed Mods|Installed-Mods]] overview.
+For controls and technical help, see [Keybinds](https://github.com/gamerpotion/DarkRPG/wiki/Keybinds), [Performance Guide](https://github.com/gamerpotion/DarkRPG/wiki/Performance-Guide), [Troubleshooting](https://github.com/gamerpotion/DarkRPG/wiki/Troubleshooting) and [Server Setup](https://github.com/gamerpotion/DarkRPG/wiki/Server-Setup). You can also browse the [Installed Mods](https://github.com/gamerpotion/DarkRPG/wiki/Installed-Mods) overview.
 
 ## Links
 
@@ -31,4 +31,4 @@ For controls and technical help, see [[Keybinds]], [[Performance Guide|Performan
 - [GamerPotion website and changelogs](https://www.gamerpotion.net/)
 - [Community Discord](https://discord.gg/uCPfPBvsRJ)
 
-Looking for information from older releases? The original pages have been preserved in the [[Legacy Wiki|Legacy-Wiki]].
+Looking for information from older releases? The original pages have been preserved in the [Legacy Wiki](https://github.com/gamerpotion/DarkRPG/wiki/Legacy-Wiki).
