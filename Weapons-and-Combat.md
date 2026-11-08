@@ -1,35 +1,77 @@
 # Weapons & Combat
 
-Combat in DarkRPG feels different from vanilla Minecraft. **Better Combat** changes the way melee attacks work, while new weapon types, combat rolls and magic give you plenty of options for dealing with enemies.
+DarkRPG's combat is built around **Better Combat**, new weapon styles, dodging, special abilities and magical builds. Two swords with similar damage numbers can feel completely different, so try a weapon's attack pattern before deciding it's the one you want to upgrade.
 
-## Learn the rhythm of Better Combat
+## How fighting works
 
-Different weapons attack at different speeds and have different attack patterns. A heavy weapon can hit hard but leaves less room for mistakes, while a quicker weapon may suit someone who prefers staying mobile.
+**Better Combat** changes melee attack animations and attack patterns. **Combat Roll** gives you another way to avoid or reposition around attacks. This means timing, movement and weapon reach matter: repeatedly clicking without watching the enemy is rarely a good approach against tougher mobs.
 
-Try a few weapons on ordinary mobs before heading into a dungeon. **Combat Roll** gives you a way to reposition or escape dangerous attacks; set its key in **Options → Controls**. If you want a safe place to practise, the pack also includes the **Target Dummy** mod.
+The supplied controls put **Combat Roll on R**. Other mods also use R for special actions, so check your keybinds if rolling or a transformation isn't working as expected.
 
-## Finding a weapon you like
+**MmmMmmMmmMmm (Target Dummy)** is installed if you want to practise attacks before risking equipment in a dungeon.
 
-| Mod | Why you might try it |
+## Weapon mods in DarkRPG
+
+| Mod | Weapons and fighting style | Where to learn more |
+| --- | --- | --- |
+| **Simply Swords** | A large selection of swords and special weapons with different styles. | **Simply Swords** quest chapter. |
+| **Simply More** | Further weapons designed to extend the Simply Swords collection. | **Simply Swords** chapter and REI. |
+| **Simply Bows** | More choices for players who favour ranged combat. | **Simply Swords** and related equipment tasks. |
+| **Marium's Soulslike Weaponry** | Themed weapons and powerful boss-related equipment, some with special key-activated moves. | **Souls Like Weapons** chapter. |
+| **Greater Greatswords** | Oversized weapons divided into tiers, with abilities as you progress. | **Greatswords** chapter. |
+| **DarkBlades** | Powerful later-game weapons, armour and tools. | **Dark Blades** chapter. |
+| **Arsenal (RPG Series)** | Class-themed melee and magical weapons. | **Battlemage** chapter. |
+| **Rogues & Warriors** | Martial class equipment for different melee styles. | **Spell Blades & Such** and **Battlemage**. |
+| **Archers + Archers Expansion** | Bows and other ranged equipment. | **Battlemage** and **Loot & Explore**. |
+| **DragonLoot** | Gear and weapons earned through dragon-related progression. | **Dragon Loot** chapter. |
+| **Basic Weapons and RPG PVP Swords and Tools** | Additional weapon choices and equipment recipes. | REI. |
+
+## Greater Greatswords: tiered progression
+
+**Greater Greatswords** has its own quest chapter with item collection goals and tier completion tasks. Early examples include:
+
+| Example weapon | What to look for |
 | --- | --- |
-| **Simply Swords** | A wide selection of melee weapons, including distinctive special weapons. |
-| **Simply More** | More weapons to use alongside Simply Swords. |
-| **Simply Bows** | Extra options for ranged builds. |
-| **Marium's Soulslike Weaponry** | Powerful weapons and challenging encounters inspired by soulslike games. |
-| **Greater Greatswords** | Oversized weapons with tiered progression and special abilities. |
-| **DarkBlades** | More high-end weapons, tools and equipment to pursue. |
-| **RPG Series equipment** | Weapons that work well with class-based builds. |
+| **Iron Greatsword** | One of the introductory greatswords. |
+| **Steel Greatsword** | Another early weapon with its own damage and speed trade-offs. |
+| **Heavy Knight Greatsword** | A heavier option; pay attention to its attack rhythm. |
+| **Higher-tier greatswords** | Work through the chapter's tier milestones and check individual ability tooltips. |
 
-A weapon that looks impressive isn't automatically the right choice for your character. Compare attack damage, attack speed and the effects listed in its tooltip.
+The quest book follows the weapon collection; **REI** shows the relevant recipes. Don't rely on a single universal recipe for all greatswords—some require specialised materials or later-tier upgrades.
 
-## Working towards greatswords
+## Soulslike Weaponry
 
-The **Greatswords** quest chapter follows the progression of **Greater Greatswords**, including increasingly powerful weapon tiers and upgrade materials. Early swords include the **Iron Greatsword**, **Steel Greatsword** and **Heavy Knight Greatsword**, with more advanced weapons to work towards.
+**Marium's Soulslike Weaponry** includes a long list of collectible weapons and items associated with challenging encounters. The **Souls Like Weapons** quest chapter is a good checklist for the collection. Some weapon abilities have dedicated controls, including parrying, switching modes, returning a thrown weapon or triggering a special attack.
 
-Use the chapter to see what comes next and REI to check the recipe for the sword you want to craft. Abilities and upgrade requirements can vary between weapons.
+Check **Controls** for the abilities of whichever weapon you're actually holding. Not every special key applies to every weapon, and some abilities need cooldowns or other conditions.
 
-## Fighting tougher enemies
+## Ranged combat
 
-Bring healing, learn when to dodge and keep an eye on your surroundings. Many modded bosses punish standing still or attacking continuously. If a fight feels impossible, you may need better defence, more mobility or a different damage type rather than another level of damage alone.
+A bow-focused character has several routes: **Simply Bows**, **Archers (RPG Series)**, **Archers Expansion** and the special ranged weapons featured in **Loot & Explore**. Ranged attacks are particularly useful when fighting dangerous enemies that punish close contact.
 
-Next: [Bosses](https://github.com/gamerpotion/DarkRPG/wiki/Bosses) · [Armour & Equipment](https://github.com/gamerpotion/DarkRPG/wiki/Armour-and-Equipment) · [Crafting & Upgrading](https://github.com/gamerpotion/DarkRPG/wiki/Crafting-and-Upgrading)
+If your arrows or shots feel weak, compare the weapon's tooltip, bonuses and compatible ammunition or class equipment before replacing it. More damage isn't the only advantage of ranged combat; the ability to stay out of reach matters.
+
+## Spellblades and hybrid combat
+
+A hybrid fighter combines melee attacks with spellcasting or special effects. DarkRPG includes **Wizards**, **Paladins & Priests**, **Witcher** and several RPG Series additions, along with **Spell Engine** and **Spell Power Attributes**. This makes it possible to favour magic while still using a real melee weapon.
+
+For a hybrid build, look at **both attack stats and magic stats**. If you only upgrade one side, the other may lag behind.
+
+## Improving your weapons
+
+- **TieredZ** may give weapons item modifiers. Read the modifier rather than judging by item colour alone.
+- **Mythic Metals**, **Mythic Upgrades**, **Advanced Netherite** and **Alloy Forgery** provide alternative equipment and material progression.
+- **Simply Swords**, **Greater Greatswords** and **DarkBlades** each have their own equipment lines. Check their quests and REI for the next step.
+- Some weapons are obtained from **loot or boss encounters** rather than normal crafting.
+
+## Fighting bosses without losing everything
+
+1. Learn the boss's attack range and movement before committing to a long attack animation.
+2. Keep a backup healing item or defensive ability ready.
+3. Clear nearby enemies if possible; being surrounded is often more dangerous than the boss alone.
+4. Bring a ranged option if the enemy spends time out of melee reach.
+5. Leave spare equipment at base and mark the entrance or arena.
+
+Use the expanded [Bosses](https://github.com/gamerpotion/DarkRPG/wiki/Bosses) guide for encounter locations and summoning details.
+
+Next: [Armour & Equipment](https://github.com/gamerpotion/DarkRPG/wiki/Armour-and-Equipment) · [Character Progression](https://github.com/gamerpotion/DarkRPG/wiki/Character-Progression) · [Crafting & Upgrading](https://github.com/gamerpotion/DarkRPG/wiki/Crafting-and-Upgrading)

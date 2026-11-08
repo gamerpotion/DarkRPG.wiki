@@ -1,32 +1,85 @@
 # Character Progression
 
-There isn't one level that determines how strong your character is in DarkRPG. Your origin, skills, weapons, armour, spell equipment and accessories all contribute to how you play.
+DarkRPG doesn't have a single number that determines whether you're ready for the next boss. Your origin, class, skill trees, attributes, spells, weapons and equipment work together. A strong character is one whose gear and abilities suit the way you like to fight.
 
-## Skills and class abilities
+## Your character has several layers
 
-**Pufferfish's Skills**, **Default Skill Trees** and **Skills Mastery** provide skill-tree progression. The **RPG Series Skill Tree** and **More RPG Classes – Skill Tree** add character specialisations tied to class-style gameplay.
+| System | Installed content | What it changes |
+| --- | --- | --- |
+| **Origin and class** | Origins, Origins: Classes and many Origins addons | Starting abilities, limitations and character identity. |
+| **Skill trees** | Pufferfish's Skills, Default Skill Trees, Skills Mastery, Skill Tree (RPG Series), More RPG Classes – Skill Tree | Earned points and unlockable bonuses. |
+| **Attributes** | Pufferfish's Attributes, Zenith Attributes, Spell Power Attributes | Different combat and magical attributes used by equipment and skills. |
+| **Equipment quality** | TieredZ and compatible gear mods | Modifiers that may change an item's usefulness. |
+| **Special equipment** | Jewelry, Relics, Artifacts, Armory, Greater Greatswords and more | Unique effects, weapon abilities, defensive stats and accessories. |
 
-Open the relevant skill screen and read each node before spending points. Some skills are most useful for melee builds, while others suit spellcasting, ranged combat or survival.
+These systems overlap, but they aren't interchangeable. Resetting a skill tree doesn't automatically reset an origin, and changing armour doesn't remove a skill-tree choice.
 
-The **Skills** quest chapter also covers class-skill resets. If you want to change direction, check that chapter before assuming your first selection is permanent.
+## Skill trees: where to begin
 
-## Improve your gear as you grow
+Press **K** to open **Pufferfish's Skills** using the supplied default controls. The pack includes several skill-tree addons, so look through the available categories before spending all your points.
 
-Better equipment makes a noticeable difference. **Mythic Metals**, **Simply Swords**, **Greater Greatswords**, **DarkBlades** and the RPG Series offer different upgrade paths, while **TieredZ** and related item-quality systems can change an item's attributes.
+**Default Skill Trees** provides familiar **combat** and **mining** progression. Its combat tree rewards fighting, while its mining tree rewards gathering and processing ores and stone. The **RPG Series** and **More RPG Classes** additions offer class-flavoured options, and **Skills Mastery** adds another tree to work on.
 
-When comparing two pieces of gear, look beyond the item name. Check its attack speed, damage, protection, spell bonuses and any special effects shown in the tooltip.
+When choosing a skill:
 
-## Build around a playstyle
+1. Read what the node actually improves rather than choosing by icon alone.
+2. Check which nodes lead to stronger bonuses later.
+3. Prioritise survivability if you're dying quickly, or damage and mobility if you're already comfortable defending yourself.
+4. Experiment with a single playstyle before splitting your points across unrelated bonuses.
 
-- **Melee:** Combine a weapon you like using with armour, mobility and defensive skills.
-- **Ranged:** Use bows or ranged class equipment and stay mobile instead of trading hits at close range.
-- **Spellcaster:** Pay attention to mana, spell power, casting equipment and the effects of jewellery or relics.
-- **Hybrid:** Mix melee and spell abilities, but make sure your gear actually supports both.
+## Resetting your skills
 
-A rare sword isn't necessarily the best choice for a character whose equipment boosts a different attack type.
+DarkRPG has a built-in way to change your mind. The **Skills** chapter of **FTB Quests** includes repeatable reset tasks. The supplied quest configuration includes these options:
 
-## What to work towards
+| Reset task | Requirement shown in the quest book |
+| --- | --- |
+| **Reset Class Skills** | 10 Silver Coins |
+| **Reset Mastery Skills** | 10 Silver Coins |
+| **Reset Combat Skills** | 10 Silver Coins |
+| **Reset Weapon Skills** | 10 Silver Coins |
 
-Follow your chosen quest chapter, gather its required materials, and try a more difficult dungeon or boss when you're ready. If you hit a wall, improving survivability or mobility can help as much as finding a weapon with higher damage.
+The **Shop** chapter explains the pack's coin exchanges. These tasks affect skill trees; they aren't an Orb of Origin or a replacement for choosing an origin.
 
-Next: [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat) · [Armour & Equipment](https://github.com/gamerpotion/DarkRPG/wiki/Armour-and-Equipment) · [Crafting & Upgrading](https://github.com/gamerpotion/DarkRPG/wiki/Crafting-and-Upgrading)
+## Build around the way you fight
+
+### Melee fighter
+
+Choose a weapon with an attack pattern you can manage in **Better Combat**. Pair it with armour, defensive attributes and **Combat Roll**. Heavy greatswords can be powerful but aren't automatically ideal for a fast, evasive character.
+
+**Good quest chapters:** Simply Swords, Greatswords, Dark Blades, Battlemage.
+
+### Ranged fighter
+
+Try **Archers (RPG Series)**, **Archers Expansion**, **Simply Bows** and the ranged equipment from **Arsenal** and **Loot & Explore**. Movement and positioning matter because your build depends on keeping distance.
+
+**Good quest chapters:** Battlemage, Simply Swords, Loot & Explore.
+
+### Spellcaster
+
+Choose a small set of spells from **Wizards**, **Paladins & Priests**, **Elemental Wizards** or another magic addon and look for matching spell power, mana and accessory bonuses.
+
+**Good quest chapters:** Battlemage, Spell Blades & Such, Amethyst Imbuement, Witcher.
+
+### Explorer or support character
+
+Useful movement powers, a backpack, improved healing and helpful trinkets can be just as valuable as damage. In multiplayer, a durable or support-focused build makes long dungeon trips easier for the group.
+
+**Good quest chapters:** Origins, Skills, Backpacks, Trinkets, Icarus Wings.
+
+## How to tell whether new gear is really better
+
+DarkRPG items can have several types of bonuses. Before replacing an item, compare:
+
+- **Attack Damage** and **Attack Speed** for melee weapons.
+- **Armour** and related defensive attributes for body equipment.
+- **Spell power**, mana-related stats or casting effects for magical builds.
+- **Special abilities**, including whether they require a cooldown, resource or activation key.
+- **TieredZ modifiers** and the item's tooltip details.
+
+Test unfamiliar equipment somewhere safe. An ability that triggers under special conditions may matter more than a small increase in a single stat.
+
+## A sensible progression route
+
+Start with survival gear, establish your skills and choose a weapon or spell style. Complete one or two equipment quest chapters, then use exploration to gather rare materials. Tackle more dangerous bosses when your damage, defence and mobility can handle them. Don't overlook improvements that make you harder to kill.
+
+Next: [Origins & Classes](https://github.com/gamerpotion/DarkRPG/wiki/Origins-and-Classes) · [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat) · [Armour & Equipment](https://github.com/gamerpotion/DarkRPG/wiki/Armour-and-Equipment)

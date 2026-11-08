@@ -1,33 +1,69 @@
-# Crafting & Upgrading
+# Crafting, Materials & Upgrading
 
-DarkRPG adds new ores, materials, workstations and equipment progression. Plenty of items can't be made with a normal crafting table, so **REI** is one of the most useful tools you'll have.
+DarkRPG has several different crafting systems. Alongside a normal crafting table and smithing table, you'll find alloy processing, Create machinery, amethyst magic and unique weapon progression. The important skill is knowing **which mod's workstation and materials** your next upgrade needs.
 
-## Find recipes with REI
+## Find any recipe with REI
 
-Open your inventory and search for the item you want to make. REI can show the recipe for an item and the other recipes that use it. If you're collecting unfamiliar metals, crystals or monster drops, this is the quickest way to find out what they're for.
+**Roughly Enough Items (REI)** is included in DarkRPG. Use its item list to look up recipes and uses for an unfamiliar material. If the result isn't made in an ordinary crafting grid, follow the recipe to its workstation or processing method.
 
-A recipe might need a smithing table, an alloy forge, a Create machine or another modded workstation. The recipe screen will help you identify the right equipment.
+A good habit is to check **uses**, not just the basic recipe. Rare ores, dungeon drops and crafting components can be ingredients in multiple mods.
 
-## Alloy Forgery and new materials
+## The main crafting systems
 
-**Alloy Forgery** adds a way to process and combine materials, and its FTB Quests chapter introduces the system. **Mythic Metals**, **Bronze**, **Advanced Netherite**, **Mythic Upgrades** and other equipment mods provide new reasons to gather resources.
+| System | What it helps you make | Where to learn it |
+| --- | --- | --- |
+| **Alloy Forgery** | Materials and alloys used by equipment mods. | **Alloy Forgery** quest chapter. |
+| **Mythic Metals** | Extra metals, ores, equipment and special materials. | **Alloy Forgery** and REI. |
+| **Mythic Upgrades** | Additional gear improvements and materials. | **Alloy Forgery** progression. |
+| **Advanced Netherite** | Equipment upgrades beyond normal Netherite. | REI and relevant crafting tasks. |
+| **Create Fabric** | Mechanical processing and automated crafting. | **Create** quest chapter. |
+| **Create: Food** | Food-related production and processing with Create. | REI and Create experimentation. |
+| **Amethyst Imbuement** | Magical items, scepters and upgrades. | **Amethyst Imbuement** quest chapter. |
+| **Greater Greatswords** | The pack's oversized sword progression. | **Greatswords** chapter. |
+| **DarkBlades** | Later-game weapons, armour and tools. | **Dark Blades** chapter. |
+| **DarkSmithing / DarkBindings** | Extra or adjusted recipes for select items and smithing materials. | Check REI for the actual available recipe. |
 
-If a recipe asks for a material you don't recognise, check its uses in REI before using up rare ingredients. Some metals are useful across several mods and equipment lines.
+## Alloy Forgery and Mythic Metals
 
-## Create
+**Mythic Metals** introduces additional metals worth mining and keeping. **Alloy Forgery** provides a way to produce some of the materials used in advanced crafting, while **Mythic Upgrades** gives you more reasons to collect resources.
 
-**Create Fabric** brings mechanical crafting and automation into the pack. The **Create** quest chapter is a good starting point for learning the main components and working towards more elaborate machines.
+The **Alloy Forgery** quest chapter contains a large collection of materials and equipment tasks. If you're unsure what to make next, follow its early progression and compare it with what your chosen weapon or armour requires.
 
-Create can be useful even for players who mostly enjoy combat: automated processing and organised production can make gathering supplies for high-end equipment easier.
+Keep a chest for ore and alloy materials. They can be useful long after you've upgraded past iron and diamond.
 
-## Upgrading weapons and armour
+## Create: machinery and automation
 
-**Greater Greatswords** and **DarkBlades** have dedicated quest chapters. **TieredZ** adds item modifiers, while other mods offer their own ways to improve gear.
+**Create Fabric** provides moving machines and mechanical crafting. If you've never used Create, don't start with a giant factory. Learn the basic components, then make one useful automated process at a time. The **Create** quest chapter offers goals and items to explore.
 
-Before upgrading an important item, check exactly what the recipe or workstation does. Not every upgrade system works with every weapon, and some modifications may change the stats you care about.
+DarkRPG also includes **Create: Food** and **Create: Diamond & Factory**, so Create can support both everyday supplies and more ambitious production projects.
 
-## Amethyst crafting
+A practical progression is to learn how to power a machine, move items and process materials, then expand the build once you understand how its parts work together.
 
-**Amethyst Imbuement** uses equipment such as the **Imbuing Table** and **Crystal Altar**. Its quest chapter explains the early items and leads you towards more powerful magical equipment.
+## Improving weapons and armour
 
-Next: [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat) · [Armour & Equipment](https://github.com/gamerpotion/DarkRPG/wiki/Armour-and-Equipment) · [Magic & Spellcasting](https://github.com/gamerpotion/DarkRPG/wiki/Magic-and-Spellcasting)
+There isn't one universal method for every item. Examples include:
+
+- **Smithing-table upgrades** for compatible gear and certain materials.
+- **Mod-specific recipes** for greatswords, DarkBlades equipment and magical items.
+- **TieredZ modifiers** that affect attributes on equipment.
+- **Enchantment-related systems**, including **Grind Enchantments** and the magical equipment systems in Amethyst Imbuement.
+
+### A note about TieredZ
+
+The pack has **TieredZ**, which can assign modifiers to items from crafting and other sources. It also exposes a reforging interface. A modifier can be undesirable, so always examine the item's resulting stats. This is separate from crafting a new weapon tier or increasing an item's enchantments.
+
+## Amethyst Imbuement crafting
+
+The **Glistering Tome**, **Imbuing Table** and **Crystal Altar** are important starting points in the **Amethyst Imbuement** line. Its quest chapter contains a substantial progression of magical crafting, scepters and **Imbued Gear**.
+
+If a spell or scepter has prerequisites, follow the mod's early tasks instead of attempting to skip straight to the final item. Its **Wit**, **Fury** and **Grace** disciplines also matter when choosing what to develop.
+
+## Common crafting questions
+
+**Why doesn't this item have a normal crafting-table recipe?** It may be a special workstation recipe, an upgraded item, a quest or boss reward, or an item that isn't craftable at all.
+
+**Why can't I use the same material for every sword?** Different weapon mods use their own item IDs and progressions. Follow the specific weapon's recipe in REI.
+
+**Should I use rare boss drops immediately?** Check their uses first. Some support recipes or summons beyond the first reward you notice.
+
+Next: [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat) · [Magic & Spellcasting](https://github.com/gamerpotion/DarkRPG/wiki/Magic-and-Spellcasting) · [Storage & Inventory](https://github.com/gamerpotion/DarkRPG/wiki/Storage-and-Inventory)

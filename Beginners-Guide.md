@@ -1,36 +1,79 @@
 # Beginner's Guide
 
-Your first day in DarkRPG doesn't have to be complicated. Get somewhere safe, learn your character's abilities and gather enough supplies to start exploring.
+Your first days in DarkRPG are about finding a safe starting point and learning how your character works. You don't need legendary equipment, an advanced spell build or a finished quest book to enjoy the pack. A little preparation makes the difference between a successful expedition and losing your equipment in an unfamiliar dungeon.
 
-## Before leaving spawn
+## First day: get comfortable
 
-**Check your origin.** Some origins have restrictions that matter immediately, such as a need for water, problems with sunlight, or unusual movement. Read the descriptions rather than choosing purely by appearance. You may also be asked to choose a class or aspect.
+### 1. Read your origin's drawbacks
 
-**Open the Welcome quests.** The quest book introduces DarkRPG's systems and can offer useful items to get started. Claim rewards you've unlocked instead of leaving them sitting in the quest screen.
+**Origins** can change basic survival rules. Before heading out, make sure you understand whether your character has environmental restrictions, a special diet or unusual movement. The detailed [Origins & Classes](https://github.com/gamerpotion/DarkRPG/wiki/Origins-and-Classes) catalogue helps you compare choices.
 
-**Set your important keys.** Make sure you can open FTB Quests, use your origin abilities, perform a combat roll and open Xaero's map. You can change conflicts under **Options → Controls**.
+### 2. Open your quests
 
-## Get established
+Press **I**, visit **Welcome** and claim anything you've earned. Then read **Skills** and **Origins**. The quest book contains separate routes for combat, crafting, magic and collecting, so you can choose what sounds fun instead of forcing yourself through one storyline.
 
-1. Build a small shelter and gather food. **Farmer's Delight** and **Croptopia** give you plenty of cooking options later, but ordinary early-game food is fine.
-2. Make basic armour and a weapon. Try a few fights in a safe area to get used to **Better Combat's** attack timing.
-3. Save your base as a waypoint. If you're on a multiplayer server, learn how **Open Parties and Claims** works before putting down valuable chests.
-4. Keep interesting ores, crystals and unfamiliar drops. **Mythic Metals**, **Alloy Forgery** and other crafting mods use materials you may not recognise yet.
-5. Check REI whenever you find a new item. You can look up both its recipe and the things it can make.
+### 3. Build a safe base
 
-## Pick an adventure
+Find a place with wood, stone, food and room to expand. Save it as a waypoint using **Xaero's Minimap / World Map**. If you're on a multiplayer server, learn to claim the area using **Open Parties and Claims** before you leave important chests behind.
 
-You can specialise early or try a bit of everything:
+### 4. Make reliable starter gear
 
-- **Warrior:** Follow the **Simply Swords**, **Greatswords** or **Soulslike Weaponry** quests. Pair better weapons with armour and a combat roll.
-- **Mage:** Explore **Wizards**, **Spell Engine**, **Amethyst Imbuement** or **Bewitchment**, depending on the kind of magic you enjoy.
-- **Explorer:** Find dungeons, mark waypoints and tackle the **Bosses** chapter when your gear is ready.
-- **Builder or collector:** Try **Create**, the **Farmer** chapter, backpacks, accessories and the collecting quests.
+A basic weapon, armour, food and light are more useful than an expensive weapon you don't understand. **Better Combat** changes how melee weapons swing, so try the attack pattern against common mobs before exploring a dungeon.
 
-## A few things worth carrying
+## Your first small adventure
 
-Food, spare blocks, a way to light your surroundings, your preferred weapon, and an escape route are enough for most early expeditions. A **Traveler's Backpack** is particularly handy once your inventory starts filling with dungeon loot.
+Choose a nearby village, ruin or surface structure. You might encounter content from **Better Villages**, **Additional Structures**, **Simply Houses** or **When Dungeons Arise**. Don't assume a building is safe just because it resembles a village house.
 
-Don't feel you need to finish one quest chapter before opening another. The quest book is there to help you explore the pack, not force everyone into the same playstyle.
+Bring:
 
-Next: [Origins & Classes](https://github.com/gamerpotion/DarkRPG/wiki/Origins-and-Classes) · [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat) · [Magic & Spellcasting](https://github.com/gamerpotion/DarkRPG/wiki/Magic-and-Spellcasting)
+- Food and healing, plus a few spare blocks.
+- A ranged option if your origin or class supports it.
+- Torches and a safe way out of caves.
+- Enough inventory space for useful materials.
+- A waypoint marking your base and any promising dungeon entrance.
+
+If you see a massive fortress, strange temple or dangerous underground maze, you can mark it for later. DarkRPG rewards exploration, but its larger dungeons are not balanced like ordinary starter houses.
+
+## Choose your first equipment goal
+
+| If you enjoy… | Start here | A useful next goal |
+| --- | --- | --- |
+| **Sword combat** | Simply Swords quest chapter | Find a favourite weapon style and practise Combat Roll. |
+| **Big weapons** | Greatswords | Craft an early greatsword and work toward the next tier. |
+| **Ranged combat** | Archers and Simply Bows | Build a bow-based kit that keeps enemies at distance. |
+| **Magic** | Battlemage or Amethyst Imbuement | Learn one spell system and gather its early crafting items. |
+| **Farming and cooking** | Farmer | Grow ingredients and make more useful meals. |
+| **Building and machines** | Create | Learn the basics of power, movement and item processing. |
+| **Collecting** | Trinkets or Backpacks | Upgrade your carrying capacity and find interesting accessories. |
+| **Exploring** | Bosses and Loot & Explore | Choose a reachable landmark and work toward the next encounter. |
+
+## Try one skill tree
+
+Press **K** to view the available skill trees. You don't need to spend points immediately. Look at the combat and mining choices, then decide which bonuses fit your early game. The Skills quest chapter includes repeatable ways to reset trees later, so experimentation doesn't have to be permanent.
+
+## Your first magic items
+
+If you want to cast spells, decide whether you prefer **Wizards / RPG Series** magic, **Amethyst Imbuement**, or **Bewitchment**. These aren't all the same system. Use REI and the corresponding quest chapter to find the right spellbooks, workstations or ingredients.
+
+You can also play a melee build with magical support. DarkRPG has class gear and spells built for hybrids, so choosing a sword doesn't mean giving up magic.
+
+## Your first backpack and fast-travel point
+
+A **Traveler's Backpack** makes exploration much more comfortable. The **Backpacks** quest chapter teaches its upgrade path and useful modules. Press **B** in the supplied profile, but check for a conflict with **Tom's Simple Storage**, which is also assigned to B.
+
+**Waystones** are useful once you discover them, but still mark your home with a map waypoint. On a large server, an old portal, village or dungeon waypoint can save a long walk.
+
+## Things that are easy to overlook
+
+- **FTB Quests rewards** sometimes need to be claimed manually.
+- **REI** can show what an ingredient is used for, not just how to craft it.
+- **Lootr** personal loot only applies to supported containers, not every modded chest.
+- **TieredZ** modifiers can change equipment stats; check the actual tooltip.
+- New world structures usually generate in **new chunks**, not terrain you've already explored.
+- Don't update individual mods randomly inside the pack; a matching release matters for multiplayer and custom content.
+
+## When you're ready for bigger challenges
+
+Move from small ruins to **When Dungeons Arise** structures, the **Dungeon Now Loading** Labyrinth or special boss locations. Upgrade armour, carry escape items and read the [Bosses](https://github.com/gamerpotion/DarkRPG/wiki/Bosses) guide before attempting a fight that requires special summoning steps.
+
+Next: [Weapons & Combat](https://github.com/gamerpotion/DarkRPG/wiki/Weapons-and-Combat) · [Magic & Spellcasting](https://github.com/gamerpotion/DarkRPG/wiki/Magic-and-Spellcasting) · [Dungeons & Structures](https://github.com/gamerpotion/DarkRPG/wiki/Dungeons-and-Structures)
