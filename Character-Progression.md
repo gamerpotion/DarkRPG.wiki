@@ -1,30 +1,32 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Character Progression
 
-DarkRPG has **several overlapping progression systems**, rather than one universal level. Build power comes from equipment, weapon progression, skills, spell gear, accessories and quest rewards.
+There isn't one level that determines how strong your character is in DarkRPG. Your origin, skills, weapons, armour, spell equipment and accessories all contribute to how you play.
 
-## Skill systems
+## Skills and class abilities
 
-| System | Role in DarkRPG |
-| --- | --- |
-| **Pufferfish's Skills** | Skill progression and trees, with Default Skill Trees and Skills Mastery included. |
-| **Skill Tree (RPG Series)** | Class/role progression associated with the RPG Series. |
-| **More RPG Classes – Skill Tree** | Additional specialised class-related progression. |
-| **TieredZ / Tierify** | Item modifiers and item-quality systems. |
-| **Zenith Attributes / AttributeFix** | Additional attribute handling for more complex equipment and stats. |
+**Pufferfish's Skills**, **Default Skill Trees** and **Skills Mastery** provide skill-tree progression. The **RPG Series Skill Tree** and **More RPG Classes – Skill Tree** add character specialisations tied to class-style gameplay.
 
-## Recommended progression
+Open the relevant skill screen and read each node before spending points. Some skills are most useful for melee builds, while others suit spellcasting, ranged combat or survival.
 
-1. Pick a combat style: melee, ranged, magic or hybrid.
-2. Check what your current equipment improves: attack damage, attack speed, spell attributes, protection and other bonuses.
-3. Open the **Skills** quest chapter for basic instructions and reset-related entries.
-4. Upgrade or replace equipment as new crafting tiers and loot become available.
-5. Try harder bosses only after gaining mobility, survivability and consistent damage.
+The **Skills** quest chapter also covers class-skill resets. If you want to change direction, check that chapter before assuming your first selection is permanent.
 
-## What XP means
+## Improve your gear as you grow
 
-Minecraft experience, specific skill-tree progression, gear modifier systems and quest completion are distinct things. **Do not assume spending vanilla XP upgrades every skill system.**
+Better equipment makes a noticeable difference. **Mythic Metals**, **Simply Swords**, **Greater Greatswords**, **DarkBlades** and the RPG Series offer different upgrade paths, while **TieredZ** and related item-quality systems can change an item's attributes.
 
-For upgrades see [[Crafting & Upgrading|Crafting-and-Upgrading]], for combat styles see [[Weapons & Combat|Weapons-and-Combat]], and for quest routes see [[Questing]].
+When comparing two pieces of gear, look beyond the item name. Check its attack speed, damage, protection, spell bonuses and any special effects shown in the tooltip.
+
+## Build around a playstyle
+
+- **Melee:** Combine a weapon you like using with armour, mobility and defensive skills.
+- **Ranged:** Use bows or ranged class equipment and stay mobile instead of trading hits at close range.
+- **Spellcaster:** Pay attention to mana, spell power, casting equipment and the effects of jewellery or relics.
+- **Hybrid:** Mix melee and spell abilities, but make sure your gear actually supports both.
+
+A rare sword isn't necessarily the best choice for a character whose equipment boosts a different attack type.
+
+## What to work towards
+
+Follow your chosen quest chapter, gather its required materials, and try a more difficult dungeon or boss when you're ready. If you hit a wall, improving survivability or mobility can help as much as finding a weapon with higher damage.
+
+Next: [[Weapons & Combat|Weapons-and-Combat]] · [[Armour & Equipment|Armour-and-Equipment]] · [[Crafting & Upgrading|Crafting-and-Upgrading]]

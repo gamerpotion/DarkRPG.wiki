@@ -1,39 +1,35 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Server Setup
 
-This page is for people hosting a **DarkRPG Fabric 9.1.7** world. It is not an official guarantee of supported host specifications.
+Want to play DarkRPG with friends? Use the server pack that matches the version installed by your players. A normal vanilla Minecraft server won't run DarkRPG's gameplay mods.
 
-## Requirements from the export
+## Before you start
 
-| Setting | Value |
-| --- | --- |
-| Minecraft | **1.20.1** |
-| Loader | **Fabric 0.20.1** |
-| Java | **17** |
-| Pack | **DarkRPG Fabric 9.1.7** |
+- Download the **latest DarkRPG Fabric server pack** from the [official CurseForge files page](https://www.curseforge.com/minecraft/modpacks/darkrpg/files).
+- Make sure you're using the **Fabric** edition, not the separate Forge modpack.
+- DarkRPG Fabric uses **Minecraft 1.20.1** and **Java 17**. Follow any additional instructions supplied with your chosen server release.
+- Keep enough memory and storage available for an active world, player data, mods and backups.
 
-## Basic workflow
+## Setting up a server
 
-1. Get the **matching server pack** or use a proper CurseForge server-install workflow for this release. The client export alone does not contain all downloadable JAR files.
-2. Install the correct Java version and Fabric server launcher for Minecraft 1.20.1.
-3. Add the server-side mods and required configuration/data files provided by the correct release. Do not blindly copy client-only mods to a dedicated server.
-4. Read and accept the Minecraft EULA if you agree to it.
-5. Configure `server.properties` and confirm the desired difficulty, player limit, view/simulation distance, network ports, and whitelist settings.
-6. Start the server, inspect its logs for missing dependencies, and test joining with a **matching DarkRPG 9.1.7 client**.
-7. Back up both **world data and configuration** before any update.
+1. Create a separate folder for the server.
+2. Follow the instructions provided with the **matching server pack** to install the Fabric server and its mods.
+3. Start the server once, read the Minecraft EULA, and accept it only if you agree to its terms.
+4. Set your preferred difficulty, player limit, view distance and whitelist options in `server.properties`.
+5. Start the server again and check that it finishes loading without errors.
+6. Join using a client with the **same DarkRPG version**.
 
-## Packaged example settings
+## Updating without losing your world
 
-The export's `overrides/server.properties` specifies **hard** difficulty, **survival** game mode, **PvP enabled**, **view distance 5**, **simulation distance 5**, and a **40-player maximum**. These reflect the packaged example and should not be treated as recommended values for every host. The `max-world-size=15000` property is a server world-size limit, **not** proof that a world-border command has been applied.
+Make a full backup of your world and server files **before updating**. Stop the server, follow the new release's server-pack instructions, and make sure removed mods don't remain in your old `mods` folder.
 
-## Updating an existing server
+Be careful with claims, player data and world-generation changes. If you're updating a long-running server, test the new pack on a copy of the world before moving everyone over.
 
-- Stop the server, make a complete backup, and verify a recovery plan.
-- Check version differences and remove mod JARs that were removed from the pack. Leaving obsolete mods in `mods/` can cause hard-to-diagnose issues.
-- Copy updated configurations/datapacks as required and review local overrides before replacing them.
-- Test first on a copy of the world, particularly if dimension or worldgen mods have changed.
-- Do not overwrite permissions/claims/player data blindly.
+## Keeping a multiplayer world playable
 
-For player-facing guidance, see [[Multiplayer]] and [[Performance Guide|Performance-Guide]].
+**Open Parties and Claims** helps players protect their bases. Decide how you want claims, parties and permissions to work before opening a public server.
+
+World generation and large dungeons can create extra load when players travel to unexplored terrain. If the server starts lagging, check the **Performance Guide** and use **spark** to identify the cause.
+
+For DarkRPG's public-server information, see the [server page](https://www.gamerpotion.net/p/darkrpg.html).
+
+Next: [[Multiplayer]] · [[Performance Guide|Performance-Guide]] · [[Troubleshooting]]

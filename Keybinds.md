@@ -1,31 +1,30 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Keybinds
 
-**Controls vary by keyboard, client configuration and installed mods.** Use **Options → Controls → Key Binds**, then search for the action or mod name. This is more reliable than old guides that assume everyone has the same key layout.
+DarkRPG has many controls beyond vanilla Minecraft. Taking a couple of minutes to set them up makes combat, spellcasting and exploration much easier.
 
-## Actions worth configuring
+Open **Options → Controls → Key Binds** to view or change controls. You can search for the action or mod name rather than scrolling through the entire list.
 
-| Action | Associated mod/system |
+## Controls worth checking
+
+| Action | Mod or feature |
 | --- | --- |
-| Primary and secondary origin abilities | Origins and Origins Extra Keybinds |
-| Combat roll | Combat Roll |
-| Spell casting and selection | Spell Engine and RPG Series magic mods |
-| Map and waypoint actions | Xaero's Minimap |
-| Quest book | FTB Quests |
-| Zoom | Instant Zoom and/or DarkZoom (both are listed in 9.1.7) |
-| Claim map controls | Open Parties and Claims |
-| Backpack interface | Traveler's Backpack |
-| Mining assistance | FTB Ultimine |
-| Camera perspective | Better Third Person |
-| Cosmetica controls | Cosmetica |
+| Primary and secondary powers | **Origins** and its add-ons |
+| Combat roll | **Combat Roll** |
+| Spellcasting and spell selection | **Spell Engine** and RPG Series magic |
+| Quest book | **FTB Quests** |
+| Minimap and full map | **Xaero's Minimap** |
+| Backpack | **Traveler's Backpack** |
+| Claims and party map | **Open Parties and Claims** |
+| Zoom | **Instant Zoom** or **DarkZoom** |
+| Assisted mining | **FTB Ultimine** |
+| Cosmetic options | **Cosmetica** |
 
-## Fixing a keybind conflict
+## Two actions on the same key?
 
-1. Find the two actions bound to the same key.
-2. Assign one action an unused key.
-3. Apply the changes and test in a safe location.
-4. If a keybind is missing, verify that the related mod and its client side are installed correctly.
+If pressing a key activates the wrong feature—or does nothing—open the controls menu and look for a conflict. Move one action to an unused key and try again.
 
-**Tip:** Mods that offer similar features, such as the two zoom mods, can have overlapping binds. Select one key arrangement that works for you.
+Some players prefer to keep origin abilities close to their movement keys and place spells, rolling and the quest book somewhere easy to reach. The best layout is the one that works for your playstyle.
+
+**Tip:** DarkRPG has included more than one zoom option. If you see overlapping zoom bindings, choose which one you want to use and assign its key accordingly.
+
+Next: [[Getting Started|Getting-Started]] · [[Origins & Classes|Origins-and-Classes]] · [[Magic & Spellcasting|Magic-and-Spellcasting]]

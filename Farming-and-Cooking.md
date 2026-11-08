@@ -1,19 +1,26 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Farming & Cooking
 
-DarkRPG includes several farming and cooking mods, including **Farmer's Delight Refabricated**, **Croptopia**, **Nether's Delight**, **Ocean's Delight**, **Jain's Desserts** and smaller food additions.
+A good food supply is essential when you're exploring far from home or fighting tougher enemies. DarkRPG gives you many more options than ordinary Minecraft farming.
 
-## Getting started
+## Farmer's Delight
 
-- Establish reliable crop and animal farms before prolonged exploration.
-- Use **REI** to identify cooking equipment, recipes and ingredients.
-- Follow the **Farmer** quest chapter for a guided collection and crafting path.
-- Look for different food sources when visiting modded biomes and structures.
+**Farmer's Delight Refabricated** adds cooking equipment and meals. Its **Farmer** quest chapter introduces useful tools, including the **Cooking Pot**, **Skillet**, **Cutting Board** and knives.
 
-## Building a sustainable base
+Start with a small crop farm, then use the quest chapter and REI to find recipes for the meals you'd like to make. Cooking gives you another reason to collect ingredients while exploring.
 
-Food production pairs well with **Create**, storage mods and inventory organisation. Keep spare ingredients for long boss trips and consider using different food varieties based on their tooltips.
+## More food to discover
 
-**Reminder:** The presence of several cooking mods does not mean every recipe or crop from every version of those mods is in DarkRPG 9.1.7. Use in-game REI entries to confirm.
+**Croptopia** adds additional crops and foods, while **Nether's Delight** and **Ocean's Delight** bring cooking ideas tied to those environments. **Jain's Desserts** offers more treats to collect and craft.
+
+You don't need a complicated kitchen on your first day. Start with a reliable source of food and build up to more interesting recipes as you find ingredients.
+
+## Useful things to make
+
+- A simple farm for ingredients you use regularly.
+- A cooking area with a **Cooking Pot** and **Cutting Board** once you can craft them.
+- Storage for ingredients and prepared meals.
+- A supply of food to carry on long dungeon trips.
+
+Check the **Farmer** quest chapter whenever you want an idea for what to cook or craft next. You can also combine farming with **Create** and the storage mods when your base gets larger.
+
+Next: [[Storage & Inventory|Storage-and-Inventory]] · [[Questing]]

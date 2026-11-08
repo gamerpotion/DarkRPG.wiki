@@ -1,28 +1,29 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Dimensions
 
-Minecraft's Overworld, Nether and End remain important, but DarkRPG changes them significantly and adds additional content.
+DarkRPG expands the places you can explore, including large changes to the Nether and End and additional dangerous areas.
 
-## Confirmed world and dimension-related mods
+## The Overworld
 
-| Place or environment | Notable mods |
-| --- | --- |
-| **Overworld** | Regions Unexplored, Geophilic, Better Villages, structure and dungeon mods. |
-| **Nether** | BetterNether, YUNG's Better Nether Fortresses, Nether's Delight. |
-| **End** | BetterEnd, YUNG's Better End Island, Awesome Dungeon End edition. |
-| **Void dimension** | VoidZ. |
-| **Special encounters** | AdventureZ and other boss mods introduce encounters tied to exploration. |
+Even the Overworld has plenty to find. **Regions Unexplored** and **Geophilic** change the landscape, while dungeon, structure and boss mods add places worth searching for as you travel. Mark interesting locations with **Xaero's Minimap** so you can return later.
 
-## VoidZ warning
+## The Nether
 
-The supplied `config/voidz.json5` has `allow_boss_respawn: false`. The included **darkrtp** datapack also checks for `voidz:void` before allowing its random teleport operation.
+**BetterNether** adds more variety to Nether exploration. **YUNG's Better Nether Fortresses** changes one of the dimension's most familiar structures, and **Nether's Delight** adds food and cooking content connected to the Nether.
 
-> VoidZ is hazardous. The precise way to enter or exit, and which actions are blocked, should be checked against your active world and server configuration. Avoid assuming generic teleport commands will provide a safe landing.
+Prepare for long trips as you would in any dangerous dimension: bring supplies, mark your return route and avoid exploring with an inventory full of valuables.
 
-## BetterEnd and BetterNether
+## The End
 
-Both are installed in 9.1.7. They add considerable exploration content, and DarkRPG includes Paxi compatibility packs intended for Lootr conversion in their areas. The presence of these compatibility datapacks **does not itself prove every chest becomes a Lootr chest**.
+**BetterEnd** changes the End with new environments and resources. **YUNG's Better End Island** changes the central island experience, and other structure mods can add more places to explore.
 
-See [[Dungeons & Structures|Dungeons-and-Structures]], [[Bosses]] and [[Troubleshooting]].
+The End is worth returning to after the main dragon fight. There is more to discover than the vanilla islands and End Cities.
+
+## VoidZ
+
+**VoidZ** introduces a particularly dangerous dimension. Make sure you understand how to enter and leave before exploring. Random teleport commands are not a safe way to navigate it, and your server may restrict some travel features there.
+
+## Exploring new terrain after an update
+
+New biomes and structures usually generate when you travel into **unexplored chunks**. If you update an older world, you generally won't see new world-generation features inside areas you've already visited.
+
+Next: [[Dungeons & Structures|Dungeons-and-Structures]] · [[Bosses]] · [[Multiplayer]]

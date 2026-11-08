@@ -1,33 +1,31 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Multiplayer
 
-DarkRPG includes **Open Parties and Claims**, **FTB Teams**, **FTB Ranks**, **Styled Chat**, **Minecord**, **PvP Toggle**, **Diamond Economy** and **Diamond Auction House**, plus other server-focused mods. Exactly which commands and permissions are available depends on the server.
+DarkRPG can be played with friends on a server. Alongside the usual survival gameplay, it includes systems for protecting bases, forming parties, travelling and trading.
 
-## Protecting a base
+## Claims and parties
 
-The pack includes **Open Parties and Claims**, which supports chunk claims and parties. On the default Xaero map interface, look for claim actions associated with selected chunks; keybinds and server permissions may vary.
+**Open Parties and Claims** lets players claim land and manage party access where the server allows it. Open **Xaero's map** and look for the claim controls associated with the chunks you want to protect.
 
-A claim is not a replacement for following a server's rules. Review your group's access and protection settings before sharing storage or land.
+If you're building with other players, decide who should have access before you fill the area with valuable storage. Party and claim permissions are especially important on public servers.
 
-## Parties
+Some servers also use **FTB Teams** and rank-based permissions, so the exact options available can depend on where you're playing.
 
-The older DarkRPG documentation and packaged Welcome quest describe commands in the `openpac-parties` family for creating and inviting parties. These names may differ with mod versions or permissions; use the mod's **current in-game suggestions** and server documentation before typing a specific command.
+## Travelling together
 
-## Travel and waystones
+**Waystones** help you travel between places you've discovered or prepared. If you use them as part of your base network, name them clearly so you can find the right destination later.
 
-- **Waystones** supports travel through discovered or placed waystones.
-- The packaged `config/waystones-common.toml` allows **waystone-to-waystone teleporting** and sets `dimensionalWarp = "ALLOW"`.
-- It sets `warpStoneCooldown = 30` seconds and `warpStoneUseTime = 32` ticks.
-- **DarkRTP** and the Paxi `darkrtp` datapack are included. The datapack references the `/trigger darkrtp` objective, blocks its operation in `voidz:void`, and applies a random-spread command within an approximately 9,000-block maximum spread radius.
+DarkRPG also includes a random teleport feature through **DarkRTP** on servers where it is enabled. Check the server's command suggestions or Welcome quests for the command currently available to players. Don't attempt random teleportation in hazardous dimensions such as VoidZ.
 
-> Teleport permissions, delays and safe destinations must be checked on your active server. Don't assume the same config is used on every public or private DarkRPG world.
+## PvP and player trading
 
-## PvP
+**PvP Toggle** can give players or servers control over PvP participation. Always follow the particular server's rules, especially around fighting or entering another player's claim.
 
-The pack includes **PvP Toggle**, but player-to-player combat also depends on the server's rules and configuration. Read local rules before fighting other players.
+For trading, DarkRPG includes **Diamond Economy** and **Diamond Auction House**, with related **Shop** and **Auctions** quests. Availability and pricing can depend on the server.
 
-## Servers
+## Joining a DarkRPG server
 
-For configuration and updating, see [[Server Setup|Server-Setup]]. The [DarkRPG server page](https://www.gamerpotion.net/p/darkrpg.html) is the source for published community server information.
+Use the **same DarkRPG Fabric release** as the server you're joining. If you encounter a missing-mod or registry error, double-check the pack version before changing individual mods.
+
+For public server details, visit the [DarkRPG server information page](https://www.gamerpotion.net/p/darkrpg.html).
+
+Next: [[Getting Started|Getting-Started]] · [[Storage & Inventory|Storage-and-Inventory]] · [[Server Setup|Server-Setup]]

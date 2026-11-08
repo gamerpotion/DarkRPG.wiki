@@ -1,74 +1,41 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Questing
 
-**FTB Quests** is the main guided progression system. The 9.1.7 export includes **36 quest chapter files**, which are listed below. The supplied files live in `config/ftbquests/quests/chapters/`.
+**FTB Quests** is the main guide to DarkRPG's many activities. It helps you find new mods to try, learn crafting systems and set goals for your next adventure. You don't have to complete everything in order.
 
-## How to use the quest book
+## Starting out
 
-1. Open the FTB Quests screen (locate the assigned key under Controls if necessary).
-2. Start with **Welcome** for explanations and starter items.
-3. Pick a direction: bosses, classes, magic, weapon upgrades, Create, farming, collectibles, trading or exploration.
-4. Hover over objectives and rewards, and check chapter descriptions when something isn't clear.
-5. Claim rewards as instructed. The global quest configuration sets `default_autoclaim_rewards: "disabled"`, so do not rely on automatic collection of every reward.
+Open the quest book and begin with **Welcome**. It introduces the modpack and can give you useful starter rewards. After that, the **Origins** and **Skills** chapters are good places to learn about your character.
 
-## Chapter directory — verified in 9.1.7
+Most chapters can be explored alongside one another. If one path takes you into a dungeon you're not ready for, switch to crafting, farming or another quest line and come back stronger.
 
-**Quest entry counts** below are based on the number of top-level quest records in each chapter's SNBT data, not estimates of how many items you must collect. Chapter group names are lightly normalised for readability.
+## What can I work on?
 
-| Quest group | Chapter | Quest entries |
-| --- | --- | ---: |
-| Introduction / Ungrouped | Welcome | 12 |
-| Adventure | Alloy Forgery | 62 |
-| Adventure | Backpacks | 55 |
-| Adventure | Backport | 3 |
-| Adventure | Bosses | 37 |
-| Adventure | Create | 40 |
-| Adventure | Farmer | 13 |
-| Adventure | Icarus Wings | 11 |
-| Adventure | Immersion | 48 |
-| Adventure | Mermod | 9 |
-| Adventure | Origins | 26 |
-| Adventure | Skills | 6 |
-| Adventure | Stagecoaches | 13 |
-| Armor & Weapons | Dark Blades | 28 |
-| Armor & Weapons | Dragon Loot | 21 |
-| Armor & Weapons | Greatswords | 25 |
-| Armor & Weapons | Simply Swords | 116 |
-| Armor & Weapons | Soulslike Weaponry | 78 |
-| Magic | Amethyst Imbuement | 90 |
-| Magic | Battlemage | 134 |
-| Magic | Bewitchment | 66 |
-| Magic | Loot & Explore | 59 |
-| Magic | Spell Blades & Such | 51 |
-| Magic | Witcher | 20 |
-| Collecting | Bounties | 51 |
-| Collecting | Frames | 14 |
-| Collecting | Leashes | 17 |
-| Collecting | Plushies | 229 |
-| Collecting | Slabs | 57 |
-| Collecting | Statues | 19 |
-| Collecting | Trinkets | 152 |
-| Collecting | Umbrellas | 17 |
-| Trading | Auctions | 4 |
-| Trading | Casino | 5 |
-| Trading | Shop | 29 |
-| Trading | Stables | 21 |
+| Interested in… | Try these chapters |
+| --- | --- |
+| **Finding bosses and exploring** | Bosses, Bounties, Loot & Explore |
+| **Weapons and combat** | Simply Swords, Soulslike Weaponry, Greatswords, Dark Blades, Dragon Loot |
+| **Magic** | Battlemage, Amethyst Imbuement, Bewitchment, Spell Blades & Such, Witcher |
+| **Crafting and building** | Create, Alloy Forgery, Backpacks, Farmer |
+| **Characters and movement** | Origins, Skills, Icarus Wings, Mermod |
+| **Collecting things** | Trinkets, Plushies, Statues, Frames, Slabs, Umbrellas, Leashes |
+| **Trading and activities** | Shop, Auctions, Stables, Casino |
 
+DarkRPG includes many other quest objectives as well, so take a look through the categories to see what catches your interest.
 
-## Recommended paths
+## Understanding quest tasks
 
-- **New players:** Welcome → Origins → Skills → Simply Swords or Wizards-related chapters.
-- **Boss hunters:** Bosses → Bounties → Soulslike Weaponry → Loot & Explore.
-- **Crafters:** Create → Alloy Forgery → Amethyst Imbuement → Dark Blades / Greatswords.
-- **Collectors:** Trinkets → Plushies → Statues → Frames → Immersion.
-- **Traders:** Auctions → Shop → Casino (only if you choose to use those mechanics).
+Some tasks ask you to **collect or craft an item**, others to **defeat an enemy** or simply **read and acknowledge some information**. A task may also depend on another quest being completed first.
 
-These are **suggested paths**, not hard requirements. Some quest dependencies do enforce unlocks; check the quest UI for the exact prerequisites.
+When a task doesn't update, open it and check what it actually requires. For example, possessing an item may not count if the task specifically asks you to craft it, and a boss-kill quest may be looking for one particular creature.
 
-## Pack-specific caveat
+**Remember to claim your rewards.** Completing a task and collecting its reward are not always the same thing.
 
-The **Welcome** chapter contains an old reference to `/trigger darkunbug`. Version 9.1.7 also includes **DarkRPG Tweaks**, with menu properties reporting **1.0.0-beta4**. Because the export does not include the compiled mod source or runtime command registry, do **not** assume the legacy command remains supported. Use the current in-game commands/help rather than relying on that old line of quest text.
+## Finding recipes while questing
 
-For class and weapon guidance, see [[Character Progression|Character-Progression]], [[Weapons & Combat|Weapons-and-Combat]], [[Magic & Spellcasting|Magic-and-Spellcasting]] and [[Crafting & Upgrading|Crafting-and-Upgrading]].
+If a quest displays an item you haven't seen before, search for it in **REI**. This is particularly helpful for **Alloy Forgery**, **Create**, special weapons, amethyst crafting and backpack upgrades.
+
+## A good approach
+
+Treat the quest book as a collection of adventures. Start with something small, follow a chapter until you find a challenge, then use another part of the modpack to prepare for it. You'll discover far more of DarkRPG that way than by staying with one quest line forever.
+
+Next: [[Beginner's Guide|Beginners-Guide]] · [[Bosses]] · [[Crafting & Upgrading|Crafting-and-Upgrading]]

@@ -1,33 +1,33 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Crafting & Upgrading
 
-DarkRPG uses a mix of vanilla smithing, recipe-book crafting, alloys, modded upgrade materials and item-specific systems.
+DarkRPG adds new ores, materials, workstations and equipment progression. Plenty of items can't be made with a normal crafting table, so **REI** is one of the most useful tools you'll have.
 
-## Useful crafting systems
+## Find recipes with REI
 
-- **REI** (Roughly Enough Items) helps answer: *How do I craft it, and where is it used?*
-- **Alloy Forgery** is a separate material-processing system. Follow its FTB Quests chapter.
-- **Create Fabric** adds mechanical and automation-based crafting options, with a dedicated quest chapter.
-- **Mythic Metals**, **Advanced Netherite**, **Bronze**, **Another Quality Ore Set**, **Mythic Upgrades** and other material mods expand the available equipment resources.
-- **TieredZ** supplies item modifier/reforging systems; DarkRPG Tweaks and other datapacks may adjust game balance.
-- **DarkSmithing**, **DarkSmelting**, **DarkBindings**, **DarkMining** and **DarkBlades** are present in the 9.1.7 mod list.
+Open your inventory and search for the item you want to make. REI can show the recipe for an item and the other recipes that use it. If you're collecting unfamiliar metals, crystals or monster drops, this is the quickest way to find out what they're for.
 
-## Custom DarkRPG recipes
+A recipe might need a smithing table, an alloy forge, a Create machine or another modded workstation. The recipe screen will help you identify the right equipment.
 
-The export includes `config/paxi/datapacks/darkrpg_recipes/`, with recipes for numerous ingots including **mythril**, **adamantite**, **bronze**, **orichalcum**, **platinum** and other materials. This means DarkRPG's own crafting recipes may differ from the default recipes shown on a mod's standalone wiki.
+## Alloy Forgery and new materials
 
-## Greatsword and DarkBlades progression
+**Alloy Forgery** adds a way to process and combine materials, and its FTB Quests chapter introduces the system. **Mythic Metals**, **Bronze**, **Advanced Netherite**, **Mythic Upgrades** and other equipment mods provide new reasons to gather resources.
 
-**Greater Greatswords** has a specific FTB Quests chapter covering tier progression and upgrade components. **DarkBlades** also has a dedicated chapter. Follow those chapters and use REI for exact item recipes; equipment tooltips should be preferred to old item statistics.
+If a recipe asks for a material you don't recognise, check its uses in REI before using up rare ingredients. Some metals are useful across several mods and equipment lines.
 
-## Item upgrades checklist
+## Create
 
-1. Find the item in REI and inspect the relevant recipe or processing step.
-2. Check if the item uses a smithing table, special station or other system.
-3. Verify whether upgrades affect existing enchantments and modifiers.
-4. Check whether a quest rewards upgrade components before crafting duplicates.
-5. Make a backup of valuable gear before experimenting with pack updates.
+**Create Fabric** brings mechanical crafting and automation into the pack. The **Create** quest chapter is a good starting point for learning the main components and working towards more elaborate machines.
 
-See [[Armour & Equipment|Armour-and-Equipment]], [[Character Progression|Character-Progression]], and [[Questing]].
+Create can be useful even for players who mostly enjoy combat: automated processing and organised production can make gathering supplies for high-end equipment easier.
+
+## Upgrading weapons and armour
+
+**Greater Greatswords** and **DarkBlades** have dedicated quest chapters. **TieredZ** adds item modifiers, while other mods offer their own ways to improve gear.
+
+Before upgrading an important item, check exactly what the recipe or workstation does. Not every upgrade system works with every weapon, and some modifications may change the stats you care about.
+
+## Amethyst crafting
+
+**Amethyst Imbuement** uses equipment such as the **Imbuing Table** and **Crystal Altar**. Its quest chapter explains the early items and leads you towards more powerful magical equipment.
+
+Next: [[Weapons & Combat|Weapons-and-Combat]] · [[Armour & Equipment|Armour-and-Equipment]] · [[Magic & Spellcasting|Magic-and-Spellcasting]]

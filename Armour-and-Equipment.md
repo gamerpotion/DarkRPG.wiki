@@ -1,25 +1,27 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Armour & Equipment
 
-## Armour sources
+Your four armour slots are only part of your equipment in DarkRPG. Several mods add new sets, accessories and items that can change the way your character fights or travels.
 
-DarkRPG 9.1.7 includes **Immersive Armors**, **Plenty Of Armors**, **Armory (RPG Series)**, **Mythic Metals**, **Advanced Netherite**, **Mythic Upgrades**, **Warden Tools**, **DarkBlades** and other gear additions.
+## Choosing armour
 
-## Equipment beyond four armour slots
+You'll find additional armour through **Immersive Armors**, **Plenty Of Armors**, **Armory (RPG Series)**, **Mythic Metals**, **Advanced Netherite**, **Mythic Upgrades**, **Warden Tools** and **DarkBlades**.
 
-- **Trinkets**, **Jewelry** and **Additional Jewelry** support equippable accessories and additional bonuses.
-- **Relics (RPG Series)**, **More Relics** and **Artifacts** add collectible gear/effects.
-- **Elytra Slot** and **Icarus** add extra mobility-related options.
-- **Transmog** is present for appearance customisation.
+When comparing sets, look at more than protection points. Durability, movement, special effects and bonuses to your preferred attack type can all matter. A caster may prefer equipment with useful spell bonuses, while a melee build might prioritise staying alive at close range.
 
-## How to compare equipment
+## Accessories and trinkets
 
-1. Check base protection and durability.
-2. Examine attribute modifiers and effects shown in tooltips.
-3. Check whether a piece supports your chosen school of magic or attack type.
-4. Use [[Crafting & Upgrading|Crafting-and-Upgrading]] to plan rare-material costs.
-5. Check the **Armour & Weapons**, **Trinkets**, **Dark Blades** and other relevant quest sections for progression and rewards.
+**Trinkets**, **Jewelry** and **Additional Jewelry** provide equipment options beyond ordinary armour. **Relics**, **More Relics** and **Artifacts** add special items worth collecting as you explore.
 
-**Note:** The included equipment mods expose several distinct upgrading and equipment systems; not every armour piece can be upgraded using the same station.
+Open the accessory screen and read the description of each item before equipping it. If you find something with an unfamiliar bonus, compare your character's attributes before and after using it.
+
+## Movement and appearance
+
+**Elytra Slot** and **Icarus** give you more ways to build around aerial movement. **Transmog** offers appearance customisation, so you don't always have to choose between the look you want and the stats you need.
+
+## Finding better gear
+
+Some items are crafted, others come from exploring or defeating enemies. Look at the **Armour & Weapons**, **Trinkets**, **Dark Blades** and other equipment-related quest chapters for ideas on what to pursue next.
+
+If you aren't sure how an item is made, search for it in REI. Different equipment mods use different crafting and upgrading systems, so don't assume everything can be improved at the same workstation.
+
+Next: [[Character Progression|Character-Progression]] · [[Crafting & Upgrading|Crafting-and-Upgrading]] · [[Weapons & Combat|Weapons-and-Combat]]

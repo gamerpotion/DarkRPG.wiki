@@ -1,34 +1,35 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Getting Started
 
-## Install DarkRPG Fabric
+DarkRPG Fabric is built for **Minecraft Java Edition 1.20.1**. The easiest way to play is to install the complete modpack through a launcher rather than adding mods one at a time.
 
-1. Install a Minecraft launcher that supports CurseForge modpacks (for example, the CurseForge app).
-2. Open the [official DarkRPG Fabric page](https://www.curseforge.com/minecraft/modpacks/darkrpg) and choose the **Fabric 9.1.7** release, if it is available in the launcher.
-3. Install the pack through the launcher. If importing a ZIP manually, import it as a **CurseForge modpack**; do **not** extract its contents into a vanilla `mods` folder.
-4. Start the pack using the launcher profile it created. This release targets **Minecraft 1.20.1, Fabric 0.20.1 and Java 17**.
-5. Create or join a world, select your origin/class when prompted, and open **FTB Quests** for the welcome and progression chapters.
+## Install the modpack
 
-> The provided export is a CurseForge manifest and configuration package, **not** a complete collection of 510 mod JAR files. A supported launcher downloads the referenced mod files.
+1. Open a launcher that supports CurseForge modpacks.
+2. Search for **DarkRPG - RPG with Magic, Origins, Quests, Adventure** by **GamerPotion**, or open the [DarkRPG CurseForge page](https://www.curseforge.com/minecraft/modpacks/darkrpg).
+3. Choose the **latest version** of **DarkRPG Fabric** and install it.
+4. Launch the profile created by your launcher. Keep its included mods, resource packs and configuration files together.
+5. Create a world or join a server running the same release.
 
-## First things to open
+If you downloaded the modpack as a CurseForge ZIP, use your launcher's **Import Modpack** option. Extracting it into a vanilla `mods` folder will not install the pack properly.
 
-- **FTB Quests**: the Welcome chapter introduces the pack, and other chapters guide progression.
-- **REI** (Roughly Enough Items): look up crafting recipes and modded items rather than guessing materials.
-- **Inventory and accessory slots**: equipment can use Trinkets/Jewelry slots as well as armour slots.
-- **Map and waypoints**: Xaero's Minimap and the waystone system help with exploration.
-- **Controls menu**: use **Options → Controls → Key Binds** and search for a mod or action if keys conflict.
+## Your first few minutes
 
-## Play with friends
+When you enter a world, take a moment to explore the systems available to you.
 
-Multiplayer worlds need the **server-side modpack and matching config/data**; a vanilla server or a mismatched pack will not be sufficient. For server-related setup, see [[Server Setup|Server-Setup]] and [[Multiplayer]].
+- **Origins and classes:** Read each origin's benefits and drawbacks before choosing. Your choice can change how you survive, travel and fight.
+- **FTB Quests:** Open the quest book and find the **Welcome** chapter. This is the best place to discover the pack's main activities and any starter rewards.
+- **REI:** Use Roughly Enough Items in your inventory to look up recipes and see what unfamiliar materials are used for.
+- **Controls:** Open **Options → Controls → Key Binds**. Check the controls for origins, combat rolls, spells, your map, the quest book and your backpack.
+- **Map:** Xaero's Minimap is useful for finding your way back to base. Waystones offer another option for travelling once you discover or place them.
 
-## Avoid common installation mistakes
+## Choose what to do next
 
-- Don't install the **Forge** edition when joining a **Fabric** server.
-- Don't mix files from different releases of DarkRPG into the same instance.
-- Keep the config files and Paxi datapacks installed; they contain pack-specific behaviour.
-- Make a copy of worlds before changing mods or updating versions.
-- If a launcher reports missing mods, try the launcher import process again before downloading random individual JARs.
+If you like melee combat, start with **Simply Swords**, **Better Combat** and the weapon quests. If you prefer spells, take a look at **Wizards**, **Paladins & Priests**, or **Amethyst Imbuement**. Builders can get started with **Create**, **Farmer's Delight** and the storage mods.
+
+There is no need to rush into boss fights. DarkRPG has tougher enemies than vanilla Minecraft, and a little preparation makes exploring much more enjoyable.
+
+## Playing on a server
+
+You and the server should use the **same DarkRPG release**. If the server asks you to add or remove individual mods, confirm that you have the correct pack installed first. Server owners can find the setup process in [[Server Setup|Server-Setup]].
+
+Next: [[Beginner's Guide|Beginners-Guide]] · [[Keybinds]] · [[Questing]]

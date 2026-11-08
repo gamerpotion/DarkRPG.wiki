@@ -1,28 +1,25 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Storage & Inventory
 
-With 510 CurseForge projects in the export, loot and equipment management matter. DarkRPG includes a range of storage and inventory helpers.
+Between new ores, boss drops, spell materials and dungeon treasure, your inventory can fill up quickly. DarkRPG includes several ways to carry more and keep your base organised.
 
-## Key storage mods
+## Traveler's Backpack
 
-| Mod | Main use |
-| --- | --- |
-| **Traveler's Backpack** | Portable storage and backpack equipment. |
-| **Tom's Simple Storage Mod** | Connected storage access and organisation. |
-| **Iron Chests: Restocked** | Extra chest storage options. |
-| **Basic Storage** | Additional storage blocks. |
-| **Chest Tracker** | Helps manage and locate stored items. |
-| **Inventory Profiles Next** | Inventory sorting and management. |
-| **Mouse Tweaks** | Faster mouse-based inventory actions. |
-| **TrashSlot** | Discard unwanted items carefully. |
+**Traveler's Backpack** is one of the most useful early storage items. The **Backpacks** quest chapter introduces the backpack and its upgrades, including additional tiers and upgrades for specific functions.
 
-## Tips
+The chapter covers things such as **crafting upgrades** and higher-tier backpack upgrades. Use REI to check what you need for the next upgrade and look at your keybinds for opening or using the backpack.
 
-- Separate ordinary materials, rare equipment, quest items and spell materials.
-- Use backup storage before experimenting with equipment upgrades.
-- Some packs use **Lootr**, so chest contents and availability may behave differently in multiplayer compared with ordinary shared chests.
-- Review the **Backpacks** quest chapter for backpack-related progression.
+## Organising a base
 
-See [[Crafting & Upgrading|Crafting-and-Upgrading]], [[Multiplayer]] and [[Dungeons & Structures|Dungeons-and-Structures]].
+**Tom's Simple Storage Mod** helps you access connected storage, while **Iron Chests: Restocked** and **Basic Storage** provide more storage options. **Chest Tracker** can help you keep track of where you've put things.
+
+A useful approach is to keep separate storage for ores, ingredients, magic supplies, spare equipment and quest materials. You'll spend less time searching for something you already collected.
+
+## Inventory helpers
+
+**Inventory Profiles Next** and **Mouse Tweaks** make moving and arranging items easier. **TrashSlot** is available for items you want to discard—just be careful not to throw away an important quest item or rare drop.
+
+## Lootr in multiplayer
+
+**Lootr** supports personal loot in compatible chests. When playing with friends, this can let each player collect loot from the same supported chest. Ordinary or unsupported modded chests may still be shared, so check before relying on that behaviour.
+
+Next: [[Dungeons & Structures|Dungeons-and-Structures]] · [[Crafting & Upgrading|Crafting-and-Upgrading]]

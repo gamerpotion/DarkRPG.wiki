@@ -1,38 +1,34 @@
 ![DarkRPG Fabric Banner](https://raw.githubusercontent.com/wiki/gamerpotion/DarkRPG/images/darkrpg-banner.png)
 
-# DarkRPG — Player Wiki
+# DarkRPG Fabric Wiki
 
-**Adventures, classes, magic, formidable bosses, treasure and quests.**
+Welcome to **DarkRPG**, a Minecraft adventure modpack full of magic, new weapons, origins, dungeons, bosses and quests. You can follow the quests from start to finish or set out on your own adventure. There is plenty to discover either way.
 
-Welcome to the updated DarkRPG Fabric wiki. This guide describes the **9.1.7** modpack, for **Minecraft Java Edition 1.20.1** on **Fabric**. This should also apply to versions higher than 9.1.7
+**This wiki covers DarkRPG Fabric version 9.1.7 and newer.** For a new world or server, always install the **latest version** from [CurseForge](https://www.curseforge.com/minecraft/modpacks/darkrpg). The modpack runs on Minecraft Java Edition 1.20.1.
 
-DarkRPG combines an RPG-style combat system with origins and classes, several magic schools, exploration, crafting, a large quest book and multiplayer systems. The version 9.1.7 export lists **510 CurseForge projects**, including gameplay mods, libraries, cosmetic packs and shader packs.
+## New to DarkRPG?
 
-> **Start here:** [[Getting Started|Getting-Started]] → [[Beginner's Guide|Beginners-Guide]] → [[Questing]]. In-game items, recipes, quest details and server-specific rules are the final authority.
+Start with [[Getting Started|Getting-Started]] to install the pack and set up your controls. Then read the [[Beginner's Guide|Beginners-Guide]] for a few things worth doing before your first dungeon.
 
-## Explore the wiki
+The in-game **FTB Quests** book is your companion throughout the game. It introduces the main mods, points you towards new equipment and gives you challenges to complete as you explore.
 
-| New to the modpack | Combat and progression | Exploration and community |
+## Find what you're looking for
+
+| Your adventure | Your character | Your world |
 | --- | --- | --- |
-| [Getting Started](Getting-Started) | [Origins & Classes](Origins-and-Classes) | [Bosses](Bosses) |
-| [Beginner's Guide](Beginners-Guide) | [Character Progression](Character-Progression) | [Dimensions](Dimensions) |
-| [Keybinds](Keybinds) | [Magic & Spellcasting](Magic-and-Spellcasting) | [Dungeons & Structures](Dungeons-and-Structures) |
-| [Questing](Questing) | [Weapons & Combat](Weapons-and-Combat) | [Multiplayer](Multiplayer) |
-| [Crafting & Upgrading](Crafting-and-Upgrading) | [Armour & Equipment](Armour-and-Equipment) | [Server Setup](Server-Setup) |
+| [[Getting Started|Getting-Started]] | [[Origins & Classes|Origins-and-Classes]] | [[Dimensions]] |
+| [[Beginner's Guide|Beginners-Guide]] | [[Character Progression|Character-Progression]] | [[Dungeons & Structures|Dungeons-and-Structures]] |
+| [[Questing]] | [[Magic & Spellcasting|Magic-and-Spellcasting]] | [[Bosses]] |
+| [[Crafting & Upgrading|Crafting-and-Upgrading]] | [[Weapons & Combat|Weapons-and-Combat]] | [[Multiplayer]] |
+| [[Storage & Inventory|Storage-and-Inventory]] | [[Armour & Equipment|Armour-and-Equipment]] | [[Farming & Cooking|Farming-and-Cooking]] |
 
-Additional pages: [[Farming & Cooking|Farming-and-Cooking]], [[Storage & Inventory|Storage-and-Inventory]], [[Performance Guide|Performance-Guide]], [[Troubleshooting]] and the [[Installed Mods|Installed-Mods]] list.
+For controls and technical help, see [[Keybinds]], [[Performance Guide|Performance-Guide]], [[Troubleshooting]] and [[Server Setup|Server-Setup]]. You can also browse the [[Installed Mods|Installed-Mods]] overview.
 
-## Official links
+## Links
 
-- [DarkRPG Fabric on CurseForge](https://www.curseforge.com/minecraft/modpacks/darkrpg)
-- [DarkRPG project on GitHub](https://github.com/gamerpotion/DarkRPG)
+- [Download DarkRPG Fabric](https://www.curseforge.com/minecraft/modpacks/darkrpg)
 - [DarkRPG server information](https://www.gamerpotion.net/p/darkrpg.html)
+- [GamerPotion website and changelogs](https://www.gamerpotion.net/)
 - [Community Discord](https://discord.gg/uCPfPBvsRJ)
 
-## Older instructions
-
-The **[[Legacy Wiki|Legacy-Wiki]]** collects original wiki pages in one archive for players using older releases. It is historical material, **not** an up-to-date 9.1.7 guide.
-
-## About this revision
-
-The pages were rebuilt from the actual 9.1.7 export, including `manifest.json`, `modlist.html`, the included FTB Quests chapters, `config/paxi/datapacks` and selected configuration files. Item-specific behaviour that cannot be checked from the exported files is described cautiously rather than guessed.
+Looking for information from older releases? The original pages have been preserved in the [[Legacy Wiki|Legacy-Wiki]].

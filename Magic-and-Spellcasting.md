@@ -1,47 +1,33 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Magic & Spellcasting
 
-Spellcasting in DarkRPG comes from several mods and add-ons. You can build a caster, healer, battlemage, elemental specialist or hybrid warrior.
+DarkRPG has more than one kind of magic. You can play a traditional spellcaster, support your friends with healing, mix magic with sword fighting, or explore rituals and enchantments.
 
-## Main magic-related mods in 9.1.7
+## Wizards and RPG Series magic
 
-| Mod / family | What to explore |
-| --- | --- |
-| **Spell Engine** and **Spell Power Attributes** | Spellcasting framework and attributes used by the RPG Series. |
-| **Wizards (RPG Series)** | Arcane, fire and frost-themed casting. |
-| **Paladins & Priests** | Healing, protection and holy-themed skills. |
-| **Archers**, **Rogues & Warriors** | Non-magical and hybrid role integration. |
-| **Witcher (RPG Series Plus)** | Witcher-inspired swords, equipment and abilities. |
-| **Elemental Wizards**, **Forcemaster**, **Bard**, **Berserker** | Additional specialisations from RPG Series Plus. |
-| **Amethyst Imbuement** and **Amethyst Core** | A separate enchantment/imbuement and magic-oriented progression. |
-| **Bewitchment** / **Besmirchment 2** | Witchcraft, rituals and supernatural content. |
-| **Runes, Jewelry and Relics** | Equipment and effects that support builds. |
+**Wizards (RPG Series)** offers arcane, fire and frost spells. **Paladins & Priests** focuses on holy-themed abilities, healing and support. Additional RPG Series Plus mods, including **Elemental Wizards**, **Forcemaster**, **Bard** and **Witcher**, offer more ways to specialise.
 
-## Mana in the packaged configuration
+These mods use systems built around **Spell Engine** and **Spell Power Attributes**. Spells, spell books, staves, equipment bonuses and mana all matter. A useful starting point is to find a spell book or caster weapon in REI, read its tooltip and look at the associated magic quests.
 
-`config/rpgmana/server.json5` includes explicit configured mana costs for spells. Examples:
+You don't need to learn every school at once. Pick a set of spells you enjoy and build equipment around it. Fire, frost and arcane attacks can feel very different, especially once you combine them with movement or support abilities.
 
-| Spell ID | Mana cost |
-| --- | ---: |
-| `wizards:arcane_bolt` | 20 |
-| `wizards:arcane_blink` | 60 |
-| `wizards:fireball` | 30 |
-| `wizards:fire_wall` | 80 |
-| `wizards:frost_shard` | 20 |
-| `wizards:frost_blizzard` | 60 |
-| `paladins:heal` | 20 |
-| `paladins:circle_of_healing` | 70 |
-| `druids:stormcall` | 80 |
+## Amethyst Imbuement
 
-The same file sets the **mana multiplier to 1.0**, **base mana bonus to 0.0**, and **mana regeneration multiplier to 1.0**. These values reflect packaged settings, not necessarily a modified public server.
+**Amethyst Imbuement** is its own magical progression system. The **Amethyst Imbuement** quest chapter helps you get started with the **Glistering Tome**, **Imbuing Table** and **Crystal Altar**.
 
-## Getting started with spells
+The mod also has magical scepters and three spell disciplines: **Wit**, **Fury** and **Grace**. Casting spells develops those disciplines, and more advanced spells can have requirements before you can use them. If you're interested in crafting and improving magical equipment, this is a good chapter to follow from the beginning.
 
-1. Inspect the **Wizards**, **Battlemage**, **Amethyst Imbuement**, **Bewitchment**, or other magic quests.
-2. Search REI for relevant spell books, staffs, runes and casting equipment.
-3. Read in-game spell descriptions and use the Controls menu to confirm spellcasting keybinds.
-4. Balance mana costs with damage, support and mobility. Armour and jewellery can matter as much as the spell itself.
+## Witchcraft and rituals
 
-For class progression see [[Character Progression|Character-Progression]]. Exact spell item requirements vary by mod and should be checked in-game.
+**Bewitchment** and **Besmirchment 2** provide a different kind of magic, including supernatural encounters and ritual-style gameplay. The **Bewitchment** quest chapter is a useful starting point if you'd rather explore witchcraft than a traditional staff-and-spell build.
+
+## Getting started with a magic build
+
+1. Choose a magic chapter in **FTB Quests**: **Battlemage**, **Amethyst Imbuement**, **Bewitchment**, **Spell Blades & Such** or **Witcher** are good places to look.
+2. Use REI to find the spells, books, materials and equipment associated with that system.
+3. Check your spellcast and selection keybinds under **Controls**.
+4. Practise basic spells before a boss fight. Keep an eye on mana use, casting time and whether a spell works best at short or long range.
+5. Add armour, trinkets and skill choices that complement your chosen type of magic.
+
+Not every spell uses the same items or progression rules. Use the corresponding quest chapter and in-game descriptions when switching between magic mods.
+
+Next: [[Character Progression|Character-Progression]] · [[Armour & Equipment|Armour-and-Equipment]] · [[Bosses]]

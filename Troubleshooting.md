@@ -1,42 +1,41 @@
-> **Version scope:** DarkRPG Fabric **9.1.7** · Minecraft **1.20.1** · Fabric **0.20.1**. This guide is based on the supplied CurseForge export and its packaged settings. Server operators can customise gameplay.
-
-
 # Troubleshooting
 
-## Game fails to launch
+If something isn't working in DarkRPG, start by checking that you've installed the complete modpack and that your client matches the world or server you're trying to join.
 
-- Verify **Minecraft 1.20.1**, **Fabric 0.20.1** and **Java 17** for this exported release.
-- Use the proper CurseForge import workflow; the ZIP is a modpack manifest, not a folder of mod JARs.
-- Check `latest.log` and crash reports for the **first meaningful error**, not only the last line.
-- If you manually changed mods, reproduce the problem with a clean 9.1.7 installation before blaming the pack.
+## Minecraft won't launch
 
-## Crashes while joining a world/server
+**Use a fresh installation of the latest DarkRPG Fabric release.** Don't mix newer and older mods in the same folder. The pack is made for Minecraft 1.20.1 on Fabric, not Forge.
 
-- Confirm the **server and client modpack versions match**.
-- Check missing/incorrect dependencies, datapack errors, entity loading and player-related exceptions in logs.
-- For Origins-related errors, make a backup before touching player data. A missing origin layer should be diagnosed from the specific stack trace and loaded datapacks.
+If you've added extra mods, test without those additions first. A missing dependency or conflicting graphics mod can stop Minecraft before you reach the main menu.
 
-## Boss or quest objective doesn't complete
+## Can't join a server
 
-- Check the target's **exact in-game identity**, not only its visible name.
-- The Bosses chapter includes numerous mod-specific entity IDs; some objectives require the listed kill entity.
-- Confirm whether the quest needs a kill, item possession, crafting, manual checkmark or previous quest dependency.
-- Remember that quests may require manually claiming their rewards.
+Make sure your client and the server use **matching releases**. A small difference between versions can be enough to cause a failed connection, especially after a mod update.
 
-## Missing Lootr chests in BetterEnd or BetterNether
+If the server has just updated, check whether your launcher installed the new pack into the correct profile. Avoid copying individual mod files into an older installation.
 
-The export contains `Lootr Compatibility: BetterEnd` and `Lootr Compatibility: BetterNether`, and Paxi datapacks with Lootr conversion tags. These files show an **intended compatibility layer**, but do **not** prove actual conversion at runtime. Test with a newly generated structure and current Lootr configuration. Report non-converted chests with location and logs.
+## An origin or class isn't behaving correctly
 
-## Teleporting to VoidZ causes trouble
+Some origins have requirements or drawbacks that aren't immediately obvious. Check the in-game description and your **Origins** ability keybinds.
 
-- Do not use unsafe assumptions about Y-coordinates in void dimensions.
-- The supplied Paxi `darkrtp` functions attempt to block random teleport in `voidz:void`.
-- Stop and collect the server/client logs if teleportation behaves incorrectly; avoid running repeated summons/teleports without a backup.
+If an origin selection screen is missing, or a previously selected origin disappears after an update, don't keep changing player data to guess at a fix. Back up the world and report what happened.
 
-## FPS drops or stuttering
+## A quest won't complete
 
-Start without shaders; lower render distance; profile server lag with **spark**. Read [[Performance Guide|Performance-Guide]].
+Open the quest and read the task closely. A quest may require an item, a crafting action, a specific enemy kill or a previous quest. For boss quests, make sure you've defeated the actual target rather than another mob with a similar name.
 
-## Report a reproducible issue
+Also check whether the reward is waiting to be claimed in **FTB Quests**.
 
-Include the DarkRPG version, loader, Minecraft version, singleplayer/server, what you were doing, exact error, and the relevant `latest.log`/crash report. Remove private tokens, IP addresses and other personal information before publishing logs.
+## A chest doesn't have personal loot
+
+DarkRPG uses **Lootr** in supported structures, but not every modded chest necessarily uses it. If a chest appears ordinary, that doesn't always indicate a broken installation. If you suspect a compatibility problem, test with a newly generated structure and report which structure and dimension it appeared in.
+
+## Shaders, resource packs or FPS problems
+
+Try loading the game **without shaders** first. Check that your selected resource packs are still enabled after an update, and use [[Performance Guide|Performance-Guide]] to work through graphics settings.
+
+## How to report a problem
+
+When asking for help, include the DarkRPG version, whether you're in singleplayer or on a server, what you were doing and any error message. A `latest.log` or crash report is useful for launch and crash problems. Remove private details before sharing a log publicly.
+
+For community help, visit the [DarkRPG Discord](https://discord.gg/uCPfPBvsRJ).
