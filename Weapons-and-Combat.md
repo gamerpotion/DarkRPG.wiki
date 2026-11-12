@@ -22,7 +22,6 @@ The supplied controls put **Combat Roll on R**. Other mods also use R for specia
 | **Rogues & Warriors** | Martial class equipment for different melee styles. | **Spell Blades & Such** and **Battlemage**. |
 | **Archers + Archers Expansion** | Bows and other ranged equipment. | **Battlemage** and **Loot & Explore**. |
 | **DragonLoot** | Gear and weapons earned through dragon-related progression. | **Dragon Loot** chapter. |
-| **Basic Weapons and RPG PVP Swords and Tools** | Additional weapon choices and equipment recipes. | REI. |
 
 ## Greater Greatswords: tiered progression
 
