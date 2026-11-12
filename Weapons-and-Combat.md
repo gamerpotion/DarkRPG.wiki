@@ -14,7 +14,7 @@ The supplied controls put **Combat Roll on R**. Other mods also use R for specia
 
 | Mod | Weapons and fighting style | Where to learn more |
 | --- | --- | --- |
-| [**Krafted Katanas**](https://www.curseforge.com/minecraft/mc-mods/krafted-katanas) | 20 craftable katanas spread across four tiers, with different abilities and attack styles. | Check crafting and upgrades in **REI**. |
+| **Krafted Katanas** | 20 craftable katanas spread across four tiers, with different abilities and attack styles. | Check crafting and upgrades in **REI**. |
 | **Marium's Soulslike Weaponry** | Themed weapons and powerful boss-related equipment, some with special key-activated moves. | **Souls Like Weapons** chapter. |
 | **Greater Greatswords** | Oversized weapons divided into tiers, with abilities as you progress. | **Greatswords** chapter. |
 | **DarkBlades** | Powerful later-game weapons, armour and tools. | **Dark Blades** chapter. |
