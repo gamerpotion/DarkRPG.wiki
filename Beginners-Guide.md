@@ -38,9 +38,9 @@ If you see a massive fortress, strange temple or dangerous underground maze, you
 
 | If you enjoy… | Start here | A useful next goal |
 | --- | --- | --- |
-| **Sword combat** | Simply Swords quest chapter | Find a favourite weapon style and practise Combat Roll. |
+| **Sword combat** | Krafted Katanas and Greater Greatswords | Craft a katana or greatsword, compare attack styles and practise Combat Roll. |
 | **Big weapons** | Greatswords | Craft an early greatsword and work toward the next tier. |
-| **Ranged combat** | Archers and Simply Bows | Build a bow-based kit that keeps enemies at distance. |
+| **Ranged combat** | Archers (RPG Series) and Archers Expansion | Build a bow-based kit that keeps enemies at distance. |
 | **Magic** | Battlemage or Amethyst Imbuement | Learn one spell system and gather its early crafting items. |
 | **Farming and cooking** | Farmer | Grow ingredients and make more useful meals. |
 | **Building and machines** | Create | Learn the basics of power, movement and item processing. |

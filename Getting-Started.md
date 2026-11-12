@@ -60,7 +60,7 @@ The pack has many additional controls, some of which overlap. See [Keybinds](htt
 
 A comfortable first session is enough time to build a shelter, gather food, craft basic protection, mark a base waypoint and experiment with one weapon or spellcasting system. If you find a huge structure early, mark it and come back when you're ready.
 
-Once established, choose a quest path: **Simply Swords** for weapons, **Amethyst Imbuement** or **Battlemage** for magic, **Farmer** for food, or **Create** for machinery. The [Beginner's Guide](https://github.com/gamerpotion/DarkRPG/wiki/Beginners-Guide) suggests a simple route through your first few days.
+Once established, choose a direction: **Krafted Katanas** or **Greater Greatswords** for weapons, **Amethyst Imbuement** or **Battlemage** for magic, **Farmer** for food, or **Create** for machinery. The [Beginner's Guide](https://github.com/gamerpotion/DarkRPG/wiki/Beginners-Guide) suggests a simple route through your first few days.
 
 ## Playing with friends
 

@@ -14,9 +14,7 @@ The supplied controls put **Combat Roll on R**. Other mods also use R for specia
 
 | Mod | Weapons and fighting style | Where to learn more |
 | --- | --- | --- |
-| **Simply Swords** | A large selection of swords and special weapons with different styles. | **Simply Swords** quest chapter. |
-| **Simply More** | Further weapons designed to extend the Simply Swords collection. | **Simply Swords** chapter and REI. |
-| **Simply Bows** | More choices for players who favour ranged combat. | **Simply Swords** and related equipment tasks. |
+| [**Krafted Katanas**](https://www.curseforge.com/minecraft/mc-mods/krafted-katanas) | 20 craftable katanas spread across four tiers, with different abilities and attack styles. | Check crafting and upgrades in **REI**. |
 | **Marium's Soulslike Weaponry** | Themed weapons and powerful boss-related equipment, some with special key-activated moves. | **Souls Like Weapons** chapter. |
 | **Greater Greatswords** | Oversized weapons divided into tiers, with abilities as you progress. | **Greatswords** chapter. |
 | **DarkBlades** | Powerful later-game weapons, armour and tools. | **Dark Blades** chapter. |
@@ -47,7 +45,7 @@ Check **Controls** for the abilities of whichever weapon you're actually holding
 
 ## Ranged combat
 
-A bow-focused character has several routes: **Simply Bows**, **Archers (RPG Series)**, **Archers Expansion** and the special ranged weapons featured in **Loot & Explore**. Ranged attacks are particularly useful when fighting dangerous enemies that punish close contact.
+A bow-focused character can use **Archers (RPG Series)**, **Archers Expansion** and the special ranged weapons featured in **Loot & Explore**. Ranged attacks are particularly useful when fighting dangerous enemies that punish close contact.
 
 If your arrows or shots feel weak, compare the weapon's tooltip, bonuses and compatible ammunition or class equipment before replacing it. More damage isn't the only advantage of ranged combat; the ability to stay out of reach matters.
 
@@ -61,7 +59,9 @@ For a hybrid build, look at **both attack stats and magic stats**. If you only u
 
 - **TieredZ** may give weapons item modifiers. Read the modifier rather than judging by item colour alone.
 - **Mythic Metals**, **Mythic Upgrades**, **Advanced Netherite** and **Alloy Forgery** provide alternative equipment and material progression.
-- **Simply Swords**, **Greater Greatswords** and **DarkBlades** each have their own equipment lines. Check their quests and REI for the next step.
+- **Krafted Katanas** is a craft-and-upgrade path: find the individual recipes in **REI**.
+- **Greater Greatswords** uses crafting, certain treasure-chest rewards and later smithing upgrades. See the **Greatswords** chapter and REI.
+- **DarkBlades** has its own equipment line. Check its quests and REI for the next step.
 - Some weapons are obtained from **loot or boss encounters** rather than normal crafting.
 
 ## Fighting bosses without losing everything

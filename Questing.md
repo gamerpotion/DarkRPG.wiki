@@ -9,7 +9,7 @@ In the supplied pack, the quest book contains **36 chapters**. The easiest way t
 1. Open the quest book with **I** (the supplied default keybind).
 2. Read **Welcome** and claim any available starter rewards.
 3. Visit **Origins** and **Skills** to understand your starting abilities and skill trees.
-4. Choose a chapter that fits your playstyle: **Simply Swords**, **Battlemage**, **Farmer**, **Backpacks** or **Create** are all good starting points.
+4. Choose a chapter that fits your playstyle: **Greatswords**, **Battlemage**, **Farmer**, **Backpacks** or **Create** are good starting points. For **Krafted Katanas**, use REI to find crafting recipes and upgrades.
 5. Return to the quest book regularly. Some tasks unlock or complete as you play normally.
 
 ## Every quest chapter
@@ -24,7 +24,6 @@ The following chapters are included in DarkRPG. Names are shown as players encou
 | **Bosses** | Track major encounters, boss objectives and some ways to revisit fights. |
 | **Bounties** | Complete bounty-style objectives and earn rewards. |
 | **Loot & Explore** | Collect special equipment and monster-themed weapons from Loot & Explore and related mods. |
-| **Simply Swords** | Discover the Simply Swords, Simply More and Simply Bows weapon collections. |
 | **Souls Like Weapons** | Pursue weapons and items from Marium's Soulslike Weaponry. |
 | **Greatswords** | Progress through Greater Greatswords' weapon tiers and collect its swords. |
 | **Dark Blades** | Work toward powerful DarkBlades equipment. |
@@ -59,7 +58,7 @@ The following chapters are included in DarkRPG. Names are shown as players encou
 
 ### For adventurers
 
-Start with **Welcome → Origins → Skills**, then try **Simply Swords**, **Greatswords** or **Battlemage**. Use **Bosses** to choose a fight and **Bounties** for additional challenges. **Loot & Explore** is useful once you have better equipment.
+Start with **Welcome → Origins → Skills**, then try **Greatswords** or **Battlemage**. For **Krafted Katanas**, use REI to follow the crafting and upgrade recipes. Use **Bosses** to choose a fight and **Bounties** for additional challenges. **Loot & Explore** is useful once you have better equipment.
 
 ### For magic-focused characters
 

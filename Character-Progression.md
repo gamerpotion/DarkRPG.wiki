@@ -46,13 +46,13 @@ The **Shop** chapter explains the pack's coin exchanges. These tasks affect skil
 
 Choose a weapon with an attack pattern you can manage in **Better Combat**. Pair it with armour, defensive attributes and **Combat Roll**. Heavy greatswords can be powerful but aren't automatically ideal for a fast, evasive character.
 
-**Good quest chapters:** Simply Swords, Greatswords, Dark Blades, Battlemage.
+**Good quest chapters:** Greatswords, Dark Blades, Battlemage. **For Krafted Katanas**, use REI to craft and upgrade weapons through the four tiers.
 
 ### Ranged fighter
 
-Try **Archers (RPG Series)**, **Archers Expansion**, **Simply Bows** and the ranged equipment from **Arsenal** and **Loot & Explore**. Movement and positioning matter because your build depends on keeping distance.
+Try **Archers (RPG Series)**, **Archers Expansion** and the ranged equipment from **Arsenal** and **Loot & Explore**. Movement and positioning matter because your build depends on keeping distance.
 
-**Good quest chapters:** Battlemage, Simply Swords, Loot & Explore.
+**Good quest chapters:** Battlemage, Loot & Explore.
 
 ### Spellcaster
 

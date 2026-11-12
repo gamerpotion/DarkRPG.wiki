@@ -33,9 +33,7 @@ The complete origin-by-origin breakdown is on [Origins & Classes](https://github
 | --- | --- |
 | **Better Combat** | New melee attack patterns and animations. |
 | **Combat Roll** | A dodge/roll action for repositioning in combat. |
-| **Simply Swords** | Large sword collection and distinctive weapon styles. |
-| **Simply More** | Extra weapons alongside Simply Swords. |
-| **Simply Bows** | More ranged combat choices. |
+| [**Krafted Katanas**](https://www.curseforge.com/minecraft/mc-mods/krafted-katanas) | 20 craftable and upgradeable katanas across four tiers, each with its own style and abilities. |
 | **Marium's Soulslike Weaponry** | Boss-related weapons and special attacks. |
 | **Greater Greatswords** | Oversized swords with a tiered equipment path. |
 | **DarkBlades** | High-end weapons, armour and tools. |
